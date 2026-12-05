@@ -1,0 +1,8 @@
+{
+  "title": "Tamarack Multilingual Notice Translator",
+  "owner": "Coordinator of Newcomer Services",
+  "riskTier": "Level I",
+  "frameworks": "Policy on Service and Digital;Guide on the use of generative artificial intelligence",
+  "intendedUse": "Translates the library's service notices and program flyers from English into Arabic, Mandarin, Punjabi, Spanish and Tagalog.",
+  "description": "In use since February 2026. Staff paste the English text of a notice into a generative AI tool that the library licenses for its staff, and the tool returns the five translations. The licence says that the text staff enter is not used to train the model. Notices never name a patron, and staff are told in writing not to enter personal information. A staff member or a volunteer who reads the language checks the Arabic and the Spanish before they are published; no one checks the Mandarin, the Punjabi or the Tagalog. Each translated notice ends with a line, in its language, that says a machine translated it and gives a phone number to call for help. Two patrons reported errors in 2026, and both notices were corrected the same day. French is not among its languages: the library's translator writes the French notices. The newcomer services team chose the tool at a team meeting, and there is no record of the decision. Staff had no training on the tool beyond the written instruction. Nobody has compared how well the translations serve different groups of readers, and nobody has asked what the tool costs in energy."
+}

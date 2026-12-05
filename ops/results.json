@@ -1,0 +1,26 @@
+{
+  "workItemId": 3,
+  "results": {
+    "measuredOn": "2026-11-24",
+    "producedBy": "Evaluation batch ops-45440504412.1-1 and 1 more of the pipeline: assessment-v15 at snap-0dc5fea249299ab9, 32 run(s) graded by clause against draft answers",
+    "results": [
+      {
+        "measure": "gatehouse-wrong-findings",
+        "value": 7.4,
+        "sample": 1274
+      },
+      {
+        "measure": "gatehouse-instruments-left-out",
+        "value": 1,
+        "sample": 32
+      },
+      {
+        "measure": "gatehouse-difference-between-two-batches",
+        "value": 2.2,
+        "sample": 2
+      }
+    ]
+  },
+  "timeoutMinutes": 10,
+  "reason": "The fresh measure of Gatehouse for its own card, card 3 \"Gatehouse\" (essential outcome 6; item 19 of round 1). Qussai said yes on 24 November 2026 at 17:42 Ottawa to sending it to card 3 and to taking the card through its gates again. The file is gatehouse.measures.json as the read of workflow run 45502852602 printed it: 32 runs of assessment-v15 at snap-0dc5fea249299ab9 with the judge that serves, graded by clause against the answers as the review of 24 November left them, which are still a draft. One of the three measures is expected to be missed at the next assessment: one run left out two instruments that cover its system. That is shown as it is. Expected, as the entry of this pull request says in docs/decisions.md: the door refuses a call without a key, takes the file, the hub attaches it to card 3, and the card stays in Approved."
+}

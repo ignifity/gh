@@ -1,0 +1,15 @@
+Issue 352 of the repository, as the interface of GitHub gave it on 18 November 2026 at 16:16 Ottawa.
+Opened at 2026-11-18T19:04:46Z by the pipeline, three seconds before the run that was red ended. State: open. Assigned to one person, whose name is not kept here. No line was added to it since.
+Its title and its text, word for word. The text holds no line of a log.
+
+Title: The daily check is red: the official pages against what is published
+
+The daily check of the official pages against what is published was red on 2026-11-18 (UTC).
+
+What a red run of this check means. An official page of the Government of Canada gives a text to add, to retire or to change, compared with what is published in the knowledge base, or a page could not be read. The log names each document with its counts. Nothing was published: a publish is asked for by pull request.
+
+A run is also red when the pipeline itself failed before the check, for example at the sign in to Azure. The log shows which step ended it.
+
+The run, with its log: https://github.com/cloudagile-inc/gatehouse/actions/runs/44376491646
+
+This issue was opened by the pipeline (`ops/tell_a_person.py`). It holds no line of the log. While the check stays red, each day adds one line here. On the day the check is green again, the pipeline says so and closes the issue.

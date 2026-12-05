@@ -1,0 +1,7 @@
+{
+  "workItemId": 12,
+  "mode": "delete",
+  "expect": "del-14807ec793caf191",
+  "timeoutMinutes": 10,
+  "reason": "The first live delete of run records: the 16 run records the hub holds on card 12, Tamarack Holds Wait Predictor, an invented system that is under development and was never in use. The preview of 12 November at 13:19 named them and gave the list the fingerprint del-14807ec793caf191. Qussai was told what the list holds and that a delete cannot be undone, and he said yes in the chat on 12 November at 15:06. The hub deletes only if the records still give that fingerprint. The 16 evidence files stay, written once, and so does the log of each workflow run. What the session expects is in docs/decisions.md, written before the result."
+}

@@ -1,0 +1,16 @@
+What the operator pasted at 14:57 Ottawa on 14 November 2026: the create that moved the Intake to its own identity, and the three reads after it.
+The five lines he ran come first, as he pasted them in one block, then what they printed: the state of the deploy, the names of the settings, the identity of the app, and the Key Vault reference.
+As pasted, but for the prompt of his shell, which is a dollar sign here. No value of a setting is read: only names.
+
+$ az deployment group create -g gatehousedev -f gatehouse-09-intake-d197710.json -p identityName=gatehouseintakeid --query properties.provisioningState -o tsv
+az functionapp config appsettings list -g gatehousedev -n gatehousefn --query "[].name" -o tsv | sort | tr '\n' ' '; echo
+APP=$(az resource show -g gatehousedev -n gatehousefn --resource-type Microsoft.Web/sites --query id -o tsv)
+az resource show --ids $APP --query "keys(identity.userAssignedIdentities)" -o tsv | sed 's#.*/##'
+az rest --method get --uri "$APP/config/configreferences/appsettings?api-version=2022-03-01" --query "value[].{setting:name, secret:properties.secretName, status:properties.status}" -o table
+Succeeded
+APPCONFIG_ENDPOINT APPLICATIONINSIGHTS_AUTHENTICATION_STRING APPLICATIONINSIGHTS_CONNECTION_STRING AZURE_CLIENT_ID AzureWebJobsStorage__accountName AzureWebJobsStorage__clientId AzureWebJobsStorage__credential COSMOS_ENDPOINT EVENTGRID_TOPIC_ENDPOINT INDEXER_BLOB_ENDPOINT INDEXER_EMBED_DEPLOYMENT INDEXER_OPENAI_ENDPOINT INDEXER_PG_HOST INDEXER_PG_USER SERVICEHOOK_HEADER_VALUE
+gatehouseintakeid
+Setting                              Secret              Status
+-----------------------------------  ------------------  --------
+SERVICEHOOK_HEADER_VALUE             servicehook-header  Resolved
+APPSETTING_SERVICEHOOK_HEADER_VALUE  servicehook-header  Resolved

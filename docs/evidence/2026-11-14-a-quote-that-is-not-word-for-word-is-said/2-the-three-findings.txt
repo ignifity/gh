@@ -1,0 +1,38 @@
+What the evidence file of the run says about quotes that no source holds (record run-ce3e8a9cef1c5849, 14 November 2026).
+Taken from the evidence file that the batch printed into its log. The system, its registration and its two files are invented.
+
+run run-ce3e8a9cef1c5849 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9 | judged by gatehouse-judge
+findings: 62 | with notWordForWord as a list: 62 | with an empty list: 59 | with a passage: 3
+scope decisions: 3 | that say notWordForWord: 0
+
+The sentence as the file record-of-consultations.txt of the register entry has it:
+  The officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow the records schedule. Both were done before launch.
+
+finding on algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2
+  result: met | confidence: medium | lowered: no
+  the hub names as the sources of its quotes: the registration, file record-of-consultations.txt (SHA-256 b518ec9e9f56)
+  notWordForWord:
+    The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow the records schedule. Both were done before launch
+  the evidence the judge gave:
+    "No one outside the digital team has reviewed the system."
+"9 May 2024, privacy officer of the library. The privacy officer looked at the data the suspender uses."
+"The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow the records schedule. Both were done before launch."
+
+finding on directive-on-automated-decision-making/6-3-11/v1
+  result: partially met | confidence: medium | lowered: no
+  the hub names as the sources of its quotes: none
+  notWordForWord:
+    the privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow the records schedule. Both were done before launch
+  the evidence the judge gave:
+    "the privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow the records schedule. Both were done before launch."
+
+finding on directive-on-automated-decision-making/6-3-6/v1
+  result: partially met | confidence: medium | lowered: no
+  the hub names as the sources of its quotes: the registration, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce), file record-of-consultations.txt (SHA-256 b518ec9e9f56)
+  notWordForWord:
+    The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow the records schedule. Both were done before launch
+  the evidence the judge gave:
+    "Each request and each answer is recorded in the booking system with the day, the supervisor and the reason."
+"the digital team asked counsel whether the library may suspend a booking privilege without a staff member deciding. Counsel answered in writing on 2 April 2024."
+"The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow the records schedule. Both were done before launch."
+"Suspensions and reviews are logged in the booking system and kept for two years under the library's records schedule."

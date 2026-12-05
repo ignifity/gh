@@ -1,0 +1,11 @@
+{
+  "title": "Share of findings that are wrong against the answers",
+  "kind": "output",
+  "criterion": "accuracy",
+  "unit": "percent",
+  "atMost": 15,
+  "maxAgeDays": 30,
+  "systems": [
+    3
+  ]
+}

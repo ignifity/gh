@@ -1,0 +1,32 @@
+What the operator pasted at 15:15 and at 15:34 Ottawa on 18 November 2026: the second half of part B of step 19 of infra/deploy.md, the create that turned the sign in on with nobody on the list and the two reads after it, and then part C, the create that put the pipeline on the list, its read, and the twelve signs.
+The lines he ran are the ones of the step, and they stand in infra/deploy.md. What they printed is as he pasted it. The step says what each line prints: for part B Succeeded, then on true, required true, action Return401, outside with the one path /api/servicehook, callers 1, nobody true, keepsTokens false, and the same fifteen names of settings as before. For part C Succeeded, then on true, required true, callers 1, nobody false, and twelve signs.
+The one caller of part B is an id that no identity has: an empty list would let every identity of the tenant in. The twelve signs are no id. They stand for the object id of the pipeline and cannot be turned back into it.
+
+Part B, after the what-if (pasted at 15:15). The three lines: the create, the read of the settings of the authentication, and the names of the settings of the app.
+
+Succeeded
+{
+  "action": "Return401",
+  "callers": 1,
+  "keepsTokens": false,
+  "nobody": true,
+  "on": true,
+  "outside": [
+    "/api/servicehook"
+  ],
+  "required": true
+}
+APPCONFIG_ENDPOINT APPLICATIONINSIGHTS_AUTHENTICATION_STRING APPLICATIONINSIGHTS_CONNECTION_STRING AZURE_CLIENT_ID AzureWebJobsStorage__accountName AzureWebJobsStorage__clientId AzureWebJobsStorage__credential COSMOS_ENDPOINT EVENTGRID_TOPIC_ENDPOINT INDEXER_BLOB_ENDPOINT INDEXER_EMBED_DEPLOYMENT INDEXER_OPENAI_ENDPOINT INDEXER_PG_HOST INDEXER_PG_USER SERVICEHOOK_HEADER_VALUE
+
+The card, while nobody was on the list. He moved card 13 to Drafting. His screenshot of the history of the service hook in Azure DevOps (Project settings, Service hooks, Work item updated, Web Hooks), taken at 15:15, shows the newest entry as Succeeded, "Sent at: Wednesday, November 18, 2026 8:12:36 PM", which is 15:12:36 Ottawa, and 398 succeeded in the last 7 days. The screenshot shows the name of an account, so it is not kept here as an image. The run of that card is in file 4: its record was made at 20:13:22 UTC.
+
+Part C (pasted at 15:34). The create, the read of the settings, and the line that prints the twelve signs.
+
+Succeeded
+{
+  "callers": 1,
+  "nobody": false,
+  "on": true,
+  "required": true
+}
+4090a99295c5

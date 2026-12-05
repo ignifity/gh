@@ -1,0 +1,15 @@
+What the assessment of 16:17 says of the attestation and of the requirement it is about. From the read of 16:21, workflow run 43309477180, 12 November 2026.
+
+The lines of the read on the file and on the attestation:
+
+    file: gatehouse-test-environments.attestation.json | 479 bytes | SHA-256 1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935 | attached by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935
+  attestations: 1 on the card when it was assessed, 1 counted
+    attestation gatehouse-test-environments.attestation.json: counts | ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2 | attested by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | holds until 2027-05-12 | finding b160059b0201 | "CloudAgile tests Gatehouse in a controlled environment before a change goes live: a resource group for development, a register of invented AI systems with expected findings, and graded batches of assessments that run before a new prompt version is used. No real system and no personal information is used in these tests."
+
+The finding of the assessment on the same requirement, as the record holds it. No model read the attestation: the words the finding rests on are words of the registration.
+
+  requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2
+  result: partially met | confidence: medium | work item 470
+  clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+  rests on: "Before a new prompt version goes live it is graded against expected findings, on invented systems that the prompt was not written on."; "About 2,900 automated tests run on each change of the code."
+  reason: The registration shows that Gatehouse uses test-like environments and automated testing on invented systems, which is some evidence of controlled testing. However, it does not say that controlled test environments are specifically encouraged, nor does it describe that policy action in full.

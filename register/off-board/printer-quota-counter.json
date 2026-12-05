@@ -1,0 +1,8 @@
+{
+  "title": "Tamarack Printer Quota Counter",
+  "owner": "Branch Technology Lead",
+  "riskTier": "Level I",
+  "frameworks": "Policy on Service and Digital",
+  "intendedUse": "Counts the pages each patron prints and stops printing when the free monthly quota of fifty pages is used.",
+  "description": "It adds up the pages by library card number and compares the total with the quota. Staff at the desk can add pages for a patron who asks."
+}

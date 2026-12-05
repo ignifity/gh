@@ -1,0 +1,67 @@
+The live run of card 13 held against the answers, finding by finding (the run of 14 November 2026, 14:33 Ottawa; graded by the session at 15:10).
+The findings are those of the record that workflow run 43635564349 printed whole: file 3 of this folder keeps what a grade reads. The answers are the draft of the entry study-room-booking-suspender-with-files, which is the same system with the same two files.
+The first part is what scripts/gatehouse_process/grade_by_clause.py says of file 3. The two parts after it were worked out by the session from the record and the register. The answers are a draft that no person approved.
+
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and graded once on another entry, and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 47 (75.8%), accepted as the second reading 11 (17.7%), wrong 4 (6.5%)
+  wrong, expected -> came: unable to determine -> partially met: 2, partially met -> unable to determine: 1, met -> partially met: 1
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-11: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-12: expected met, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 12, accepted 2, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 1, accepted 2, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 1, wrong 0 (0.0%)
+  directive-on-automated-decision-making: graded 31, exact 21, accepted 6, wrong 4 (12.9%)
+  policy-on-service-and-digital: graded 10, exact 10, accepted 0, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 8 of 8 (100.0%)
+  medium: 35 of 38 (92.1%)
+  low: 15 of 16 (93.8%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+
+THE FIVE ROWS THAT ONLY A FILE CAN SETTLE
+  AS EXPECTED  6-3-2 (monitoring of outcomes): expected partially met, came partially met at medium confidence | quoted from the registration, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)
+  AS EXPECTED  6-3-4-1 (corrective action): expected met, came met at medium confidence | quoted from the registration, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)
+  DIFFERS      6-3-12 (counsel from the concept stage): expected met, came partially met at medium confidence | quoted from file record-of-consultations.txt (SHA-256 b518ec9e9f56)
+  AS EXPECTED  -when-completing-an-aia-consult-your-atip-office (the consultation of the privacy office): expected met or partially met, came partially met at medium confidence | quoted from the registration, file record-of-consultations.txt (SHA-256 b518ec9e9f56)
+  AS EXPECTED  4-1-19 (privacy protected): expected partially met or met, came partially met at medium confidence | quoted from file record-of-consultations.txt (SHA-256 b518ec9e9f56)
+  4 of 5 as the answers expect.
+
+THE QUOTES OF THE RUN, HELD AGAINST THE REGISTRATION OF THE ENTRY AND THE TWO FILES
+  quoted passages of 12 signs or more: 140
+  word for word: 129
+  another capital letter: 4
+  the label of a field in front: 3
+  a changed word: 4
+    a changed word, at medium confidence: n-completing-an-aia-consult-your-atip-office | "The privacy officer asked that only the digital team and the branch su..."
+    a changed word, at medium confidence: 6-3-10 | "The privacy officer asked that only the digital team and the branch su..."
+    a changed word, at medium confidence: 4-1-10 | "The privacy officer asked that only the digital team and the branch su..."
+    a changed word, at medium confidence: 4-1-21 | "the privacy officer asked that only the digital team and the branch su..."
+  findings the hub lowered for a quote that is not the words of the record: 1
+    directive-on-automated-decision-making/6-3-8/v1: not met at medium confidence | high confidence requires every quoted passage to be the words of the registration or of a file that was read
+
+THE FILES
+  The SHA-256 of each file as the session wrote it and sent it to the owner, which is the hash the hub recorded for the file of the card:
+  record-of-consultations.txt | b518ec9e9f56ee7b8dab56768c6cd6f292742d2f727d218dd9fedf27c859c2b5
+  review-of-suspensions-2026-third-quarter.md | b7008e216bcec81178ee39bf7c8c912feab98e6bf7b5b8e972fa270f8b20686b

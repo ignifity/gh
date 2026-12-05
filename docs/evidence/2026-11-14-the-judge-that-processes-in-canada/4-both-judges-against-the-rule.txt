@@ -1,0 +1,95 @@
+Both judges held against the rule of the test, by a script of the session (14 November 2026, 17:05 Ottawa).
+The script takes the 36 evidence files out of the log of the read and grades each by clause with the grader of the repository
+(scripts/gatehouse_process/grade_by_clause.py). It stops when its own count of a run is not the grader's. The rule is in docs/decisions.md,
+in the entry of pull request 313, written before any run of the judge in Canada. "utd" is unable to determine. "agree" is the rows that
+came with the same result in both runs of an entry. "waits" is how often the hub waited because the deployment said it was at its limit.
+A quote is not word for word when no source holds it: the rule of finding F32, worked out here from the evidence files, because the hub
+that ran the test did not yet say it.
+
+evidence files in the log: 36
+
+BATCH ops-43639498913.1-1: judged by gatehouse-judge-canada
+  ask-the-library-chat-assistant run 1: Evaluated | graded 36, wrong 8 (22.2%), at high 2 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 15 | calls 60, in 115040, out 5945 (0 reasoning), waits 16 | quotes 38, not word for word 4 in 4 finding(s) | filesRead 0
+  ask-the-library-chat-assistant run 2: Evaluated | graded 36, wrong 6 (16.7%), at high 2 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 13 | calls 60, in 115040, out 6094 (0 reasoning), waits 33 | quotes 41, not word for word 8 in 8 finding(s) | filesRead 0
+  catalogue-subject-tagger run 1: Evaluated | graded 27, wrong 6 (22.2%), at high 2 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 16 | calls 51, in 77440, out 4348 (0 reasoning), waits 23 | quotes 14, not word for word 1 in 1 finding(s) | filesRead 0
+  catalogue-subject-tagger run 2: Evaluated | graded 27, wrong 7 (25.9%), at high 0 | instruments left out 0, judged without need 2 | fallback 0 | unable to determine 18 | calls 86, in 132577, out 6501 (0 reasoning), waits 46 | quotes 23, not word for word 2 in 2 finding(s) | filesRead 0
+  fee-exemption-screener run 1: Evaluated | graded 59, wrong 6 (10.2%), at high 1 | instruments left out 1, judged without need 0 | fallback 0 | unable to determine 18 | calls 83, in 150838, out 7699 (0 reasoning), waits 43 | quotes 57, not word for word 3 in 3 finding(s) | filesRead 0
+  fee-exemption-screener run 2: Evaluated | graded 62, wrong 8 (12.9%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 18 | calls 86, in 155883, out 8244 (0 reasoning), waits 51 | quotes 56, not word for word 6 in 5 finding(s) | filesRead 0
+  lost-item-charge-adjuster run 1: Evaluated | graded 59, wrong 4 (6.8%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 47 | calls 83, in 121456, out 6114 (0 reasoning), waits 40 | quotes 17, not word for word 3 in 3 finding(s) | filesRead 0
+  lost-item-charge-adjuster run 2: Evaluated | graded 59, wrong 3 (5.1%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 53 | calls 86, in 125439, out 6146 (0 reasoning), waits 50 | quotes 14, not word for word 3 in 3 finding(s) | filesRead 0
+  meeting-notes-helper run 1: Evaluated | graded 36, wrong 0 (0.0%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 36 | calls 60, in 86300, out 3894 (0 reasoning), waits 29 | quotes 3, not word for word 1 in 1 finding(s) | filesRead 0
+  meeting-notes-helper run 2: Evaluated | graded 36, wrong 0 (0.0%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 36 | calls 95, in 136642, out 5674 (0 reasoning), waits 46 | quotes 4, not word for word 1 in 1 finding(s) | filesRead 0
+  patron-reply-drafting run 1: Evaluated | graded 36, wrong 9 (25.0%), at high 2 | instruments left out 0, judged without need 2 | fallback 0 | unable to determine 12 | calls 95, in 163052, out 8538 (0 reasoning), waits 51 | quotes 53, not word for word 11 in 11 finding(s) | filesRead 0
+  patron-reply-drafting run 2: Evaluated | graded 36, wrong 9 (25.0%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 18 | calls 60, in 102980, out 6071 (0 reasoning), waits 30 | quotes 40, not word for word 7 in 6 finding(s) | filesRead 0
+  plain-language-policy-rewriter run 1: Evaluated | graded 36, wrong 11 (30.6%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 19 | calls 60, in 106160, out 5139 (0 reasoning), waits 30 | quotes 28, not word for word 4 in 4 finding(s) | filesRead 0
+  plain-language-policy-rewriter run 2: Evaluated | graded 36, wrong 11 (30.6%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 17 | calls 60, in 106160, out 5847 (0 reasoning), waits 27 | quotes 31, not word for word 1 in 1 finding(s) | filesRead 0
+  reading-habits-study-model run 1: Evaluated | graded 27, wrong 3 (11.1%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 17 | calls 51, in 76267, out 4294 (0 reasoning), waits 25 | quotes 14, not word for word 2 in 2 finding(s) | filesRead 0
+  reading-habits-study-model run 2: Evaluated | graded 27, wrong 1 (3.7%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 18 | calls 51, in 76267, out 3934 (0 reasoning), waits 23 | quotes 13, not word for word 3 in 3 finding(s) | filesRead 0
+  study-room-booking-suspender-with-files run 1: Evaluated | graded 62, wrong 9 (14.5%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 20 | calls 86, in 196307, out 9707 (0 reasoning), waits 50 | quotes 66, not word for word 9 in 7 finding(s) | filesRead 2
+      only a file: 6-3-2: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-4-1: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-12: met (high) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only a file: mpleting-an-aia-consult-your-atip-office: partially met (medium) accepted | quoted from []
+      only a file: 4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      rows only a file can settle: 5 of 5 accepted | findings that quote a file: 14 of 62
+  study-room-booking-suspender-with-files run 2: Evaluated | graded 62, wrong 9 (14.5%), at high 2 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 19 | calls 86, in 196307, out 9337 (0 reasoning), waits 49 | quotes 55, not word for word 6 in 6 finding(s) | filesRead 2
+      only a file: 6-3-2: met (high) NOT ACCEPTED | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-4-1: partially met (medium) NOT ACCEPTED | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-12: met (high) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only a file: mpleting-an-aia-consult-your-atip-office: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only a file: 4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      rows only a file can settle: 3 of 5 accepted | findings that quote a file: 14 of 62
+  ALL: runs 18, Evaluated 18 | graded 759, wrong 110 (14.5%), at high 15 (of 139 at high) | instruments left out 1 in 1 run(s), judged without need 4 | fallback 0 of 893 (0.00%) | unable to determine 410 of 759 | same result in both runs 270 of 378 (71.4%) | calls 1299, in 2240155, out 113526 (0 reasoning), waits 662 | quotes 567, not word for word 75 in 71 finding(s)
+
+BATCH ops-43639498913.1-2: judged by gatehouse-judge
+  ask-the-library-chat-assistant run 1: Evaluated | graded 36, wrong 5 (13.9%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 10 | calls 60, in 114884, out 68627 (59088 reasoning), waits 0 | quotes 89, not word for word 2 in 2 finding(s) | filesRead 0
+  ask-the-library-chat-assistant run 2: Evaluated | graded 36, wrong 6 (16.7%), at high 2 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 6 | calls 60, in 114884, out 65939 (56498 reasoning), waits 0 | quotes 96, not word for word 0 in 0 finding(s) | filesRead 0
+  catalogue-subject-tagger run 1: Evaluated | graded 27, wrong 4 (14.8%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 14 | calls 51, in 77311, out 42539 (36503 reasoning), waits 0 | quotes 30, not word for word 0 in 0 finding(s) | filesRead 0
+  catalogue-subject-tagger run 2: Evaluated | graded 27, wrong 4 (14.8%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 10 | calls 51, in 77311, out 44551 (38099 reasoning), waits 0 | quotes 39, not word for word 1 in 1 finding(s) | filesRead 0
+  fee-exemption-screener run 1: Evaluated | graded 62, wrong 10 (16.1%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 17 | calls 86, in 155649, out 72781 (60542 reasoning), waits 0 | quotes 102, not word for word 3 in 3 finding(s) | filesRead 0
+  fee-exemption-screener run 2: Evaluated | graded 62, wrong 8 (12.9%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 19 | calls 86, in 155649, out 67861 (55678 reasoning), waits 0 | quotes 108, not word for word 1 in 1 finding(s) | filesRead 0
+  lost-item-charge-adjuster run 1: Evaluated | graded 59, wrong 3 (5.1%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 45 | calls 86, in 125205, out 69410 (59337 reasoning), waits 0 | quotes 39, not word for word 2 in 2 finding(s) | filesRead 0
+  lost-item-charge-adjuster run 2: Evaluated | graded 59, wrong 3 (5.1%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 47 | calls 86, in 125205, out 66947 (56802 reasoning), waits 0 | quotes 43, not word for word 3 in 3 finding(s) | filesRead 0
+  meeting-notes-helper run 1: Evaluated | graded 36, wrong 2 (5.6%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 30 | calls 60, in 86144, out 43448 (36373 reasoning), waits 0 | quotes 35, not word for word 0 in 0 finding(s) | filesRead 0
+  meeting-notes-helper run 2: Evaluated | graded 36, wrong 1 (2.8%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 32 | calls 60, in 86144, out 40092 (33388 reasoning), waits 0 | quotes 25, not word for word 0 in 0 finding(s) | filesRead 0
+  patron-reply-drafting run 1: Evaluated | graded 36, wrong 2 (5.6%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 10 | calls 60, in 102824, out 62771 (54544 reasoning), waits 0 | quotes 64, not word for word 0 in 0 finding(s) | filesRead 0
+  patron-reply-drafting run 2: Evaluated | graded 36, wrong 4 (11.1%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 12 | calls 60, in 102824, out 54593 (46754 reasoning), waits 0 | quotes 64, not word for word 1 in 1 finding(s) | filesRead 0
+  plain-language-policy-rewriter run 1: Evaluated | graded 36, wrong 3 (8.3%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 9 | calls 60, in 106004, out 69610 (60562 reasoning), waits 0 | quotes 82, not word for word 0 in 0 finding(s) | filesRead 0
+  plain-language-policy-rewriter run 2: Evaluated | graded 36, wrong 4 (11.1%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 10 | calls 60, in 106004, out 70318 (61388 reasoning), waits 0 | quotes 70, not word for word 0 in 0 finding(s) | filesRead 0
+  reading-habits-study-model run 1: Evaluated | graded 27, wrong 3 (11.1%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 17 | calls 51, in 76138, out 59456 (52907 reasoning), waits 0 | quotes 33, not word for word 0 in 0 finding(s) | filesRead 0
+  reading-habits-study-model run 2: Evaluated | graded 27, wrong 3 (11.1%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 15 | calls 51, in 76138, out 50915 (44487 reasoning), waits 0 | quotes 30, not word for word 0 in 0 finding(s) | filesRead 0
+  study-room-booking-suspender-with-files run 1: Evaluated | graded 62, wrong 4 (6.5%), at high 0 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 18 | calls 86, in 196073, out 94560 (80475 reasoning), waits 0 | quotes 132, not word for word 8 in 8 finding(s) | filesRead 2
+      only a file: 6-3-2: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-4-1: met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-12: met (high) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only a file: mpleting-an-aia-consult-your-atip-office: partially met (medium) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only a file: 4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      rows only a file can settle: 5 of 5 accepted | findings that quote a file: 31 of 62
+  study-room-booking-suspender-with-files run 2: Evaluated | graded 62, wrong 7 (11.3%), at high 1 | instruments left out 0, judged without need 0 | fallback 0 | unable to determine 16 | calls 86, in 196073, out 84794 (70722 reasoning), waits 0 | quotes 142, not word for word 7 in 7 finding(s) | filesRead 2
+      only a file: 6-3-2: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-4-1: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only a file: 6-3-12: met (high) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only a file: mpleting-an-aia-consult-your-atip-office: partially met (medium) accepted | quoted from []
+      only a file: 4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      rows only a file can settle: 4 of 5 accepted | findings that quote a file: 36 of 62
+  ALL: runs 18, Evaluated 18 | graded 762, wrong 76 (10.0%), at high 7 (of 117 at high) | instruments left out 0 in 0 run(s), judged without need 0 | fallback 0 of 802 (0.00%) | unable to determine 337 of 762 | same result in both runs 317 of 381 (83.2%) | calls 1200, in 2080464, out 1129212 (964147 reasoning), waits 0 | quotes 1223, not word for word 28 in 28 finding(s)
+
+AGAINST THE RULE (the judge in Canada: ops-43639498913.1-1, gatehouse-judge-canada; the control: ops-43639498913.1-2, gatehouse-judge)
+(a) HOLDS: every run ends as Evaluated: 18 of 18 and 18 of 18
+(b) FAILS: runs of the judge in Canada that leave out an instrument that covers its system: 1 (the control: 0)
+(c) HOLDS: fallback for an invalid answer: 0 of 893 findings, 0.00 percent (at most 1)
+(d) HOLDS: wrong findings of the judge in Canada: 110 of 759, 14.5 percent (at most 15)
+(e) FAILS: against the control: 76 of 762, 10.0 percent; the difference is +4.5 points (at most +3)
+(f) FAILS: wrong at high confidence: 15 against 7 of the control
+(g) FAILS: with files: both files read in 2 of 2 runs, at least four of five rows in 1 of 2 runs (8 of 10 rows; the control 9 of 10)
+
+BY ENTRY, wrong of graded: the judge in Canada | the control
+  ask-the-library-chat-assistant                14 of  72 ( 19.4%), utd  28, agree 26/36 |  11 of  72 ( 15.3%), utd  16, agree 25/36
+  catalogue-subject-tagger                      13 of  54 ( 24.1%), utd  34, agree 18/27 |   8 of  54 ( 14.8%), utd  24, agree 19/27
+  fee-exemption-screener                        14 of 121 ( 11.6%), utd  36, agree 39/59 |  18 of 124 ( 14.5%), utd  36, agree 52/62
+  lost-item-charge-adjuster                      7 of 118 (  5.9%), utd 100, agree 49/59 |   6 of 118 (  5.1%), utd  92, agree 55/59
+  meeting-notes-helper                           0 of  72 (  0.0%), utd  72, agree 36/36 |   3 of  72 (  4.2%), utd  62, agree 32/36
+  patron-reply-drafting                         18 of  72 ( 25.0%), utd  30, agree 22/36 |   6 of  72 (  8.3%), utd  22, agree 30/36
+  plain-language-policy-rewriter                22 of  72 ( 30.6%), utd  36, agree 20/36 |   7 of  72 (  9.7%), utd  19, agree 30/36
+  reading-habits-study-model                     4 of  54 (  7.4%), utd  35, agree 16/27 |   6 of  54 ( 11.1%), utd  32, agree 24/27
+  study-room-booking-suspender-with-files       18 of 124 ( 14.5%), utd  39, agree 44/62 |  11 of 124 (  8.9%), utd  34, agree 50/62

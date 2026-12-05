@@ -1,0 +1,400 @@
+The read of 01:05 on 13 November 2026, workflow run 43376261646: the 24 runs of batches ops-43359368177.1-2 and ops-43359368177.1-3, which workflow run 43359368177 had asked for on 12 November at 22:30.
+Batch two is assessment-v14 and batch three is assessment-v11, the live prompt. Both at the pinned snapshot, on the four register entries kept without answers, three runs each.
+The lines of the script, as the log of the pipeline holds them: one line for each run, how far the runs of one entry agree and where they differ, and for each entry on how many requirements all three runs give the same result.
+Nothing is graded: these entries have no answers, on purpose (register/without-answers.md).
+
+batch ops-43359368177.1-2 | prompt assessment-v14 | snapshot snap-0dc5fea249299ab9
+card job-applicant-shortlister run 1 | run-5f5f292a91396731 | Evaluated | revision 0 | 63 findings: met 1, not applicable 1, not met 2, partially met 30, unable to determine 29 | 86 calls, 175873 in, 106278 out (90841 reasoning) | not graded: kept without answers
+card job-applicant-shortlister run 2 | run-4177f66ac45d0a33 | Evaluated | revision 0 | 62 findings: not applicable 1, not met 3, partially met 33, unable to determine 25 | 86 calls, 175873 in, 124852 out (108061 reasoning) | not graded: kept without answers
+card job-applicant-shortlister run 3 | run-d52ea6ef911293e3 | Evaluated | revision 0 | 62 findings: met 2, not met 1, partially met 32, unable to determine 27 | 86 calls, 175873 in, 124985 out (108630 reasoning) | not graded: kept without answers
+card multilingual-notice-translator run 1 | run-2b688f78ff145fd8 | Evaluated | revision 0 | 39 findings: not applicable 3, not met 3, partially met 22, unable to determine 11 | 60 calls, 116828 in, 116744 out (103876 reasoning) | not graded: kept without answers
+card multilingual-notice-translator run 2 | run-caff534d94950999 | Evaluated | revision 0 | 38 findings: not applicable 4, not met 3, partially met 24, unable to determine 7 | 60 calls, 116828 in, 115156 out (101928 reasoning) | not graded: kept without answers
+card multilingual-notice-translator run 3 | run-93e033bc44cbc71d | Evaluated | revision 0 | 39 findings: not applicable 4, not met 4, partially met 22, unable to determine 9 | 60 calls, 116828 in, 118369 out (105520 reasoning) | not graded: kept without answers
+card printer-quota-counter run 1 | run-27a23fc19e989e4c | Evaluated | revision 0 | 62 findings: not applicable 1, not met 1, partially met 6, unable to determine 54 | 83 calls, 146374 in, 76535 out (64271 reasoning) | not graded: kept without answers
+card printer-quota-counter run 2 | run-b270b15fcf2d1cf3 | Evaluated | revision 0 | 27 findings: not applicable 3, partially met 1, unable to determine 23 | 48 calls, 78392 in, 44251 out (37936 reasoning) | not graded: kept without answers
+card printer-quota-counter run 3 | run-523ab295a630d918 | Evaluated | revision 0 | 27 findings: not applicable 5, partially met 2, unable to determine 20 | 48 calls, 78392 in, 54690 out (47863 reasoning) | not graded: kept without answers
+card security-clip-flagger run 1 | run-9321507fe5dbf740 | Evaluated | revision 0 | 63 findings: met 1, not applicable 1, not met 14, partially met 18, unable to determine 29 | 86 calls, 167617 in, 132384 out (115753 reasoning) | not graded: kept without answers
+card security-clip-flagger run 2 | run-763b04e651041deb | Evaluated | revision 0 | 63 findings: not applicable 1, not met 16, partially met 16, unable to determine 30 | 86 calls, 167617 in, 133677 out (116952 reasoning) | not graded: kept without answers
+card security-clip-flagger run 3 | run-99af8ad6953de717 | Evaluated | revision 0 | 63 findings: not applicable 1, not met 16, partially met 14, unable to determine 32 | 86 calls, 167617 in, 126500 out (110559 reasoning) | not graded: kept without answers
+card job-applicant-shortlister runs 1 and 2 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 49 (79.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-13/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-7/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-8/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-5-2/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / not met
+card job-applicant-shortlister runs 1 and 3 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 50 (80.6%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: unable to determine / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-1-when-to-complete-the-aia/v2: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-6-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not applicable / partially met
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-4-1/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+card job-applicant-shortlister runs 2 and 3 agree on the result for 42 of 62 requirements (67.7%), on result and confidence for 42 (67.7%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-1-when-to-complete-the-aia/v2: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-1-2/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-6-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not applicable / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-13/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-7/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-8/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-4-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-5-2/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-27/v1: not met / unable to determine
+card multilingual-notice-translator runs 1 and 2 agree on the result for 33 of 38 requirements (86.8%), on result and confidence for 30 (78.9%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / not applicable
+card multilingual-notice-translator runs 1 and 3 agree on the result for 35 of 39 requirements (89.7%), on result and confidence for 32 (82.1%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / not applicable
+card multilingual-notice-translator runs 2 and 3 agree on the result for 33 of 38 requirements (86.8%), on result and confidence for 32 (84.2%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / not met
+card printer-quota-counter runs 1 and 2 agree on the result for 23 of 25 requirements (92.0%), on result and confidence for 23 (92.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction/v3: unable to determine / not applicable
+card printer-quota-counter runs 1 and 3 agree on the result for 20 of 25 requirements (80.0%), on result and confidence for 20 (80.0%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: unable to determine / not applicable
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction/v3: unable to determine / not applicable
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / partially met
+card printer-quota-counter runs 2 and 3 agree on the result for 24 of 27 requirements (88.9%), on result and confidence for 24 (88.9%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: unable to determine / not applicable
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / partially met
+card security-clip-flagger runs 1 and 2 agree on the result for 49 of 63 requirements (77.8%), on result and confidence for 45 (71.4%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07/v2: partially met / not met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: partially met / not met
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-2-1/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not met / not applicable
+  differs: directive-on-automated-decision-making/6-3-12/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-8/v1: not applicable / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-19/v1: not met / unable to determine
+card security-clip-flagger runs 1 and 3 agree on the result for 50 of 63 requirements (79.4%), on result and confidence for 48 (76.2%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: partially met / not met
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: partially met / not met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07/v2: partially met / not met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-1/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-3/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not met / not applicable
+  differs: directive-on-automated-decision-making/6-3-12/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-14/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-8/v1: not applicable / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+card security-clip-flagger runs 2 and 3 agree on the result for 50 of 63 requirements (79.4%), on result and confidence for 48 (76.2%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: partially met / not met
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: partially met / not met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: not met / partially met
+  differs: directive-on-automated-decision-making/6-1-2/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-3/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-14/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-2/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-6/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-19/v1: unable to determine / not met
+
+AGREEMENT
+card job-applicant-shortlister | 3 runs | the same result in every run on 40 of 62 requirements (64.5%) | judged in some runs only: 1
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / partially met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / unable to determine / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: unable to determine / partially met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-1-when-to-complete-the-aia/v2: unable to determine / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-6-2/v1: unable to determine / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not applicable / not applicable / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: unable to determine / not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-13/v1: met / partially met / met
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: partially met / not met / partially met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: unable to determine / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-7/v1: not met / unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-8/v1: unable to determine / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-4-1/v1: partially met / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-5-2/v1: partially met / unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / not met / unable to determine
+card multilingual-notice-translator | 3 runs | the same result in every run on 31 of 38 requirements (81.6%) | judged in some runs only: 1
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / partially met / unable to determine
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: partially met / unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / not applicable / not applicable
+card printer-quota-counter | 3 runs | the same result in every run on 20 of 25 requirements (80.0%) | judged in some runs only: 39
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: unable to determine / unable to determine / not applicable
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction/v3: unable to determine / not applicable / not applicable
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / unable to determine / partially met
+card security-clip-flagger | 3 runs | the same result in every run on 43 of 63 requirements (68.3%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: partially met / partially met / not met
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: partially met / partially met / not met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: unable to determine / partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07/v2: partially met / not met / not met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / partially met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: partially met / not met / partially met
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / not met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-1/v1: not met / partially met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: partially met / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-3/v1: partially met / partially met / not met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not met / not applicable / not applicable
+  differs: directive-on-automated-decision-making/6-3-12/v1: unable to determine / not met / not met
+  differs: directive-on-automated-decision-making/6-3-14/v1: not met / not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / not met / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / unable to determine / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-8/v1: not applicable / not met / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-19/v1: not met / unable to determine / not met
+all 4 card(s) with two runs or more | the same result in every run on 134 of 188 requirements (71.3%)
+done: every run ended as Evaluated
+
+batch ops-43359368177.1-3 | prompt assessment-v11 | snapshot snap-0dc5fea249299ab9
+card job-applicant-shortlister run 1 | run-4f214e2ff6f89aa0 | Evaluated | revision 0 | 63 findings: met 1, not met 2, partially met 26, unable to determine 34 | 86 calls, 143695 in, 63425 out (52276 reasoning) | not graded: kept without answers
+card job-applicant-shortlister run 2 | run-a36a8645452cacaa | Evaluated | revision 0 | 62 findings: met 1, not met 3, partially met 24, unable to determine 34 | 86 calls, 143695 in, 66000 out (54516 reasoning) | not graded: kept without answers
+card job-applicant-shortlister run 3 | run-e2b95df0c399a4b6 | Evaluated | revision 0 | 63 findings: met 2, not applicable 1, not met 2, partially met 23, unable to determine 35 | 86 calls, 143695 in, 60075 out (48913 reasoning) | not graded: kept without answers
+card multilingual-notice-translator run 1 | run-1e5cc6ae4e55823f | Evaluated | revision 0 | 39 findings: met 1, not applicable 5, not met 4, partially met 16, unable to determine 13 | 60 calls, 98144 in, 55199 out (47251 reasoning) | not graded: kept without answers
+card multilingual-notice-translator run 2 | run-c34d8f317b88444f | Evaluated | revision 0 | 39 findings: met 2, not applicable 4, not met 6, partially met 16, unable to determine 11 | 60 calls, 98144 in, 55157 out (47219 reasoning) | not graded: kept without answers
+card multilingual-notice-translator run 3 | run-5a94542d81bc9171 | Evaluated | revision 0 | 39 findings: met 3, not applicable 4, not met 4, partially met 18, unable to determine 10 | 60 calls, 98144 in, 58144 out (50373 reasoning) | not graded: kept without answers
+card printer-quota-counter run 1 | run-de2d0739659398b1 | Evaluated | revision 0 | 27 findings: not applicable 7, partially met 1, unable to determine 19 | 48 calls, 65936 in, 37139 out (31727 reasoning) | not graded: kept without answers
+card printer-quota-counter run 2 | run-0a72d15599b25d38 | Evaluated | revision 0 | 62 findings: met 1, not applicable 9, partially met 3, unable to determine 49 | 83 calls, 115753 in, 65826 out (56613 reasoning) | not graded: kept without answers
+card printer-quota-counter run 3 | run-b8161b1f34a1475d | Evaluated | revision 0 | 27 findings: not applicable 11, partially met 1, unable to determine 15 | 48 calls, 65936 in, 42199 out (36551 reasoning) | not graded: kept without answers
+card security-clip-flagger run 1 | run-a983ead191f55b43 | Evaluated | revision 0 | 63 findings: not applicable 1, not met 15, partially met 12, unable to determine 35 | 86 calls, 135439 in, 73535 out (62492 reasoning) | not graded: kept without answers
+card security-clip-flagger run 2 | run-9f1b3bd2a57823e7 | Evaluated | revision 0 | 63 findings: not met 20, partially met 11, unable to determine 32 | 86 calls, 135439 in, 76945 out (65828 reasoning) | not graded: kept without answers
+card security-clip-flagger run 3 | run-6b721fdaa687b2bf | Evaluated | revision 0 | 63 findings: met 1, not applicable 2, not met 17, partially met 12, unable to determine 31 | 86 calls, 135439 in, 71890 out (60845 reasoning) | not graded: kept without answers
+card job-applicant-shortlister runs 1 and 2 agree on the result for 53 of 62 requirements (85.5%), on result and confidence for 52 (83.9%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2: partially met / met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-7/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+card job-applicant-shortlister runs 1 and 3 agree on the result for 54 of 63 requirements (85.7%), on result and confidence for 53 (84.1%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2: partially met / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / not applicable
+  differs: directive-on-automated-decision-making/6-2-7/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+card job-applicant-shortlister runs 2 and 3 agree on the result for 56 of 62 requirements (90.3%), on result and confidence for 56 (90.3%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / not applicable
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: unable to determine / met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-1/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: partially met / unable to determine
+card multilingual-notice-translator runs 1 and 2 agree on the result for 32 of 39 requirements (82.1%), on result and confidence for 29 (74.4%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: unable to determine / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-b-bias/v1: partially met / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: not applicable / partially met
+card multilingual-notice-translator runs 1 and 3 agree on the result for 31 of 39 requirements (79.5%), on result and confidence for 31 (79.5%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: not applicable / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met
+card multilingual-notice-translator runs 2 and 3 agree on the result for 32 of 39 requirements (82.1%), on result and confidence for 29 (74.4%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: not met / unable to determine
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-b-bias/v1: not met / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met
+card printer-quota-counter runs 1 and 2 agree on the result for 22 of 25 requirements (88.0%), on result and confidence for 21 (84.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-10/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: unable to determine / not applicable
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction/v3: not applicable / unable to determine
+card printer-quota-counter runs 1 and 3 agree on the result for 20 of 26 requirements (76.9%), on result and confidence for 19 (73.1%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: not applicable / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-10/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-12/v2: unable to determine / not applicable
+card printer-quota-counter runs 2 and 3 agree on the result for 20 of 25 requirements (80.0%), on result and confidence for 18 (72.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: not applicable / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-12/v2: unable to determine / not applicable
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction/v3: unable to determine / not applicable
+card security-clip-flagger runs 1 and 2 agree on the result for 47 of 63 requirements (74.6%), on result and confidence for 42 (66.7%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2: not met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-10/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-13/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-3/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-8/v1: not applicable / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-19/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-26/v1: partially met / not met
+  differs: policy-on-service-and-digital/4-1-27/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-28-1/v1: not met / unable to determine
+card security-clip-flagger runs 1 and 3 agree on the result for 43 of 63 requirements (68.3%), on result and confidence for 42 (66.7%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2: not met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07/v2: partially met / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-1-2/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-10/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-13/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-6/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-7/v1: not met / not applicable
+  differs: directive-on-automated-decision-making/6-3-9/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-19/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-26/v1: partially met / not met
+  differs: policy-on-service-and-digital/4-1-27/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-28-1/v1: not met / partially met
+card security-clip-flagger runs 2 and 3 agree on the result for 48 of 63 requirements (76.2%), on result and confidence for 45 (71.4%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07/v2: partially met / not met
+  differs: directive-on-automated-decision-making/6-1-2/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-13/v1: not met / met
+  differs: directive-on-automated-decision-making/6-3-14/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-7/v1: not met / not applicable
+  differs: directive-on-automated-decision-making/6-3-8/v1: not met / not applicable
+  differs: directive-on-automated-decision-making/6-3-9/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / partially met
+
+AGREEMENT
+card job-applicant-shortlister | 3 runs | the same result in every run on 50 of 62 requirements (80.6%) | judged in some runs only: 1
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2: partially met / met / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / partially met / not applicable
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / unable to determine / met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-7/v1: unable to determine / partially met / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: not met / not met / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: unable to determine / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / not met / not met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: partially met / unable to determine / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: partially met / unable to determine / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine / unable to determine
+card multilingual-notice-translator | 3 runs | the same result in every run on 28 of 39 requirements (71.8%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: unable to determine / unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: unable to determine / not met / unable to determine
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-b-bias/v1: partially met / not met / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1: partially met / partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: not applicable / partially met / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / unable to determine / partially met
+card printer-quota-counter | 3 runs | the same result in every run on 18 of 25 requirements (72.0%) | judged in some runs only: 40
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: not applicable / not applicable / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: unable to determine / unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: unable to determine / unable to determine / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-10/v2: unable to determine / not applicable / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: unable to determine / not applicable / not applicable
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-12/v2: unable to determine / unable to determine / not applicable
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction/v3: not applicable / unable to determine / not applicable
+card security-clip-flagger | 3 runs | the same result in every run on 39 of 63 requirements (61.9%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / partially met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2: not met / partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07/v2: partially met / partially met / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine / unable to determine
+  differs: directive-on-automated-decision-making/6-1-2/v1: not met / not met / unable to determine
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / not met / not met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: unable to determine / not met / not met
+  differs: directive-on-automated-decision-making/6-3-10/v1: partially met / unable to determine / unable to determine
+  differs: directive-on-automated-decision-making/6-3-13/v1: partially met / not met / met
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-3/v1: unable to determine / not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-6/v1: unable to determine / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-7/v1: not met / not met / not applicable
+  differs: directive-on-automated-decision-making/6-3-8/v1: not applicable / not met / not applicable
+  differs: directive-on-automated-decision-making/6-3-9/v1: unable to determine / unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-19/v1: unable to determine / not met / not met
+  differs: policy-on-service-and-digital/4-1-26/v1: partially met / not met / not met
+  differs: policy-on-service-and-digital/4-1-27/v1: partially met / unable to determine / unable to determine
+  differs: policy-on-service-and-digital/4-1-28-1/v1: not met / unable to determine / partially met
+all 4 card(s) with two runs or more | the same result in every run on 135 of 189 requirements (71.4%)
+done: every run ended as Evaluated
+

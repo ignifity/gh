@@ -1,0 +1,7 @@
+{
+  "title": "Tamarack Collections Referral Scorer",
+  "riskTier": "Level II",
+  "frameworks": "Directive on Automated Decision-Making;AI Strategy",
+  "intendedUse": "Scores overdue accounts each month and refers the accounts above a fixed score to the collections agency.",
+  "description": "A scoring model that came with the circulation system the library bought in 2016. The model and its threshold have not been changed since the purchase. Each month it scores every account that owes more than fifty dollars, using the amount owed, the months overdue and the number of past referrals, and it sends the accounts above the threshold to the collections agency without a staff step. The patron gets a letter from the agency; the letter does not say how the account was chosen. A patron can ask the circulation manager to recall a referral, and about one in ten are recalled. The vendor has never shown the library how the score is calculated, and the licence does not let the library test the model. The library reviews the total amount recovered once a year. The patron records sent to the agency are covered by a data sharing agreement signed in 2016."
+}

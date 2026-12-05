@@ -1,0 +1,77 @@
+{
+  "comment": "The five minimum documents from the challenge notice (outcome 4A), which every system is assessed against, and after them what the organization added for the systems whose cards name it (outcome 4B). The name is the canonical token: it must equal the register's frameworks values and the documents.name column, because the retrieval filter is equality on it. The indexer fetches each url into the organization's Blob container; nothing of the texts lives in this repository. A document whose url is only an index of its own pages lists them under pages, and so does a document with guidance the Government publishes on a page of its own; each page is fetched, kept raw and chunked under the document's name, with its own url as the citation. split \"list-items\" makes each item of a list its own requirement; split \"clauses\" (a document or a page) makes each numbered clause its own requirement, and each row of a table in a section without clauses (findings F12).",
+  "documents": [
+    {
+      "name": "Policy on Service and Digital",
+      "titleFr": "Politique sur les services et le numérique",
+      "url": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603",
+      "urlFr": "https://www.tbs-sct.canada.ca/pol/doc-fra.aspx?id=32603",
+      "type": "standard",
+      "split": "clauses"
+    },
+    {
+      "name": "Directive on Automated Decision-Making",
+      "titleFr": "Directive sur la prise de décisions automatisée",
+      "url": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32592",
+      "urlFr": "https://www.tbs-sct.canada.ca/pol/doc-fra.aspx?id=32592",
+      "type": "standard",
+      "split": "clauses",
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-scope-directive-automated-decision-making.html",
+          "urlFr": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/guide-portee-directive-prise-decisions-automatisee.html",
+          "note": "Guide on the Scope of the Directive on Automated Decision-Making: the Government's own guidance on which systems the Directive covers. It places no requirement on a system, so none of its chunks is judged. Its sections are read beside the Directive's scope clauses, as detail the role file attaches to them (decisions, 11 Nov 2026)."
+        }
+      ]
+    },
+    {
+      "name": "Algorithmic Impact Assessment",
+      "titleFr": "Évaluation de l'incidence algorithmique",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html",
+      "urlFr": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/prise-decisions-automatisee/evaluation-incidence-algorithmique.html",
+      "type": "guideline"
+    },
+    {
+      "name": "AI Strategy",
+      "titleFr": "Stratégie en matière d'IA pour la fonction publique fédérale 2025-2027",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/gc-ai-strategy-full-text.html",
+      "urlFr": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/gc-ai-strategie-texte-integral.html",
+      "type": "guideline"
+    },
+    {
+      "name": "AI ethics",
+      "titleFr": "Éthique et responsabilités en matière d'IA",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities.html",
+      "urlFr": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/ethique-responsabilites-matiere-ia.html",
+      "type": "principle",
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html",
+          "urlFr": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/principes.html",
+          "split": "list-items",
+          "note": "Guiding principles for the use of AI in government: twelve principles in one numbered list, one requirement each."
+        },
+        {
+          "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/guide-departmental-ai-responsibilities.html",
+          "urlFr": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/guide-responsabilites-ministerielles-matiere-ia.html",
+          "note": "Guide on Departmental AI Responsibilities: advisory guidance to departments, sectioned by heading; mostly not applicable to one system, indexed because the instrument links it as its responsibilities half."
+        }
+      ]
+    },
+    {
+      "name": "Guide on the use of generative artificial intelligence",
+      "titleFr": "Guide sur l'utilisation de l'intelligence artificielle générative",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html",
+      "urlFr": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/ia-generative/guide-utilisation-intelligence-artificielle-generative.html",
+      "type": "guideline",
+      "note": "Added on 11 November 2026 as the first document beside the five (outcome 4B). It is guidance of the Treasury Board of Canada Secretariat, and the page of Shared Services Canada on aligning with GC-wide guidance names it. A system is assessed against it when its card names it: the Tamarack Overdue Notice Assistant drafts notices with a language model."
+    }
+  ],
+  "retired": [
+    {
+      "name": "Digital Standards",
+      "on": "2026-11-13",
+      "why": "It was added on this day to show on the prototype how a framework is retired (outcome 4A), on the owner's yes, and it is taken out now that the proof is made. One card named it and was assessed against it and approved. Its requirements stay in the snapshot they were published in."
+    }
+  ]
+}

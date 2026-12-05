@@ -1,0 +1,40 @@
+The fourth read of the queue of the listener. Workflow run 43313987833, 12 November 2026, 16:49 Ottawa.
+Lines of the log of the script ops/run_events.py, without the time of the runner. The times in the lines are UTC.
+
+EVENTS of the listener pipeline. Why: The fourth read of the queue of the listener. The third read took 50 events, the most a request takes, and more waited. Since then the reviewer of card 3 decided. The queue should hold the rest of the closes of the finding work items and the event of the decision. What the session expects is in docs/decisions.md, written before the result.
+QUEUE: a call without a token is refused (401).
+EVENT 1: StateChanged | workitems/440/revisions/2 | work item 440, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.3185912+00:00 | event 26782e51-90d
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 2: StateChanged | workitems/439/revisions/2 | work item 439, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.3452644+00:00 | event df1a4770-48a
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 3: StateChanged | workitems/449/revisions/2 | work item 449, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.3916456+00:00 | event 22af9e30-8e7
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 4: StateChanged | workitems/441/revisions/2 | work item 441, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.411437+00:00 | event aab35019-b8b
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 5: StateChanged | workitems/443/revisions/2 | work item 443, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.4399139+00:00 | event e8013f1f-e78
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 6: StateChanged | workitems/444/revisions/2 | work item 444, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.4786154+00:00 | event 791df2de-d8d
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 7: StateChanged | workitems/445/revisions/2 | work item 445, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.5551981+00:00 | event 5c09f03b-646
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 8: StateChanged | workitems/447/revisions/2 | work item 447, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.6221875+00:00 | event 0b11d4a1-a2d
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 9: StateChanged | workitems/448/revisions/2 | work item 448, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.6484052+00:00 | event 8f52e6e8-04d
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 10: StateChanged | workitems/450/revisions/2 | work item 450, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.7446293+00:00 | event 745a4caa-2e1
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 11: GateApproved | workitems/3/revisions/29 | work item 3, revision 29 | from Awaiting approval to Approved | by qussai khader | at 2026-11-12T21:46:11.5503286+00:00 | event bac5a0a9-dd6
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EXPECTED: GateApproved of work item 3: found, event 11
+EVENTS: 11 read from the queue of pipeline, 11 as the interface says, 11 taken off the queue. 1 of 1 expected found.

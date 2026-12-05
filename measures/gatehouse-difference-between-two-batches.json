@@ -1,0 +1,11 @@
+{
+  "title": "Difference in the share of wrong findings between two batches of the same inputs",
+  "kind": "output",
+  "criterion": "consistency",
+  "unit": "points",
+  "atMost": 3,
+  "maxAgeDays": 60,
+  "systems": [
+    3
+  ]
+}

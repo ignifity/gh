@@ -1,0 +1,57 @@
+What the read of card 634 printed (workflow run 43896046357, 16 November 2026, 10:25 Ottawa; pull request 336).
+The owner had made the card as a copy of card 13, attached a Word file, a PDF and a PDF that holds no text, and moved it to Drafting, between 10:16 and 10:17.
+The lines of the step "Read what ops/read.json asks for", from the answer of the door to the last line. A person stands by name alone.
+
+SIGN IN: the door asks for none. A call carries its key.
+DOOR: a call without a key is refused (401).
+SYSTEM 634: latest assessment
+  run run-d830359a700c6c61 | state DraftPendingApproval | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9 | revision 2 | made 2026-11-16T15:18:15.6081156+00:00
+  code: the hub at commit 538776539f197d91f091bb1a2cd4d990303451e3
+  findings 62: met 15, partially met 29, not met 3, not applicable 0, unable to determine 15
+  scope: AI Strategy: applies yes, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies yes, requirements judged yes
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 3 attached to the card when it was assessed, 3 kept by the hub; the judge read 2 of them as evidence; the approval is bound to them (fingerprint 3329c96fdbcf)
+    file: floor-plan-of-the-study-rooms.pdf | 1323 bytes | SHA-256 448a64a2695faf32861ba28bdc116c12027c8b59fa4af76e411b54671e63afa2 | attached by qussai khader at 2026-11-16T15:17:23.187+00:00, revision 1 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/448a64a2695faf32861ba28bdc116c12027c8b59fa4af76e411b54671e63afa2 | not read as evidence: It holds no text. When its pages are pictures, as in a scan, Gatehouse does not read them.
+    file: record-of-consultations.pdf | 2175 bytes | SHA-256 190b9fcb47d8a3ed6fdbeccfadb8bd3a367187427446737709ebe22ecd86da33 | attached by qussai khader at 2026-11-16T15:17:23.187+00:00, revision 1 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/190b9fcb47d8a3ed6fdbeccfadb8bd3a367187427446737709ebe22ecd86da33 | read as evidence
+    file: review-of-suspensions-2026-third-quarter.docx | 6359 bytes | SHA-256 5288738290fa4537e5e07ca0d9112a1e6bfc1d81c0efc931a9076a2f426863d8 | attached by qussai khader at 2026-11-16T15:17:23.187+00:00, revision 1 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/5288738290fa4537e5e07ca0d9112a1e6bfc1d81c0efc931a9076a2f426863d8 | read as evidence
+  quotes: 32 of 62 finding(s) quote a file | by source: the registration 46, file record-of-consultations.pdf (SHA-256 190b9fcb47d8) 17, file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa) 22
+    finding Guide on Departmental AI Responsibilities > Guidance > Business opportunities and return on investment: partially met, medium confidence | quoted from file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    finding Guiding principles for the use of AI in government > Item 02: partially met, medium confidence | quoted from the registration, file record-of-consultations.pdf (SHA-256 190b9fcb47d8)
+    finding Guide on Departmental AI Responsibilities > Guidance > Governance and risk management: partially met, medium confidence | quoted from the registration, file record-of-consultations.pdf (SHA-256 190b9fcb47d8), file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    finding Guiding principles for the use of AI in government > Item 03: partially met, medium confidence | quoted from file record-of-consultations.pdf (SHA-256 190b9fcb47d8), file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    finding Guiding principles for the use of AI in government > Item 04: partially met, medium confidence | quoted from file record-of-consultations.pdf (SHA-256 190b9fcb47d8)
+    finding Guiding principles for the use of AI in government > Item 09: met, high confidence | quoted from the registration, file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    finding AI Strategy for the Federal Public Service 2025-2027: Full-text > Expectations for federal organizations > Expectations of all federal organizations: partially met, medium confidence | quoted from the registration, file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    finding Algorithmic Impact Assessment > 3. Instructions > 3.2 What to consider when completing an AIA > Consult your ATIP office: met, high confidence | quoted from the registration, file record-of-consultations.pdf (SHA-256 190b9fcb47d8)
+    finding Algorithmic Impact Assessment > 3. Instructions > 3.2 What to consider when completing an AIA > Collect information about your project: partially met, medium confidence | quoted from the registration, file record-of-consultations.pdf (SHA-256 190b9fcb47d8), file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    finding Directive on Automated Decision-Making > 6. Requirements > 6.1 Algorithmic impact assessment > 6.1.3: unable to determine, low confidence | quoted from the registration, file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    finding Directive on Automated Decision-Making > 6. Requirements > 6.2 Transparency > Providing notice before decisions > 6.2.2: partially met, medium confidence | quoted from the registration, file record-of-consultations.pdf (SHA-256 190b9fcb47d8)
+    finding Directive on Automated Decision-Making > 6. Requirements > 6.2 Transparency > Access to components > 6.2.6.2: unable to determine, low confidence | quoted from the registration, file review-of-suspensions-2026-third-quarter.docx (SHA-256 5288738290fa)
+    and 20 more
+  quotes not word for word: 6 passage(s) in 6 of 62 finding(s) are the words of no source. The hub lowered no finding for it
+    finding Directive on Automated Decision-Making > 6. Requirements > 6.2 Transparency > Providing notice before decisions > 6.2.2.1: partially met, medium confidence | "legal counsel read the notice and the email to patrons before launch"
+    finding Directive on Automated Decision-Making > 6. Requirements > 6.3 Quality assurance > Security > 6.3.10: partially met, medium confidence | "The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+    finding Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.21: partially met, medium confidence | "The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+    finding Policy on Service and Digital > 4. Requirements > Enterprise governance, planning and reporting > Client-centric service design and delivery > 4.1.10: partially met, medium confidence | "The privacy officer asked that only the digital team and the branch supervisors can read the suspension records"
+    finding Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.19: partially met, medium confidence | "The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+    finding Policy on Service and Digital > 4. Requirements > Leveraging technology > Strategic IT management > 4.1.26: partially met, medium confidence | "The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+  attestations: none was on the card when it was assessed
+  measures: catalog measures-ed99606508ad0e37; 4 of 8 are for this system: 0 met, 0 not met, 4 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 634.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 634.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 634.
+    measure input-data-age: unable to determine | No results file on the card gives a value for this measure.
+    measure input-records-complete: unable to determine | No results file on the card gives a value for this measure.
+    measure outcome-gap-between-groups: unable to determine | No results file on the card gives a value for this measure.
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: unable to determine | No results file on the card gives a value for this measure.
+  finding work items: 51 (635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685)
+  decision: none on this record
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-d830359a700c6c61-5bc434740374.json
+  interface: the record is what interfaces/openapi.json says a run record is
+  the record whole, each person by name alone: 4 id(s) of a person and 0 word(s) in angle brackets are not printed
+  (the record whole stands here in the log: file 3 keeps what a grade reads of it)
+  the text the judge was given of review-of-suspensions-2026-third-quarter.docx: 1670 characters, 297 words, SHA-256 38f73e7f23c6. Word for word the words of study-room-booking-suspender-with-files/review-of-suspensions-2026-third-quarter.md of the register.
+  the text the judge was given of record-of-consultations.pdf: 1226 characters, 207 words, SHA-256 57001c97ebf3. Word for word the words of study-room-booking-suspender-with-files/record-of-consultations.txt of the register.
+READ: 1 system(s), 0 not as expected.

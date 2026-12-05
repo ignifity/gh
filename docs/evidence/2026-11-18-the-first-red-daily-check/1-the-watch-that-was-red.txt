@@ -1,0 +1,23 @@
+What the watch of the official pages printed (workflow run 44376491646, 18 November 2026, 14:04 Ottawa; started by the schedule of the pipeline, at commit 8e5ccf4): the first daily check that was red and was no rehearsal.
+Nobody asked for it, so nothing was expected of it in the log. Its time is 10:47 UTC, and it started at 19:04 UTC, 8 hours and 17 minutes later.
+The lines of the step that runs the indexer, from the reason to the line on which it stopped, and then the one line of the step that tells a person. Left out: the lines that begin with two spaces and a bar, which hold text of the Crown, the report in JSON, which says the same, and the lines in which GitHub lists what the last step was given: on that day one of them showed the name of an account.
+
+reason: The daily watch of the official pages, started by the schedule of the pipeline. Nobody asked for it by pull request: it asks whether the pages of the standards still give what is published. It publishes nothing.
+SIGN IN: the door asks for none. A call carries its key.
+dry run:
+  PredictedSnapshotId snap-5af64e69074eb751 | SnapshotId None | total 382
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped False | chunks 23 | written 1 | new 1 | retire 0 | changed 0 | roles context 8, drop 14, judge 14 | without a role 1
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | RETIRED on 2026-11-13 | nothing of it is published | why: It was added on this day to show on the prototype how a framework is retired (outcome 4A), on the owner's yes, and it is taken out now that the proof is made. One card named it and was assessed against it and approved. Its requirements stay in the snapshot they were published in.
+TEXTS-BEGIN: what a publish would add, 1 chunk(s)
+TEXT ai-ethics/ai-ethics-and-responsibilities-guide-on-de-identification/v1
+  title: AI ethics and responsibilities > Guide on De-Identification
+  role: none
+TEXTS-END
+STOP: a role file must name every chunk; without a role: AI ethics: ai-ethics-and-responsibilities-guide-on-de-identification
+
+TELL: the check of the official pages against what is published is red. Issue 352 was opened, and assigned to the person the repository names.

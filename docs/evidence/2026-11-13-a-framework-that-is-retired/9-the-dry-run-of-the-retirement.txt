@@ -1,0 +1,19 @@
+The manifest names the Digital Standards as retired. Workflow run 43479386151, 13 November 2026, 13:06 to 13:13 Ottawa, green. It waited for the deploy of the same merge.
+Lines of the log of the script ops/run_indexer.py, without the time of the runner.
+
+{
+  "action": "dry-run",
+  "expect": "snap-0dc5fea249299ab9",
+  "reason": "The dry run of the retirement of the Digital Standards (essential outcome 4A; Qussai's yes of 13 November). The manifest lists the document under retired, and its role file is gone. The run must be green, fetch nothing of the document, and say in a line of its own that a publish retires its 11 requirements. The id a publish would give must be the one of the snapshot from before the document was added, because the six other documents did not change. Nothing is published, and the hub stays on its pinned snapshot. What the session expects is in docs/decisions.md, written before the result."
+}
+dry run:
+  PredictedSnapshotId snap-0dc5fea249299ab9 | SnapshotId None | total 381
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 14, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | RETIRED on 2026-11-13 | a publish retires all 11 requirement(s) of it that are published | why: It was added on this day to show on the prototype how a framework is retired (outcome 4A), on the owner's yes, and it is taken out now that the proof is made. One card named it and was assessed against it and approved. Its requirements stay in the snapshot they were published in.
+TEXTS-BEGIN: what a publish would add, 0 chunk(s)
+TEXTS-END

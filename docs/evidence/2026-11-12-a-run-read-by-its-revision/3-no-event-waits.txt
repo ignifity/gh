@@ -1,0 +1,5 @@
+The read of the queue of the listener of 18:45, workflow run 43331516100, 12 November 2026. The lines of the script, as the log of the pipeline holds them.
+
+QUEUE: a call without a token is refused (401).
+No event waits on the queue of pipeline.
+EVENTS: 0 read from the queue of pipeline, 0 as the interface says, 0 taken off the queue. Nothing was expected by name.

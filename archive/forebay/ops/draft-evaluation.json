@@ -1,0 +1,20 @@
+{
+  "reason": "The read of the one read of the held out cards of gate 1 of Forebay, on prompt version forebay-gate-1-v6: the 6 runs that workflow run 46197115449 asked for. It asks for nothing. It reads each run and grades it by code. Every line names a card by two digits and holds no text of a card or a draft.",
+  "phase": "read",
+  "promptVersion": "forebay-gate-1-v6",
+  "runs": 2,
+  "cards": "held out",
+  "heldOut": "once",
+  "asked": {
+    "batch": "ops-46197115449.1",
+    "runs": {
+      "06/1": "run-ce92c86b03c25e62",
+      "06/2": "run-0853d7ba614b24ff",
+      "07/1": "run-22fc44ad69808cc1",
+      "07/2": "run-0f63131ba4525b0c",
+      "09/1": "run-c35e5cb182e0ea47",
+      "09/2": "run-f2b396dd37010f1d"
+    }
+  },
+  "timeoutMinutes": 20
+}

@@ -1,0 +1,164 @@
+PS C:\src\cloudagile\gatehouse> git checkout main
+>> git pull
+>> python scripts/gatehouse_process/ensure_aisystem.py --definition process/finding.definition.json --apply
+>> python scripts/gatehouse_process/check_field_rules.py --definition process/finding.definition.json
+>> if ($LASTEXITCODE -eq 2) { python scripts/gatehouse_process/ensure_aisystem.py --definition process/finding.definition.json --without-field-rules --apply }
+>> python scripts/gatehouse_process/ensure_aisystem.py --state-order-only --apply
+>> python scripts/gatehouse_process/check_state_order.py
+>> if ($LASTEXITCODE -eq 2) { python scripts/gatehouse_process/ensure_aisystem.py --state-order-only --without-state-order --apply }
+>> python scripts/gatehouse_process/export_process.py
+>> git checkout -b process-export-rules-in-place
+>> git add process/gatehouse-process.export.json
+>> git commit -m "process: export after the rules"
+>> git push -u origin process-export-rules-in-place
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+remote: Enumerating objects: 107, done.
+remote: Counting objects: 100% (107/107), done.
+remote: Compressing objects: 100% (56/56), done.
+Receiving objects:  70% (75/107)remote: Total 107 (delta 63), reused 84 (delta 50), pack-reused 0 (from 0)
+Receiving objects: 100% (107/107), 802.38 KiB | 9.33 MiB/s, done.
+Resolving deltas: 100% (63/63), completed with 30 local objects.
+From https://github.com/cloudagile-inc/gatehouse
+   a275a3a..db57d9a  main                -> origin/main
+ * [new branch]      after-flag          -> origin/after-flag
+ * [new branch]      after-read          -> origin/after-read
+ * [new branch]      doors-whole-text    -> origin/doors-whole-text
+ * [new branch]      evidence-and-report -> origin/evidence-and-report
+ * [new branch]      evidence-design     -> origin/evidence-design
+ * [new branch]      fake-as-seen        -> origin/fake-as-seen
+ * [new branch]      flag-card-4         -> origin/flag-card-4
+ * [new branch]      pin-v11             -> origin/pin-v11
+ * [new branch]      read-card-6         -> origin/read-card-6
+ * [new branch]      read-override       -> origin/read-override
+Updating a275a3a..db57d9a
+Fast-forward
+ docs/decisions.md                                  |  30 ++
+ docs/evidence-and-measures-design.md               | 183 +++++++++++
+ ...rd-6-in-awaiting-approval-with-its-findings.png | Bin 0 -> 155318 bytes
+ .../2-finding-67-made-by-the-hub.png               | Bin 0 -> 185725 bytes
+ .../3-card-6-approved-the-first-time.png           | Bin 0 -> 156059 bytes
+ .../4-card-6-approved-again-after-the-override.png | Bin 0 -> 179988 bytes
+ .../2026-11-11-findings-and-override/README.md     |  23 ++
+ docs/test-report.md                                | 120 +++++++
+ infra/05-appconfig.bicep                           |   4 +-
+ ops/read.json                                      |  10 +-
+ ops/reassessment.json                              |   4 +-
+ process/README.md                                  |  20 +-
+ scripts/gatehouse_process/check_field_rules.py     | 189 +++++++++++
+ scripts/gatehouse_process/check_state_order.py     |   4 +-
+ scripts/gatehouse_process/ensure_aisystem.py       |  60 +++-
+ src/Gatehouse.Core/GatehouseEvent.cs               |   2 +-
+ src/Gatehouse.Intake/Evaluations.cs                |   8 +-
+ src/Gatehouse.Intake/Reassessments.cs              |   5 +-
+ src/Gatehouse.Intake/RunViews.cs                   |   3 +-
+ .../GatehouseEventParserTests.cs                   |  10 +
+ tests/Gatehouse.Hub.Tests/InterfaceTests.cs        |   8 +-
+ tests/Gatehouse.Hub.Tests/SettingsContractTests.cs |  11 +-
+ tests/Gatehouse.Intake.Tests/EvaluationAskTests.cs |  17 +
+ .../Gatehouse.Intake.Tests/ReassessmentAskTests.cs |  16 +
+ tests/Gatehouse.Intake.Tests/RunReaderTests.cs     |   1 +
+ tests/process/fake_ado.py                          | 137 +++++++-
+ tests/process/test_field_rules.py                  | 352 +++++++++++++++++++++
+ tests/process/test_finding_type.py                 | 115 +++++--
+ tests/process/test_process_scripts.py              |  26 +-
+ tests/process/test_state_order.py                  |  18 +-
+ 30 files changed, 1303 insertions(+), 73 deletions(-)
+ create mode 100644 docs/evidence-and-measures-design.md
+ create mode 100644 docs/evidence/2026-11-11-findings-and-override/1-card-6-in-awaiting-approval-with-its-findings.png
+ create mode 100644 docs/evidence/2026-11-11-findings-and-override/2-finding-67-made-by-the-hub.png
+ create mode 100644 docs/evidence/2026-11-11-findings-and-override/3-card-6-approved-the-first-time.png
+ create mode 100644 docs/evidence/2026-11-11-findings-and-override/4-card-6-approved-again-after-the-override.png
+ create mode 100644 docs/evidence/2026-11-11-findings-and-override/README.md
+ create mode 100644 docs/test-report.md
+ create mode 100644 scripts/gatehouse_process/check_field_rules.py
+ create mode 100644 tests/process/test_field_rules.py
+Organization cloudagile-inc, process Gatehouse
+  type Finding exists (Gatehouse.Finding)
+  would add rule "Gatehouse field rule: a reviewed result needs a reason": Custom.GatehouseReviewedResult has a value: makeRequired Custom.GatehouseOverrideReason
+
+Type yes to make 1 change(s) in cloudagile-inc: yes
+
+Applying
+  type Finding exists (Gatehouse.Finding)
+  add rule "Gatehouse field rule: a reviewed result needs a reason": Custom.GatehouseReviewedResult has a value: makeRequired Custom.GatehouseOverrideReason
+
+APPLIED 1 change(s). Check pass: 0 difference(s) left, 0 warning(s).
+Organization cloudagile-inc, project Gatehouse, process Gatehouse
+81 work item(s) of type Finding. Nothing is saved: each new work item is only validated.
+
+Rule "a reviewed result needs a reason":
+  1. Gatehouse Reviewed Result has a value: no. Gatehouse Override Reason: empty.  taken  as the rule says
+  2. Gatehouse Reviewed Result has a value: yes. Gatehouse Override Reason: empty.  refused  as the rule says
+     the service said: POST /Gatehouse/_apis/wit/workitems/$Finding failed with 400: {"$id":"1","customProperties":{"FieldReferenceName":null,"FieldStatusFlags":"none","ErrorMessage":"TF401320: Rule Error for field Gatehouse Override Reason. Error code: Required, InvalidEmpty.","FieldStatusCode":0,"RuleValidationErrors":[
+  3. Gatehouse Reviewed Result has a value: yes. Gatehouse Override Reason: given.  taken  as the rule says
+No work item was saved: the project holds 81 of type Finding, as before.
+
+RESULT: HELD. 3 tries, 3 as the rules say.
+Organization cloudagile-inc, process Gatehouse
+  would add rule "Gatehouse state order: from New": no move to Awaiting approval, Approved, Rejected
+  would add rule "Gatehouse state order: from Drafting": no move to Approved, Rejected
+  would add rule "Gatehouse state order: from Approved": no move to Rejected
+  would add rule "Gatehouse state order: from Rejected": no move to Awaiting approval, Approved
+
+Type yes to make 4 change(s) in cloudagile-inc: yes
+
+Applying
+  add rule "Gatehouse state order: from New": no move to Awaiting approval, Approved, Rejected
+  add rule "Gatehouse state order: from Drafting": no move to Approved, Rejected
+  add rule "Gatehouse state order: from Approved": no move to Rejected
+  add rule "Gatehouse state order: from Rejected": no move to Awaiting approval, Approved
+
+APPLIED 4 change(s). Check pass: 0 difference(s) left, 0 warning(s).
+Organization cloudagile-inc, project Gatehouse, process Gatehouse
+11 card(s) of type AISystem. Nothing is saved: each move is only validated.
+
+From New (work item 4, "Tamarack Branch Staffing Forecaster"):
+  to Drafting           allowed  as the definition says
+  to Awaiting approval  refused  as the definition says
+  to Approved           refused  as the definition says
+  to Rejected           refused  as the definition says
+
+From Drafting (work item 3, "Gatehouse (the decision log says Gatehouse itself is the first registered system)"):
+  to New                allowed  as the definition says
+  to Awaiting approval  allowed  as the definition says
+  to Approved           refused  as the definition says
+  to Rejected           refused  as the definition says
+
+From Awaiting approval (work item 5, "Tamarack Card Eligibility Screener"):
+  to New                allowed  as the definition says
+  to Drafting           allowed  as the definition says
+  to Approved           allowed  as the definition says
+  to Rejected           allowed  as the definition says
+
+From Approved (work item 6, "Tamarack Overdue Notice Assistant"):
+  to New                allowed  as the definition says
+  to Drafting           allowed  as the definition says
+  to Awaiting approval  allowed  as the definition says
+  to Rejected           refused  as the definition says
+
+From Rejected: no card is in this state, so its 4 moves were not tried.
+
+The hub's own moves: Drafting to Awaiting approval allowed, Approved to Awaiting approval allowed, Approved to New allowed.
+No card was changed: each has the revision it had.
+
+RESULT: HELD. 16 moves tried, 16 as the definition says. 4 not tried (no card in Rejected).
+Wrote C:\src\cloudagile\gatehouse\process\gatehouse-process.export.json (3 changed type(s): Gatehouse.AISystem, Gatehouse.Finding, Gatehouse.Requirement)
+Switched to a new branch 'process-export-rules-in-place'
+[process-export-rules-in-place 373cf13] process: export after the rules
+ 1 file changed, 753 insertions(+), 1 deletion(-)
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.99 KiB | 1.99 MiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+remote: 
+remote: Create a pull request for 'process-export-rules-in-place' on GitHub by visiting:
+remote:      https://github.com/cloudagile-inc/gatehouse/pull/new/process-export-rules-in-place
+remote: 
+To https://github.com/cloudagile-inc/gatehouse.git
+ * [new branch]      process-export-rules-in-place -> process-export-rules-in-place
+branch 'process-export-rules-in-place' set up to track 'origin/process-export-rules-in-place'.
+PS C:\src\cloudagile\gatehouse> 

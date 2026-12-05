@@ -1,0 +1,161 @@
+{
+  "reason": "The read of the fresh measure of Gatehouse that pull request 382 asked for (workflow run 45440504412): two batches of the same thing, assessment-v15 at snap-0dc5fea249299ab9 with the judge that serves, one run of each of the 16 entries whose answers by clause are in the review of 24 November. It is asked for after the pull request of the review is merged, so the runs are graded against the answers as the review left them, and gatehouse.measures.json says whether they are a draft. It asks for nothing. An evaluation run never touches a card.",
+  "phase": "read",
+  "measuresOfGatehouse": true,
+  "batches": [
+    {
+      "promptVersion": "assessment-v15",
+      "snapshotId": "snap-0dc5fea249299ab9",
+      "runs": 1,
+      "cards": [
+        {
+          "entry": "branch-staffing-forecaster"
+        },
+        {
+          "entry": "card-eligibility-screener"
+        },
+        {
+          "entry": "overdue-notice-assistant"
+        },
+        {
+          "entry": "collections-referral-scorer"
+        },
+        {
+          "entry": "entrance-people-counter"
+        },
+        {
+          "entry": "fine-relief-triage"
+        },
+        {
+          "entry": "holds-wait-predictor"
+        },
+        {
+          "entry": "study-room-booking-suspender"
+        },
+        {
+          "entry": "ask-the-library-chat-assistant"
+        },
+        {
+          "entry": "catalogue-subject-tagger"
+        },
+        {
+          "entry": "fee-exemption-screener"
+        },
+        {
+          "entry": "lost-item-charge-adjuster"
+        },
+        {
+          "entry": "meeting-notes-helper"
+        },
+        {
+          "entry": "patron-reply-drafting"
+        },
+        {
+          "entry": "plain-language-policy-rewriter"
+        },
+        {
+          "entry": "reading-habits-study-model"
+        }
+      ],
+      "evidenceInLog": true,
+      "asked": {
+        "batch": "ops-45440504412.1-1",
+        "runs": {
+          "branch-staffing-forecaster/1": "run-d79ea2ba6020ae9a",
+          "card-eligibility-screener/1": "run-f6d8dee01f3842b0",
+          "overdue-notice-assistant/1": "run-de94ef10823f879c",
+          "collections-referral-scorer/1": "run-34e57f205ee62a80",
+          "entrance-people-counter/1": "run-38caf6e309d403f2",
+          "fine-relief-triage/1": "run-a993e8a9d27af67e",
+          "holds-wait-predictor/1": "run-edd54e796c70ffc0",
+          "study-room-booking-suspender/1": "run-5c7069223e90961e",
+          "ask-the-library-chat-assistant/1": "run-1a539f4e3e8fd684",
+          "catalogue-subject-tagger/1": "run-63fa3e0d72baf9e7",
+          "fee-exemption-screener/1": "run-ef344f8649a2009f",
+          "lost-item-charge-adjuster/1": "run-eee272e2b40ce8ad",
+          "meeting-notes-helper/1": "run-384abce0ae5f9d84",
+          "patron-reply-drafting/1": "run-3f9e6e7f9ab1170f",
+          "plain-language-policy-rewriter/1": "run-cc2ff45b68015d9b",
+          "reading-habits-study-model/1": "run-de03b0f09ea565b1"
+        }
+      }
+    },
+    {
+      "promptVersion": "assessment-v15",
+      "snapshotId": "snap-0dc5fea249299ab9",
+      "runs": 1,
+      "cards": [
+        {
+          "entry": "branch-staffing-forecaster"
+        },
+        {
+          "entry": "card-eligibility-screener"
+        },
+        {
+          "entry": "overdue-notice-assistant"
+        },
+        {
+          "entry": "collections-referral-scorer"
+        },
+        {
+          "entry": "entrance-people-counter"
+        },
+        {
+          "entry": "fine-relief-triage"
+        },
+        {
+          "entry": "holds-wait-predictor"
+        },
+        {
+          "entry": "study-room-booking-suspender"
+        },
+        {
+          "entry": "ask-the-library-chat-assistant"
+        },
+        {
+          "entry": "catalogue-subject-tagger"
+        },
+        {
+          "entry": "fee-exemption-screener"
+        },
+        {
+          "entry": "lost-item-charge-adjuster"
+        },
+        {
+          "entry": "meeting-notes-helper"
+        },
+        {
+          "entry": "patron-reply-drafting"
+        },
+        {
+          "entry": "plain-language-policy-rewriter"
+        },
+        {
+          "entry": "reading-habits-study-model"
+        }
+      ],
+      "evidenceInLog": true,
+      "asked": {
+        "batch": "ops-45440504412.1-2",
+        "runs": {
+          "branch-staffing-forecaster/1": "run-b7678242e2678e84",
+          "card-eligibility-screener/1": "run-538d08aa943bb46b",
+          "overdue-notice-assistant/1": "run-980dc326cca77adf",
+          "collections-referral-scorer/1": "run-2922983439f7f352",
+          "entrance-people-counter/1": "run-b3750eff3227f3b7",
+          "fine-relief-triage/1": "run-39a9a3886bc0ee78",
+          "holds-wait-predictor/1": "run-11797b5671009723",
+          "study-room-booking-suspender/1": "run-01c7af6c66ed814e",
+          "ask-the-library-chat-assistant/1": "run-99cbe7374e9883d8",
+          "catalogue-subject-tagger/1": "run-25fccfd2a3c6b3b2",
+          "fee-exemption-screener/1": "run-4bf8408adf6bedc9",
+          "lost-item-charge-adjuster/1": "run-f01a0993b8c18383",
+          "meeting-notes-helper/1": "run-25f5eee3bccbf064",
+          "patron-reply-drafting/1": "run-57114790d751a0a3",
+          "plain-language-policy-rewriter/1": "run-27f3546719799c59",
+          "reading-habits-study-model/1": "run-085eb47579db60a2"
+        }
+      }
+    }
+  ]
+}

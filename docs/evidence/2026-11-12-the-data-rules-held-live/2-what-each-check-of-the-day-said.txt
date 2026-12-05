@@ -1,0 +1,47 @@
+What each data check of 12 November 2026 said: its first line, each line that differs or was not read, and its last line.
+Lines of the workflow logs, without the time of the runner. Times are Ottawa. A check with no line between its first and its last was green.
+
+Workflow run 43224666474, 08:10, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The first check that reads who holds which role: every role assignment at, above and below the resource group, and every data role of the Cosmos account. The rules name no assignment yet, so every one is a line that differs and the job is red. That is expected: the session reads each line, names what the Bicep files make, and Qussai confirms the roles that people hold. The check reads no key, changes nothing, and prints no id of a person. What the session expects is in docs/decisions.md, written before the result.
+  gatehouseai | Microsoft.CognitiveServices/accounts | a key opens it (disableLocalAuth is false) | DIFFERS: the rules do not accept that for this resource
+DATA CHECK: 69 line(s) as the rules say, 1 differ, 0 not read.
+
+Workflow run 43227092750, 08:25, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The check after the key of the AI account was closed. The check of 12 November that followed pull request 185 was red on one line: a key still opened gatehouseai. Qussai closed it in Cloud Shell the same morning, and the command printed that disableLocalAuth is true. This check reads the same things again. It reads no key, changes nothing, and prints no id of a person. What the session expects is in docs/decisions.md, written before the result.
+DATA CHECK: 70 line(s) as the rules say, 0 differ, 0 not read.
+
+Workflow run 43247591507, 10:25, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The check after the key of the AI account was closed. The check of 12 November that followed pull request 185 was red on one line: a key still opened gatehouseai. Qussai closed it in Cloud Shell the same morning, and the command printed that disableLocalAuth is true. This check reads the same things again. It reads no key, changes nothing, and prints no id of a person. What the session expects is in docs/decisions.md, written before the result.
+  logs | rules: 30 day(s) | live: workspace gatehouselogs keeps a log line 30 day(s) by default, and Azure may keep it one day more (immediatePurgeDataOn30Days is not true) | DIFFERS: the rules say 30 day(s). A workspace of 30 days keeps a line exactly 30 days only when immediatePurgeDataOn30Days is true
+  logs | rules: 30 day(s) | live: 12 table(s) of workspace gatehouselogs keep a line 90 day(s): AppAvailabilityResults, AppBrowserTimings, AppDependencies, AppEvents, AppExceptions, AppGenAIContent, AppMetrics, AppPageViews, AppPerformanceCounters, AppRequests, AppSystemEvents, AppTraces | DIFFERS: the rules say 30 day(s), and accept no other time for a table they do not name
+DATA CHECK: 72 line(s) as the rules say, 2 differ, 0 not read.
+
+Workflow run 43249163592, 10:33, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The check after the key of the AI account was closed. The check of 12 November that followed pull request 185 was red on one line: a key still opened gatehouseai. Qussai closed it in Cloud Shell the same morning, and the command printed that disableLocalAuth is true. This check reads the same things again. It reads no key, changes nothing, and prints no id of a person. What the session expects is in docs/decisions.md, written before the result.
+  logs | rules: 31 day(s) | live: workspace gatehouselogs keeps a log line 30 day(s) by default, and Azure may keep it one day more (immediatePurgeDataOn30Days is not true) | DIFFERS: the rules say 31 day(s)
+  logs | rules: 31 day(s) | live: 687 table(s) of workspace gatehouselogs keep a line 30 day(s): AACAudit, AACHttpRequest, AADAgentRiskEvents, AADB2CRequestLogs, AADCustomSecurityAttributeAuditLogs, AADDomainServicesAccountLogon, AADDomainServicesAccountManagement, AADDomainServicesDNSAuditsDynamicUpdates, AADDomainServicesDNSAuditsGeneral, AADDomainServicesDirectoryServiceAccess, AADDomainServicesLogonLogoff, AADDomainServicesPolicyChange and 675 more | DIFFERS: the rules say 31 day(s), and accept no other time for a table they do not name
+  logs | rules: 31 day(s) | live: 12 table(s) of workspace gatehouselogs keep a line 90 day(s): AppAvailabilityResults, AppBrowserTimings, AppDependencies, AppEvents, AppExceptions, AppGenAIContent, AppMetrics, AppPageViews, AppPerformanceCounters, AppRequests, AppSystemEvents, AppTraces | DIFFERS: the rules say 31 day(s), and accept no other time for a table they do not name
+DATA CHECK: 71 line(s) as the rules say, 3 differ, 0 not read.
+
+Workflow run 43259299320, 11:29, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The check after the rule of the logs was set on the live workspace. On 12 November the rule went to 31 days, and the check was red on three lines: the default of the workspace, the 687 tables that follow it, and twelve tables of Application Insights at 90 days. At 11:11 Qussai ran the two commands that Microsoft Learn gives for a change of the days alone, printed from the rule: the default printed 31, and each of the twelve tables printed 31 and 31. This check reads every table again. It reads no key, changes nothing, and prints no id of a person. What the session expects is in docs/decisions.md, written before the result.
+DATA CHECK: 73 line(s) as the rules say, 0 differ, 0 not read.
+
+Workflow run 43285348839, 13:58, started by the schedule
+DATA CHECK of the resource group gatehousedev. Why: The daily check, started by the schedule of the pipeline. Nobody asked for it by pull request: it holds the live resources against the rules as they are on main today.
+DATA CHECK: 73 line(s) as the rules say, 0 differ, 0 not read.
+
+Workflow run 43285459867, 13:59, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The first check that reads the oldest TLS of each resource. On 12 November a what-if showed that the Event Grid topic took TLS 1.0, and the check had not said so, because it did not read that setting. The rules now name the oldest TLS a caller may use, 1.2, and the check reads the setting of each resource that has one: the Cosmos account, the storage account, the Service Bus namespace, the Event Grid topic, the Function app and the PostgreSQL server. It reads settings and makes no call. What the session expects is in docs/decisions.md, written before the result.
+  gatehousefn | Microsoft.Web/sites | the oldest TLS it takes is not known (siteConfig.minTlsVersion is not set) | DIFFERS: the setting is not set, so what it takes is not said
+  gatehousefn | Microsoft.Web/sites | it also answers a call without TLS (httpsOnly is not set) | DIFFERS: a call without TLS is older than any TLS the rules allow
+DATA CHECK: 79 line(s) as the rules say, 2 differ, 0 not read.
+
+Workflow run 43289575912, 14:22, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The check after the mend of how it asks a Function app for its oldest TLS. The first check of the oldest TLS, on 12 November at 13:59, was red on the Function app alone: the three things it asked of the app came back not set, because the command of the Azure CLI for a Function app gives the settings of an app on the Flex Consumption plan at another place than the check asked. The check now asks Azure Resource Manager itself: the app for https only, and its configuration for the two settings. Since that check the owner deployed the first listener, so one red line is expected: its role, which the rules do not name yet. What the session expects is in docs/decisions.md, written before the result.
+  gatehouse-deploy | Azure Service Bus Data Receiver | on Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline | DIFFERS: the rules do not name this assignment
+DATA CHECK: 83 line(s) as the rules say, 1 differ, 0 not read.
+
+Workflow run 43291544851, 14:34, started by a merge
+DATA CHECK of the resource group gatehousedev. Why: The check after the rules name the role of the first listener. On 12 November at about 14:10 the owner deployed the listener of the pipeline, which gives the identity gatehouse-deploy one role on one queue. The check of 14:22 found that role by itself and was red on that line alone, as expected. The rules now name the role with its reason: the pipeline stands for another system that listens to the events, and it receives from its own queue and from no other. The session expects every line as the rules say. What it expects is in docs/decisions.md, written before the result.
+DATA CHECK: 84 line(s) as the rules say, 0 differ, 0 not read.

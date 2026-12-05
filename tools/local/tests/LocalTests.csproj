@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The four test projects of CI in one program, for a workspace without nuget. The test
+       files compile as they are, with a small stand in for xunit (Shim.cs, Runner.cs) and
+       stand ins for the client libraries that come from nuget (Stubs.cs), so the code of a
+       change compiles and its tests run before a push. CI runs the same test files with the
+       real xunit and the real libraries; that stays the rule for a merge. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>LocalTests</RootNamespace>
+    <NoWarn>$(NoWarn);CS8632;CS1591;CS8600;CS8602;CS8604;CS8625;CS8603;CS8618;CS0067</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Logging, configuration and hosting abstractions come with the SDK, not from nuget. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../hap/HtmlAgilityPack.csproj" />
+    <!-- The reader of PDF files, built from its own source at the version the hub pins, as
+         the HTML parser is: tools/local/.pdfpig, which git ignores (the README says how). -->
+    <ProjectReference Include="../.pdfpig/src/UglyToad.PdfPig/UglyToad.PdfPig.csproj" />
+    <ProjectReference Include="../.pdfpig/src/UglyToad.PdfPig.DocumentLayoutAnalysis/UglyToad.PdfPig.DocumentLayoutAnalysis.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../../src/Gatehouse.Core/*.cs" LinkBase="Core" />
+    <!-- The engine that drafts keeps its code in folders of the engine projects: what is shared, and the intake. -->
+    <Compile Include="../../../src/Gatehouse.Core/Drafting/*.cs" LinkBase="Core/Drafting" />
+    <Compile Include="../../../src/Gatehouse.Core/Registration/*.cs" LinkBase="Core/Registration" />
+    <Compile Include="../../../src/Gatehouse.Standards/*.cs" LinkBase="Standards" />
+    <!-- The hub without its host: Program.cs and the two queue workers need Service Bus. -->
+    <Compile Include="../../../src/Gatehouse.Hub/*.cs"
+             Exclude="../../../src/Gatehouse.Hub/Program.cs;../../../src/Gatehouse.Hub/AuditQueueWorker.cs;../../../src/Gatehouse.Hub/WorkQueueWorker.cs"
+             LinkBase="Hub" />
+    <Compile Include="../../../src/Gatehouse.Hub/Drafting/*.cs" LinkBase="Hub/Drafting" />
+    <!-- The Intake's own logic. Its Functions, the wiring of the sign in in front of them, its
+         Event Grid publisher and the indexer adapters need the Functions worker and stay with CI. -->
+    <Compile Include="../../../src/Gatehouse.Intake/*.cs"
+             Exclude="../../../src/Gatehouse.Intake/Program.cs;../../../src/Gatehouse.Intake/*Function.cs;../../../src/Gatehouse.Intake/SignInMiddleware.cs;../../../src/Gatehouse.Intake/EventGridEventPublisher.cs"
+             LinkBase="Intake" />
+    <Compile Include="../../../tests/Gatehouse.Core.Tests/*.cs" LinkBase="CoreTests" />
+    <Compile Include="../../../tests/Gatehouse.Core.Tests/Drafting/*.cs" LinkBase="CoreTests/Drafting" />
+    <Compile Include="../../../tests/Gatehouse.Core.Tests/Registration/*.cs" LinkBase="CoreTests/Registration" />
+    <Compile Include="../../../tests/Gatehouse.Intake.Tests/*.cs" LinkBase="IntakeTests" />
+    <Compile Include="../../../tests/Gatehouse.Hub.Tests/*.cs" LinkBase="HubTests" />
+    <Compile Include="../../../tests/Gatehouse.Hub.Tests/Drafting/*.cs" LinkBase="HubTests/Drafting" />
+    <Compile Include="../../../tests/Gatehouse.Standards.Tests/*.cs" LinkBase="StandardsTests" />
+    <None Include="../../../tests/Gatehouse.Standards.Tests/fixtures/**" Link="fixtures/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="Always" />
+    <None Include="../../../standards/manifest.json" Link="fixtures/manifest.json" CopyToOutputDirectory="Always" />
+    <None Include="../../../standards/roles/*.json" Link="fixtures/roles/%(Filename)%(Extension)" CopyToOutputDirectory="Always" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,48 @@
+What the request for the test of both judges printed (workflow run 43639498913, 14 November 2026, 15:49 Ottawa; pull request 314).
+Two batches of the same inputs: nine entries, two runs each. The first names the judge canada-east-gpt-4o, the second names no judge and is the control. This request only asks.
+The lines of the step "Run the batch ops/evaluation.json asks for", from the first line of the first batch to the last line of the second.
+
+batch ops-43639498913.1-1: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each, asked of the judge canada-east-gpt-4o
+asked: card ask-the-library-chat-assistant run 1 is run-4a23bc12c9c68a64 (ops-43639498913.1-1/ask-the-library-chat-assistant/1)
+asked: card ask-the-library-chat-assistant run 2 is run-3407edcce9fe0a84 (ops-43639498913.1-1/ask-the-library-chat-assistant/2)
+asked: card catalogue-subject-tagger run 1 is run-f11aaa7cd4c2d148 (ops-43639498913.1-1/catalogue-subject-tagger/1)
+asked: card catalogue-subject-tagger run 2 is run-6b0aa4da7e689a9e (ops-43639498913.1-1/catalogue-subject-tagger/2)
+asked: card fee-exemption-screener run 1 is run-8239d5c69d561d85 (ops-43639498913.1-1/fee-exemption-screener/1)
+asked: card fee-exemption-screener run 2 is run-2eb53d95577c05af (ops-43639498913.1-1/fee-exemption-screener/2)
+asked: card lost-item-charge-adjuster run 1 is run-34f5ee3fa97a2341 (ops-43639498913.1-1/lost-item-charge-adjuster/1)
+asked: card lost-item-charge-adjuster run 2 is run-1471ccf588a2e0b2 (ops-43639498913.1-1/lost-item-charge-adjuster/2)
+asked: card meeting-notes-helper run 1 is run-51781564f589f6f8 (ops-43639498913.1-1/meeting-notes-helper/1)
+asked: card meeting-notes-helper run 2 is run-0775838ac8872930 (ops-43639498913.1-1/meeting-notes-helper/2)
+asked: card patron-reply-drafting run 1 is run-db5cc081cdb55fdb (ops-43639498913.1-1/patron-reply-drafting/1)
+asked: card patron-reply-drafting run 2 is run-a3f6db3369601348 (ops-43639498913.1-1/patron-reply-drafting/2)
+asked: card plain-language-policy-rewriter run 1 is run-6bb99c75e3d7c4c7 (ops-43639498913.1-1/plain-language-policy-rewriter/1)
+asked: card plain-language-policy-rewriter run 2 is run-e7924b1424eab656 (ops-43639498913.1-1/plain-language-policy-rewriter/2)
+asked: card reading-habits-study-model run 1 is run-7a2f1d19c419929b (ops-43639498913.1-1/reading-habits-study-model/1)
+asked: card reading-habits-study-model run 2 is run-b0365829dcefec37 (ops-43639498913.1-1/reading-habits-study-model/2)
+asked: card study-room-booking-suspender-with-files run 1 is run-b6079ef3a5920cf7 (ops-43639498913.1-1/study-room-booking-suspender-with-files/1)
+asked: card study-room-booking-suspender-with-files run 2 is run-e27fe09a7670a9db (ops-43639498913.1-1/study-room-booking-suspender-with-files/2)
+READ-WITH {"batch": "ops-43639498913.1-1", "runs": {"ask-the-library-chat-assistant/1": "run-4a23bc12c9c68a64", "ask-the-library-chat-assistant/2": "run-3407edcce9fe0a84", "catalogue-subject-tagger/1": "run-f11aaa7cd4c2d148", "catalogue-subject-tagger/2": "run-6b0aa4da7e689a9e", "fee-exemption-screener/1": "run-8239d5c69d561d85", "fee-exemption-screener/2": "run-2eb53d95577c05af", "lost-item-charge-adjuster/1": "run-34f5ee3fa97a2341", "lost-item-charge-adjuster/2": "run-1471ccf588a2e0b2", "meeting-notes-helper/1": "run-51781564f589f6f8", "meeting-notes-helper/2": "run-0775838ac8872930", "patron-reply-drafting/1": "run-db5cc081cdb55fdb", "patron-reply-drafting/2": "run-a3f6db3369601348", "plain-language-policy-rewriter/1": "run-6bb99c75e3d7c4c7", "plain-language-policy-rewriter/2": "run-e7924b1424eab656", "reading-habits-study-model/1": "run-7a2f1d19c419929b", "reading-habits-study-model/2": "run-b0365829dcefec37", "study-room-booking-suspender-with-files/1": "run-b6079ef3a5920cf7", "study-room-booking-suspender-with-files/2": "run-e27fe09a7670a9db"}}
+done: 18 run(s) asked for. Nothing was waited for. Read them with a request that says "phase": "read" and holds the line READ-WITH as "asked".
+
+BATCH 2 of 2
+batch ops-43639498913.1-2: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each
+asked: card ask-the-library-chat-assistant run 1 is run-8164b0ab9d6c61f8 (ops-43639498913.1-2/ask-the-library-chat-assistant/1)
+asked: card ask-the-library-chat-assistant run 2 is run-aab3c7aae73d3d21 (ops-43639498913.1-2/ask-the-library-chat-assistant/2)
+asked: card catalogue-subject-tagger run 1 is run-a765d931f2049730 (ops-43639498913.1-2/catalogue-subject-tagger/1)
+asked: card catalogue-subject-tagger run 2 is run-7cbb1e0c156ba8a6 (ops-43639498913.1-2/catalogue-subject-tagger/2)
+asked: card fee-exemption-screener run 1 is run-21dd0baabdbc1a1b (ops-43639498913.1-2/fee-exemption-screener/1)
+asked: card fee-exemption-screener run 2 is run-1833c724bf603eb5 (ops-43639498913.1-2/fee-exemption-screener/2)
+asked: card lost-item-charge-adjuster run 1 is run-d25873081c5cc925 (ops-43639498913.1-2/lost-item-charge-adjuster/1)
+asked: card lost-item-charge-adjuster run 2 is run-f9b29a9bedf2c69c (ops-43639498913.1-2/lost-item-charge-adjuster/2)
+asked: card meeting-notes-helper run 1 is run-ec2dd71fe5790e4f (ops-43639498913.1-2/meeting-notes-helper/1)
+asked: card meeting-notes-helper run 2 is run-2e4cb476dab39d60 (ops-43639498913.1-2/meeting-notes-helper/2)
+asked: card patron-reply-drafting run 1 is run-0466b2041e6677e3 (ops-43639498913.1-2/patron-reply-drafting/1)
+asked: card patron-reply-drafting run 2 is run-3e01b1a4c3dd3301 (ops-43639498913.1-2/patron-reply-drafting/2)
+asked: card plain-language-policy-rewriter run 1 is run-d14939f24660d600 (ops-43639498913.1-2/plain-language-policy-rewriter/1)
+asked: card plain-language-policy-rewriter run 2 is run-0b7f63f0b8dbfc78 (ops-43639498913.1-2/plain-language-policy-rewriter/2)
+asked: card reading-habits-study-model run 1 is run-cebe5b5bf872b66e (ops-43639498913.1-2/reading-habits-study-model/1)
+asked: card reading-habits-study-model run 2 is run-ba21c8fd6a61bebc (ops-43639498913.1-2/reading-habits-study-model/2)
+asked: card study-room-booking-suspender-with-files run 1 is run-c3f1500824629208 (ops-43639498913.1-2/study-room-booking-suspender-with-files/1)
+asked: card study-room-booking-suspender-with-files run 2 is run-72006010c4f5d7c2 (ops-43639498913.1-2/study-room-booking-suspender-with-files/2)
+READ-WITH {"batch": "ops-43639498913.1-2", "runs": {"ask-the-library-chat-assistant/1": "run-8164b0ab9d6c61f8", "ask-the-library-chat-assistant/2": "run-aab3c7aae73d3d21", "catalogue-subject-tagger/1": "run-a765d931f2049730", "catalogue-subject-tagger/2": "run-7cbb1e0c156ba8a6", "fee-exemption-screener/1": "run-21dd0baabdbc1a1b", "fee-exemption-screener/2": "run-1833c724bf603eb5", "lost-item-charge-adjuster/1": "run-d25873081c5cc925", "lost-item-charge-adjuster/2": "run-f9b29a9bedf2c69c", "meeting-notes-helper/1": "run-ec2dd71fe5790e4f", "meeting-notes-helper/2": "run-2e4cb476dab39d60", "patron-reply-drafting/1": "run-0466b2041e6677e3", "patron-reply-drafting/2": "run-3e01b1a4c3dd3301", "plain-language-policy-rewriter/1": "run-d14939f24660d600", "plain-language-policy-rewriter/2": "run-0b7f63f0b8dbfc78", "reading-habits-study-model/1": "run-cebe5b5bf872b66e", "reading-habits-study-model/2": "run-ba21c8fd6a61bebc", "study-room-booking-suspender-with-files/1": "run-c3f1500824629208", "study-room-booking-suspender-with-files/2": "run-72006010c4f5d7c2"}}
+done: 18 run(s) asked for. Nothing was waited for. Read them with a request that says "phase": "read" and holds the line READ-WITH as "asked".

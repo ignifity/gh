@@ -1,0 +1,7 @@
+{
+  "title": "Tamarack Holds Wait Predictor",
+  "riskTier": "Level I",
+  "frameworks": "AI Strategy",
+  "intendedUse": "Predicts how long a patron will wait for a held item, to be shown on the holds page in a later release.",
+  "description": "Under development since March. A gradient boosted model is trained each week on five years of loan records with the patron numbers removed. It runs only in the digital team's test environment against a copy of last year's holds; no patron sees a prediction and nothing it produces is used in the library's work. The team reports its error each week to the digital services manager: the prediction is within three days for seven holds in ten. The library's privacy officer reviewed the training data in April and found no personal information in the copy. The team plans a public trial next year and has written that an impact assessment will be done before then."
+}

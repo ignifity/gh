@@ -1,0 +1,7 @@
+The first try of the second delivery for card 3. Workflow run 43434977489, 13 November 2026, 08:35 Ottawa, red.
+Lines of the log of the script ops/run_results.py, without the time of the runner.
+
+reason: A second delivery through the results door for card 3, Gatehouse itself, after its approval: what the pipeline measured on 12 November 2026. Qussai said yes to this proof on 13 November. It shows that new numbers on an approved card are found by the next check of the register (expectations a to h of the log entry of 13 November).
+DOOR: a request without a key is refused (401).
+STOP: the door answered HTTP 400: results is not a results file: it has no producedBy: what produced the numbers, in one line of at most 200 characters.
+done, with something a person must look at

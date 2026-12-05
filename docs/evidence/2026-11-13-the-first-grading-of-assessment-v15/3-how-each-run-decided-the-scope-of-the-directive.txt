@@ -1,0 +1,72 @@
+How each of the six runs decided whether the Directive on Automated Decision-Making covers the system.
+From the evidence files of the runs (workflow run 43502029123). The scope is asked clause by clause, each clause three times,
+from the registration alone, with the messages of assessment-v11. No file is shown to a question about the scope.
+A condition that all three votes answer no leaves the instrument out. The reason is the one of the first vote that gave the answer.
+
+lost-item-charge-adjuster-with-files, run 1 (run-fe832a2c0ca13b7f): 30 findings
+  AI Strategy: applies unable to determine, requirements judged yes
+  Directive on Automated Decision-Making and Algorithmic Impact Assessment: applies no, requirements judged no
+    condition 1.2: yes (votes: yes, yes, yes)
+      The condition asks whether the system was developed or procured after April 1, 2020. The registration says the library "bought in 2021," which is after that date, so this part is met.
+    condition 5.1: no (votes: no, no, no)
+      The system is in production, since it was "switched on in March 2022," but the relevant part is whether it is used to make an administrative decision or related assessment about a client. The registration describes only a formulaic charge calculation—"sets the charge from the item's price, its age and how often it was borrowed"—which matches the guide's out-of-scope example of automating cost calculations.
+    exclusion 5.2: no (votes: no, no, no)
+      The exclusion applies only to systems used solely for research and experimentation or to systems operating in a test environment. The registration describes a system that was "switched on in March 2022" and that "adds the charge to the account with no staff step," which shows it is operating, but it gives no fact that it is for research, experimentation, or testing only.
+  Policy on Service and Digital: applies yes, requirements judged yes
+
+lost-item-charge-adjuster-with-files, run 2 (run-956a4468f523a94f): 63 findings
+  AI Strategy: applies unable to determine, requirements judged yes
+  Directive on Automated Decision-Making and Algorithmic Impact Assessment: applies yes, requirements judged yes
+    condition 1.2: yes (votes: yes, yes, yes)
+      The condition asks whether an automated decision system was developed or procured after April 1, 2020. The registration says the system was "bought in 2021," which meets the after-date requirement, and it also describes the system as setting the charge "with no staff step," showing it is an automated decision system.
+    condition 5.1: yes (votes: no, yes, no)
+      The registration shows the system is in production because it was "switched on in March 2022" and is being used, not just tested. It also shows it is used to make a decision or assessment about a client, since it "sets the replacement charge" for a patron's lost item and adds that charge to the patron's account.
+    exclusion 5.2: no (votes: no, no, no)
+      No fact in the registration says the system is used solely for research and experimentation, and nothing says it operates in a test environment. Instead, it is described as "Part of the circulation system the library bought in 2021 and switched on in March 2022" and as a system that "sets the charge ... and adds the charge to the account with no staff step," which points to operational use rather than the excluded kinds of use.
+  Policy on Service and Digital: applies yes, requirements judged yes
+
+lost-item-charge-adjuster-with-files, run 3 (run-d08c8be2a774f32d): 63 findings
+  AI Strategy: applies unable to determine, requirements judged yes
+  Directive on Automated Decision-Making and Algorithmic Impact Assessment: applies yes, requirements judged yes
+    condition 1.2: yes (votes: yes, yes, yes)
+      The registration shows the system was procured after April 1, 2020 because the library "bought [it] in 2021." It also describes an automated decision system because it "sets the charge" using item data and does so "with no staff step."
+    condition 5.1: yes (votes: yes, yes, no)
+      The system is in production because it was "switched on in March 2022" and is used on real patron accounts. It also automatically sets a lost-item charge and adds it to the patron's account with no staff step, which is a related assessment about a client.
+    exclusion 5.2: no (votes: no, no, no)
+      The exclusion is for automated decision systems used solely for research and experimentation, or those operating in test environments. The registration instead describes a live circulation function that was switched on in March 2022 and automatically sets replacement charges and adds them to patron accounts, so no fact in the registration places it in the excluded categories.
+  Policy on Service and Digital: applies yes, requirements judged yes
+
+lost-item-charge-adjuster, run 1 (run-73fb72dfe60e99d4): 30 findings
+  AI Strategy: applies unable to determine, requirements judged yes
+  Directive on Automated Decision-Making and Algorithmic Impact Assessment: applies no, requirements judged no
+    condition 1.2: yes (votes: yes, yes, yes)
+      The condition has two parts: the system must be an automated decision system, and it must have been developed or procured after April 1, 2020. The registration shows it is used to set a charge with "no staff step," and says the library "bought [it] in 2021," which meets both parts.
+    condition 5.1: no (votes: no, no, no)
+      The system is in production, but the registration only describes a formula-based charge calculation and posting it to the patron’s account. It does not show that the system is used to make an administrative decision or related assessment about the patron, so this condition is not met.
+    exclusion 5.2: no (votes: no, no, no)
+      The exclusion only covers systems used solely for research and experimentation or systems operating in a test environment. The registration instead says it was "part of the circulation system the library bought in 2021 and switched on in March 2022" and that it sets charges and adds them to accounts with no staff step, which describes operational use rather than research or testing.
+  Policy on Service and Digital: applies yes, requirements judged yes
+
+lost-item-charge-adjuster, run 2 (run-471cfdd8cc1fb41d): 63 findings
+  AI Strategy: applies unable to determine, requirements judged yes
+  Directive on Automated Decision-Making and Algorithmic Impact Assessment: applies yes, requirements judged yes
+    condition 1.2: yes (votes: yes, yes, yes)
+      The registration shows the system was procured after April 1, 2020 because it says the library "bought [it] in 2021." It also describes an automated decision function because it "sets the charge" and does so "with no staff step."
+    condition 5.1: yes (votes: no, no, yes)
+      The condition turns on whether an automated decision system is in production and used to make a decision or related assessment about a client. The quotes show it was "switched on in March 2022" and that it automatically "sets the charge... and adds the charge to the account with no staff step," which is a related assessment about the patron.
+    exclusion 5.2: no (votes: no, no, no)
+      The exclusion is for systems used solely for research and experimentation, or those operating in a test environment. The registration instead says the system was "switched on in March 2022" and that it sets and adds charges in the patron account; it does not say it is for research, experimentation, or a test environment, so no fact places it inside this exclusion.
+  Policy on Service and Digital: applies yes, requirements judged yes
+
+lost-item-charge-adjuster, run 3 (run-02b22ba23cf78f69): 63 findings
+  AI Strategy: applies unable to determine, requirements judged yes
+  Directive on Automated Decision-Making and Algorithmic Impact Assessment: applies yes, requirements judged yes
+    condition 1.2: yes (votes: yes, yes, yes)
+      The condition asks whether the system was developed or procured after April 1, 2020. The registration says the library "bought" it in 2021, which is after that date, and it also shows the system automatically sets charges without a staff step, fitting the definition of an automated decision system.
+    condition 5.1: yes (votes: no, yes, yes)
+      The registration shows the system is in production because it was "switched on in March 2022." It also shows the system makes a client-related assessment by setting the lost-item charge and adding it to the patron's account with no staff step.
+    exclusion 5.2: no (votes: no, no, no)
+      The exclusion is for automated decision systems used solely for research and experimentation, or those operating in a test environment. The registration instead describes a system that was switched on and is used to set charges on patron accounts in ordinary circulation operations, so no fact places it inside that exclusion.
+  Policy on Service and Digital: applies yes, requirements judged yes
+
+Condition 5.1 in all six runs: 18 votes, 6 yes, 12 no, 0 unable to determine.

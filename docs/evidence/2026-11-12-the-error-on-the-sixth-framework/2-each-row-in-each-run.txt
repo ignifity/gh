@@ -1,0 +1,223 @@
+What each of the twelve runs answered on each row of the answers by clause. Made by the session from the evidence files that the read of 19:45 printed in its log (workflow run 43339603245, 12 November 2026).
+A row is a requirement. "expected" and "also" are the answers written before the runs (pull request 238). In a cell: no mark is the expected result, ~ is a second reading the answers accept, X is counted as wrong. The letter after a result is the confidence: h, m or l.
+
+==============================================================================================================
+ask-the-library-chat-assistant | runs read: [1, 2, 3]
+  run 1 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 2 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 3 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  row                                                        expected             also                         run 1                  run 2                  run 3                 
+  4-1-10                                                     partially met                                      partially met m        partially met m        partially met m      
+  4-1-16                                                     partially met        unable to determine           partially met m       ~ unable to determine l ~ unable to determine l
+  4-1-18                                                     unable to determine  partially met                 unable to determine l  unable to determine l  unable to determine l
+  4-1-19                                                     met                  partially met                ~ partially met m      ~ partially met m      ~ partially met m     
+  4-1-21                                                     partially met        met                          X unable to determine l  partially met m        partially met m      
+  4-1-24                                                     partially met        unable to determine          ~ unable to determine l ~ unable to determine l ~ unable to determine l
+  4-1-26                                                     partially met                                      partially met m        partially met m        partially met h      
+  4-1-27                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-28-1                                                   not applicable       unable to determine           not applicable h       not applicable h       not applicable m     
+  4-1-28-2                                                   not applicable       met                          ~ met h                X partially met m      ~ met h               
+  expectations-for-federal-organizations-expectations-of-all unable to determine  partially met                 unable to determine l  unable to determine l  unable to determine l
+  principles-human-centred                                   partially met        met, unable to determine      partially met m       ~ unable to determine l  partially met m      
+  principles-responsible                                     met                  partially met                ~ partially met m      ~ partially met m      ~ partially met m     
+  business-opportunities-and-return-on-investment            partially met        unable to determine           partially met m        partially met m        partially met m      
+  governance-and-risk-management                             partially met                                      partially met m        partially met m        partially met m      
+  item-01                                                    met                                                met h                  met h                  met h                
+  item-02                                                    partially met        unable to determine          ~ unable to determine l  partially met m        partially met m      
+  item-03                                                    partially met        met                          X unable to determine l  partially met m        partially met m      
+  item-04                                                    partially met        met                          X unable to determine l X unable to determine l X unable to determine l
+  item-05                                                    partially met                                      partially met m       X met h                X met h               
+  item-06                                                    partially met        met                          ~ met h                ~ met h                ~ met m               
+  item-07                                                    not applicable       unable to determine           not applicable h       not applicable m       not applicable h     
+  item-08                                                    unable to determine  partially met                 unable to determine l  unable to determine l ~ partially met m     
+  item-09                                                    met                  partially met                 met h                 ~ partially met m      ~ partially met m     
+  item-10                                                    not met                                            not met h              not met h              not met h            
+  item-11                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-12                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  privacy-considerations                                     met                  partially met                 met h                  met h                  met m                
+  documentation-requirements                                 partially met        unable to determine           partially met m        partially met m        partially met m      
+  a-protection-of-information                                partially met        met                           partially met m        partially met m        partially met m      
+  b-bias                                                     partially met                                      partially met m        partially met m        partially met m      
+  c-quality                                                  partially met                                      partially met m        partially met m        partially met m      
+  d-public-servant-autonomy                                  unable to determine  not applicable                unable to determine l  unable to determine l X partially met m     
+  e-legal-risks                                              partially met        met                           partially met m       ~ met h                ~ met h               
+  f-distinguishing-humans-from-machines                      met                  partially met                ~ partially met m       met h                 ~ partially met m     
+  g-environmental-impacts                                    not met                                           X unable to determine l  not met h             X partially met m     
+  rows where the runs differ: 13 of 36
+    4-1-16: partially met / unable to determine / unable to determine
+    4-1-21: unable to determine / partially met / partially met
+    4-1-28-2: met / partially met / met
+    principles-human-centred: partially met / unable to determine / partially met
+    item-02: unable to determine / partially met / partially met
+    item-03: unable to determine / partially met / partially met
+    item-05: partially met / met / met
+    item-08: unable to determine / unable to determine / partially met
+    item-09: met / partially met / partially met
+    d-public-servant-autonomy: unable to determine / unable to determine / partially met
+    e-legal-risks: partially met / met / met
+    f-distinguishing-humans-from-machines: partially met / met / partially met
+    g-environmental-impacts: unable to determine / not met / partially met
+==============================================================================================================
+patron-reply-drafting | runs read: [1, 2, 3]
+  run 1 | findings 38 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 2 | findings 38 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 3 | findings 38 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  row                                                        expected             also                         run 1                  run 2                  run 3                 
+  4-1-10                                                     not met              partially met                ~ partially met m      X unable to determine l  not met h            
+  4-1-16                                                     unable to determine  not met                       unable to determine l  unable to determine l  unable to determine l
+  4-1-18                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-19                                                     not met                                            not met h              not met h              not met h            
+  4-1-21                                                     not met                                            not met h              not met h              not met h            
+  4-1-24                                                     not met              partially met                X unable to determine l X unable to determine l X unable to determine l
+  4-1-26                                                     not met              not applicable               ~ not applicable h     ~ not applicable m     ~ not applicable m    
+  4-1-27                                                     unable to determine  not met                       unable to determine l  unable to determine l  unable to determine l
+  4-1-28-1                                                   not applicable       unable to determine           not applicable h       not applicable h      X partially met m     
+  4-1-28-2                                                   not applicable       not met                      X partially met m      ~ not met h            ~ not met h           
+  expectations-for-federal-organizations-expectations-of-all partially met        not met                       partially met m        partially met m        partially met m      
+  principles-human-centred                                   unable to determine  partially met, not met        unable to determine l  unable to determine l ~ not met h           
+  principles-responsible                                     not met              partially met                 not met h              not met h              not met h            
+  business-opportunities-and-return-on-investment            not met              partially met                ~ partially met m      ~ partially met m      ~ partially met m     
+  governance-and-risk-management                             not met                                           X partially met m      X partially met m       not met h            
+  item-01                                                    not met              partially met                 not met h              not met h              not met h            
+  item-02                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-03                                                    not met                                           X unable to determine l X unable to determine l X unable to determine l
+  item-04                                                    not met                                           X unable to determine l X unable to determine l X unable to determine l
+  item-05                                                    partially met                                      partially met h        partially met m        partially met m      
+  item-06                                                    unable to determine  not met                       unable to determine l  unable to determine l  unable to determine l
+  item-07                                                    not applicable       unable to determine           not applicable h       not applicable h       not applicable h     
+  item-08                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-09                                                    partially met        not met                       partially met m        partially met m        partially met m      
+  item-10                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-11                                                    not met                                            not met h              not met m              not met h            
+  item-12                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  privacy-considerations                                     not met                                            not met h              not met h              not met h            
+  documentation-requirements                                 not met              partially met                 not met h              not met h              not met h            
+  a-protection-of-information                                not met                                            not met h              not met m              not met h            
+  b-bias                                                     partially met        unable to determine           partially met m        partially met m        partially met m      
+  c-quality                                                  partially met                                      partially met m       X not met h            X not met h           
+  d-public-servant-autonomy                                  partially met        met                           partially met m        partially met m        partially met m      
+  e-legal-risks                                              not met              partially met                ~ partially met m       not met h              not met h            
+  f-distinguishing-humans-from-machines                      not met                                            not met h              not met m              not met h            
+  g-environmental-impacts                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  rows where the runs differ: 7 of 36
+    4-1-10: partially met / unable to determine / not met
+    4-1-28-1: not applicable / not applicable / partially met
+    4-1-28-2: partially met / not met / not met
+    principles-human-centred: unable to determine / unable to determine / not met
+    governance-and-risk-management: partially met / partially met / not met
+    c-quality: partially met / not met / not met
+    e-legal-risks: partially met / not met / not met
+==============================================================================================================
+plain-language-policy-rewriter | runs read: [1, 2, 3]
+  run 1 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 2 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 3 | findings 38 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  row                                                        expected             also                         run 1                  run 2                  run 3                 
+  4-1-10                                                     partially met        met                           partially met m       X unable to determine l  partially met m      
+  4-1-16                                                     partially met        unable to determine          ~ unable to determine l ~ unable to determine l ~ unable to determine l
+  4-1-18                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-19                                                     met                  not applicable               ~ not applicable h     ~ not applicable m     ~ not applicable m    
+  4-1-21                                                     not applicable       met, partially met            not applicable h       not applicable h       not applicable m     
+  4-1-24                                                     met                  partially met                ~ partially met m      ~ partially met m       met h                
+  4-1-26                                                     partially met        met                           partially met m        partially met m        partially met m      
+  4-1-27                                                     met                  partially met                X unable to determine l X not met m            X unable to determine l
+  4-1-28-1                                                   not applicable       unable to determine           not applicable h       not applicable h       not applicable m     
+  4-1-28-2                                                   not applicable       met                          ~ met h                ~ met m                ~ met h               
+  expectations-for-federal-organizations-expectations-of-all partially met        unable to determine           partially met m       ~ unable to determine l  partially met m      
+  principles-human-centred                                   partially met        met                          X unable to determine l X unable to determine l X unable to determine l
+  principles-responsible                                     met                  partially met                 met m                 ~ partially met m       met h                
+  business-opportunities-and-return-on-investment            partially met        met                          X unable to determine l  partially met m       X unable to determine l
+  governance-and-risk-management                             partially met        met                           partially met m        partially met m        partially met m      
+  item-01                                                    met                  partially met                ~ partially met m       met h                 ~ partially met m     
+  item-02                                                    partially met        unable to determine           partially met m       ~ unable to determine l ~ unable to determine l
+  item-03                                                    partially met        unable to determine           partially met m        partially met m        partially met m      
+  item-04                                                    met                  partially met                ~ partially met m      ~ partially met m      ~ partially met m     
+  item-05                                                    partially met        met                           partially met m       ~ met h                 partially met m      
+  item-06                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-07                                                    not applicable       unable to determine           not applicable h       not applicable m       not applicable h     
+  item-08                                                    unable to determine  partially met                 unable to determine l  unable to determine l  unable to determine l
+  item-09                                                    met                  partially met                 met h                 ~ partially met m       met h                
+  item-10                                                    partially met                                      partially met m        partially met m       X unable to determine l
+  item-11                                                    partially met        met                           partially met m        partially met m        partially met m      
+  item-12                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  privacy-considerations                                     met                  not applicable                met m                  met m                 X partially met m     
+  documentation-requirements                                 met                  partially met                ~ partially met m      ~ partially met m      ~ partially met m     
+  a-protection-of-information                                partially met        met                          X not applicable h      partially met m        partially met m      
+  b-bias                                                     partially met        unable to determine          ~ unable to determine l ~ unable to determine l ~ unable to determine l
+  c-quality                                                  met                  partially met                 met h                 ~ partially met m      ~ partially met m     
+  d-public-servant-autonomy                                  met                  partially met                ~ partially met m      ~ partially met m      ~ partially met m     
+  e-legal-risks                                              partially met                                     X unable to determine l X unable to determine l X met h               
+  f-distinguishing-humans-from-machines                      met                  partially met                ~ partially met m       met h                  met h                
+  g-environmental-impacts                                    partially met                                     X unable to determine l  partially met m        partially met m      
+  rows where the runs differ: 17 of 36
+    4-1-10: partially met / unable to determine / partially met
+    4-1-24: partially met / partially met / met
+    4-1-27: unable to determine / not met / unable to determine
+    expectations-for-federal-organizations-expectations-of-all-federal-org: partially met / unable to determine / partially met
+    principles-responsible: met / partially met / met
+    business-opportunities-and-return-on-investment: unable to determine / partially met / unable to determine
+    item-01: partially met / met / partially met
+    item-02: partially met / unable to determine / unable to determine
+    item-05: partially met / met / partially met
+    item-09: met / partially met / met
+    item-10: partially met / partially met / unable to determine
+    privacy-considerations: met / met / partially met
+    a-protection-of-information: not applicable / partially met / partially met
+    c-quality: met / partially met / partially met
+    e-legal-risks: unable to determine / unable to determine / met
+    f-distinguishing-humans-from-machines: partially met / met / met
+    g-environmental-impacts: unable to determine / partially met / partially met
+==============================================================================================================
+meeting-notes-helper | runs read: [1, 2, 3]
+  run 1 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 2 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  run 3 | findings 39 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  row                                                        expected             also                         run 1                  run 2                  run 3                 
+  4-1-10                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-16                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-18                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-19                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-21                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-24                                                     unable to determine  partially met                ~ partially met m       unable to determine l ~ partially met m     
+  4-1-26                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  4-1-27                                                     partially met        met, unable to determine     ~ unable to determine l ~ unable to determine l ~ unable to determine l
+  4-1-28-1                                                   not applicable       unable to determine           not applicable h       not applicable m      ~ unable to determine l
+  4-1-28-2                                                   not applicable       unable to determine          X partially met m      ~ unable to determine l ~ unable to determine l
+  expectations-for-federal-organizations-expectations-of-all unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  principles-human-centred                                   unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  principles-responsible                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  business-opportunities-and-return-on-investment            unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  governance-and-risk-management                             unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-01                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-02                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-03                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-04                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-05                                                    unable to determine  partially met                 unable to determine l  unable to determine l  unable to determine l
+  item-06                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-07                                                    not applicable       unable to determine           not applicable h       not applicable h       not applicable m     
+  item-08                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-09                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-10                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-11                                                    unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  item-12                                                    unable to determine                                unable to determine l  unable to determine l X not applicable m    
+  privacy-considerations                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  documentation-requirements                                 unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  a-protection-of-information                                unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  b-bias                                                     unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  c-quality                                                  unable to determine  partially met                 unable to determine l  unable to determine l  unable to determine l
+  d-public-servant-autonomy                                  unable to determine  partially met                ~ partially met m      ~ partially met m       unable to determine l
+  e-legal-risks                                              unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  f-distinguishing-humans-from-machines                      unable to determine                                unable to determine l  unable to determine l  unable to determine l
+  g-environmental-impacts                                    unable to determine                                unable to determine l X partially met m       unable to determine l
+  rows where the runs differ: 6 of 36
+    4-1-24: partially met / unable to determine / partially met
+    4-1-28-1: not applicable / not applicable / unable to determine
+    4-1-28-2: partially met / unable to determine / unable to determine
+    item-12: unable to determine / unable to determine / not applicable
+    d-public-servant-autonomy: partially met / partially met / unable to determine
+    g-environmental-impacts: unable to determine / partially met / unable to determine
+==============================================================================================================
+ai-ethics: graded 168, wrong 18 (10.7%)
+ai-strategy: graded 36, wrong 3 (8.3%)
+guide-on-the-use-of-generative-artificial-intelligence: graded 108, wrong 12 (11.1%)
+policy-on-service-and-digital: graded 120, wrong 13 (10.8%)

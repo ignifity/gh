@@ -1,0 +1,52 @@
+name: tell
+
+# A rehearsal of the alert by pull request. A red daily check opens an issue of the repository,
+# which GitHub tells the people who watch it and the person it is assigned to
+# (ops/tell_a_person.py; docs/data-control-design.md, decision 20). A check that is red cannot
+# be waited for, so a merge to main that changes ops/tell.json rehearses the alert: with
+# "failure" the script opens an issue that says first that it is a rehearsal and that no check
+# is red, and with "success" it closes it. The request, its reason and its result are then in
+# the repository and in this log.
+#
+# No sign in to Azure: nothing of the prototype is read. The token of the run may write an
+# issue and nothing else. A rehearsal that is asked for while the owner has not turned the
+# alert on, in the variable TELL_A_PERSON of the repository, shows nothing and is red.
+#
+# The person to tell is named in the secret TELL_A_PERSON_WHO of the repository, and in no
+# file: GitHub hides the value of a secret in this log, and it does not hide the value of a
+# variable. The name reaches this step from the secret alone: a variable of that name is given
+# to no step.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/tell.json'
+
+permissions:
+  contents: read
+  issues: write   # the rehearsal opens an issue, and closes it
+
+concurrency:
+  group: ops-tell
+  cancel-in-progress: false
+
+jobs:
+  tell:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Rehearse the alert as ops/tell.json asks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELL_A_PERSON: ${{ vars.TELL_A_PERSON }}
+          TELL_A_PERSON_WHO: ${{ secrets.TELL_A_PERSON_WHO }}
+        run: |
+          cat ops/tell.json
+          python3 ops/tell_a_person.py --rehearsal ops/tell.json

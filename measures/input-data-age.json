@@ -1,0 +1,9 @@
+{
+  "title": "Age of the newest input data",
+  "kind": "data",
+  "criterion": "freshness",
+  "unit": "days",
+  "atMost": 30,
+  "maxAgeDays": 90,
+  "supports": "directive-on-automated-decision-making/6-3-5"
+}

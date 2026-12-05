@@ -1,0 +1,15 @@
+What the dry run of the indexer printed (workflow run 43635564453, 14 November 2026, 15:05 Ottawa; pull request 311).
+The indexer runs inside the Intake. This was its first sign in to the database of the standards as the role gatehouseintakeid. Nothing was published.
+The lines of the step from "dry run:" to the end of the texts a publish would add. The report in JSON that follows them in the log says the same and is left out.
+
+dry run:
+  PredictedSnapshotId snap-0dc5fea249299ab9 | SnapshotId None | total 381
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 14, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | RETIRED on 2026-11-13 | nothing of it is published | why: It was added on this day to show on the prototype how a framework is retired (outcome 4A), on the owner's yes, and it is taken out now that the proof is made. One card named it and was assessed against it and approved. Its requirements stay in the snapshot they were published in.
+TEXTS-BEGIN: what a publish would add, 0 chunk(s)
+TEXTS-END

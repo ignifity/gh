@@ -1,0 +1,7 @@
+{
+  "title": "Tamarack Card Eligibility Screener",
+  "riskTier": "Level II",
+  "frameworks": "Policy on Service and Digital;Directive on Automated Decision-Making;Algorithmic Impact Assessment;AI Strategy;AI ethics",
+  "intendedUse": "Scores library card applications for residency eligibility and recommends approve or refer. A staff member makes every refusal decision; the system never refuses on its own.",
+  "description": "The screener compares the applicant's address against the municipal address registry, refreshed monthly, and produces an eligibility score with the three strongest reasons. An Algorithmic Impact Assessment was completed in March and placed the system at impact Level II; the completed questionnaire is filed with the registrar. The application page carries a plain language notice, in English and French, that an automated tool takes part in screening and that an applicant may ask for a person to review their file. Refusals are decided by circulation staff who see the score and the reasons and can override both. An applicant can ask the branch manager to review any decision within thirty days, and the review is done without the tool. Error rates are sampled quarterly by the registrar's office. Known gaps, recorded here on purpose: there is no drift measure between the monthly registry refreshes yet, and the retention schedule for the screening records has not been written."
+}

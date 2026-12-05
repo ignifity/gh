@@ -1,0 +1,125 @@
+name: draft-grading
+
+# The grader of the intake by pull request (slices 5 and 6 of docs/intake/plan.md). A merge to
+# main that changes ops/draft-grading.json runs what that file asks for. With "phase": "sample"
+# the grader is asked the questions of the sample of its guard: each row of the sample, with its
+# field, its quotes, its text or the words of a row, and one question, as many times as the
+# request says. The grader is a deployment of its own (step 23 of infra/deploy.md) and runs
+# here, never in the hub. It is never given the status a row expects, a mark, or where a draft
+# comes from. When registration/guard/marks.json is in the repository the script also computes
+# the guard (registration/guard/README.md). With "phase": "batch" the grader is asked the same
+# two questions about the drafts of a batch that was read before, and only when
+# registration/guard/held.json says that its guard held. A request with "phase": "none" asks
+# nothing: the job then signs in nowhere, takes no token and calls no model.
+#
+# Each ask calls the live model, so it costs tokens. The group below keeps two gradings from
+# running side by side.
+#
+# Sign in is the same workload identity as the deploy (gatehouse-deploy). It holds the role
+# with which the pipeline calls a model on the account. The step takes an Entra token for the
+# data plane: it is masked and never printed. For the sample no key is read. For a batch the
+# job reads one Function key, the one of the read door, at run time: it is masked and never
+# printed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/draft-grading.json'
+
+permissions:
+  contents: read
+  id-token: write # the OIDC token GitHub exchanges for gatehouse-deploy
+
+concurrency:
+  group: ops-grading
+  cancel-in-progress: false
+
+env:
+  RESOURCE_GROUP: gatehousedev
+  FUNCTION_APP: gatehousefn
+  AI_ACCOUNT: gatehouseai
+
+jobs:
+  draft-grading:
+    if: vars.AZURE_CLIENT_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      # A request that asks nothing needs no sign in, and only a batch needs the read door. The
+      # step fails closed: the job signs in unless the file itself says "phase": "none", and a
+      # file that cannot be read signs in and is then refused by the script, red.
+      - name: Read whether ops/draft-grading.json asks the grader anything
+        id: request
+        run: |
+          cat ops/draft-grading.json
+          asks=$(python3 -c 'import json; print({"none": "nothing", "batch": "a batch"}.get(json.load(open("ops/draft-grading.json", encoding="utf-8")).get("phase"), "the sample"))') || asks="the sample"
+          echo "asks=$asks" >> "$GITHUB_OUTPUT"
+
+      - uses: azure/login@7184910d9eb2b1c5e48f7073824a90609bb9b6d6 # v2.3.1
+        if: steps.request.outputs.asks != 'nothing'
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      # The host is the one the hub reaches this account at (infra/10-hub.bicep), and one of the
+      # two the REST reference "Azure OpenAI chat" names for the v1 path. The resource of the
+      # token is the scope that reference names for OAuth (Microsoft Learn, read 27 November
+      # 2026). The first ask of the run is a probe: when it is refused with HTTP 400, 401, 403
+      # or 404, the script prints the code and the message of the refusal, asks nothing more and
+      # the job is red. The script also stops, red, when its deadline of 38 minutes passes or
+      # when more than 5 asks had no answer: it starts no new ask, waits for the ones that had
+      # started, and keeps what it has as a partial result.
+      #
+      # For a batch the script first reads each run through the read door, with the read key
+      # and, when the door asks for it, a sign in (ops/door_sign_in.py reads RESOURCE_GROUP and
+      # FUNCTION_APP). The runs are read before any call of the grader. The script refuses a run
+      # of more than 800 asks before the first one, and asks 4 side by side unless the request
+      # says another number. The job keeps 45 minutes. The script starts no read and no ask
+      # after its deadline, which is 40 minutes at most. A call that had started is not cut: an
+      # ask may take 120 seconds more, and a read of a run is two calls of up to three tries of
+      # 60 seconds each. A request that names its runs in "only" gives rows and no measure.
+      - name: Ask the grader what ops/draft-grading.json asks for
+        env:
+          ASKS: ${{ steps.request.outputs.asks }}
+        run: |
+          if [ "$ASKS" = "nothing" ]; then
+            python3 ops/run_draft_grading.py ops/draft-grading.json
+            exit $?
+          fi
+          GRADER_ENDPOINT="https://${AI_ACCOUNT}.openai.azure.com"
+          GRADER_TOKEN=$(az account get-access-token --resource https://cognitiveservices.azure.com --query accessToken -o tsv)
+          if [ -z "$GRADER_ENDPOINT" ] || [ -z "$GRADER_TOKEN" ]; then
+            echo "The endpoint of $AI_ACCOUNT or the token for its data plane is missing."
+            exit 1
+          fi
+          echo "::add-mask::$GRADER_TOKEN"
+          export GRADER_ENDPOINT GRADER_TOKEN
+          if [ "$ASKS" = "a batch" ]; then
+            EVALUATION_HOST=$(az resource show -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --resource-type Microsoft.Web/sites --query properties.defaultHostName -o tsv)
+            EVALUATION_READ_KEY=$(az functionapp function keys list -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --function-name ReadRun --query default -o tsv)
+            if [ -z "$EVALUATION_READ_KEY" ]; then
+              echo "A Function key is missing. Is ReadRun deployed on $FUNCTION_APP?"
+              exit 1
+            fi
+            echo "::add-mask::$EVALUATION_READ_KEY"
+            export EVALUATION_HOST EVALUATION_READ_KEY
+          fi
+          export GRADING_OUT="$RUNNER_TEMP/draft-grading"
+          python3 ops/run_draft_grading.py ops/draft-grading.json
+
+      - name: Keep the answers of the grader
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: draft-grading
+          path: ${{ runner.temp }}/draft-grading
+          if-no-files-found: ignore
+          retention-days: 14

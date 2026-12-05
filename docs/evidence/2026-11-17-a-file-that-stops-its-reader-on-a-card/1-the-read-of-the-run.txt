@@ -1,0 +1,34 @@
+What the read of card 738 printed (workflow run 44184734787, 17 November 2026, 16:54 Ottawa; pull request 349).
+The owner had made the card as a copy of card 13, attached one file, made-to-stop-the-reader.pdf, and moved it to Drafting, at about 16:50.
+The lines of the step "Read what ops/read.json asks for", from the answer of the door to the last line. A person stands by name alone.
+Left out: the record whole, which the log prints between these lines, and the address of each copy in the evidence store.
+
+SIGN IN: the door asks for none. A call carries its key.
+DOOR: a call without a key is refused (401).
+SYSTEM 738: latest assessment
+  run run-112644db2d1abd80 | state DraftPendingApproval | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9 | revision 2 | made 2026-11-17T21:51:00.701027+00:00
+  code: the hub at commit 7d5212cc73d419cf79e0b1e2bc01f253f0070287
+  findings 62: met 7, partially met 22, not met 4, not applicable 0, unable to determine 29
+  scope: AI Strategy: applies yes, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies yes, requirements judged yes
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 1 attached to the card when it was assessed, 1 kept by the hub; the judge read 0 of them as evidence; the approval is bound to them (fingerprint dc92270c0687)
+    file: made-to-stop-the-reader.pdf | 974 bytes | SHA-256 181c521393232a22a65c423382bd3b180582686611a281a55af5bc7d24d223a6 | attached by qussai khader at 2026-11-17T21:50:15.68+00:00, revision 1 | copy (its address in the evidence store) | not read as evidence: Gatehouse could not take the text out of it: its reader stopped on this file. Print it to a new PDF, then attach that.
+  quotes not word for word: none. Every quoted passage is the words of the registration, of a file that was read or of the requirement
+  attestations: none was on the card when it was assessed
+  measures: catalog measures-ed99606508ad0e37; 4 of 8 are for this system: 0 met, 0 not met, 4 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 738.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 738.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 738.
+    measure input-data-age: unable to determine | No results file on the card gives a value for this measure.
+    measure input-records-complete: unable to determine | No results file on the card gives a value for this measure.
+    measure outcome-gap-between-groups: unable to determine | No results file on the card gives a value for this measure.
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: unable to determine | No results file on the card gives a value for this measure.
+  finding work items: 59 (739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797)
+  decision: none on this record
+  evidence: (its address in the evidence store)
+  interface: the record is what interfaces/openapi.json says a run record is
+  the record whole, each person by name alone: 2 id(s) of a person and 0 word(s) in angle brackets are not printed
+  (the record whole stands here in the log, and is left out of this file)
+READ: 1 system(s), 0 not as expected.

@@ -1,0 +1,12 @@
+{
+  "title": "Accuracy on the test set, for a system of Level I",
+  "kind": "model",
+  "criterion": "accuracy",
+  "unit": "percent",
+  "atLeast": 90,
+  "maxAgeDays": 180,
+  "supports": "directive-on-automated-decision-making/6-3-1",
+  "riskTiers": [
+    "Level I"
+  ]
+}

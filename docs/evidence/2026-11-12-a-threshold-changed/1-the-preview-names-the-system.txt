@@ -1,0 +1,36 @@
+The preview of the register after the threshold of a measure was changed. Workflow run 43301452756, 12 November 2026, 15:33 to 15:34 Ottawa.
+Lines of the log of the script ops/run_reassessment.py, without the time of the runner. A preview writes nothing on a card.
+
+reason: The preview of the register after a threshold of the organization was changed by pull request: the measure gatehouse-wrong-findings asks for at most 15 percent since pull request 223, where it asked for 20. The measure is for card 3, Gatehouse itself, which a person approved on 12 November at 15:02 under the measures as they were. The preview should name card 3 with the words measures changed, and card 4 as on 11 November. What the session expects is in docs/decisions.md, in the entry of that pull request, written before the result. Nothing is written on a card.
+asked: preview of the register against snap-0dc5fea249299ab9 is run-354c1d5b0673ca4a (ops-43301452756.1/preview)
+[1s] not started
+[52s] Drafting, 6 system(s)
+[62s] Checked, 11 system(s)
+
+CHECK run-354c1d5b0673ca4a: preview against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 20 | measures changed
+      The measures of the organization changed since run run-31d666c0113d6149 was approved (it was held against measures-b8d74bae846d3667, and the measures are now measures-ed99606508ad0e37). For this system: 1 changed (gatehouse-wrong-findings).
+  work item 4 | Tamarack Branch Staffing Forecaster | Approved at revision 40 | measures changed
+      The measures of the organization changed since run run-0c2c5fdf7cd8d3b5 was approved (it was held against no measure, and the measures are now measures-ed99606508ad0e37). For this system: 4 new (input-data-age, input-records-complete, outcome-gap-between-groups, test-set-accuracy).
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Rejected at revision 13 | not approved
+      The card is in Rejected. There is no approval to hold against the standards.
+  11 system(s): current 1, measures changed 2, not approved 8
+
+PREVIEW: would send back to New: [3, 4]; could not be compared: no system
+done

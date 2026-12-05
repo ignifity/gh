@@ -1,0 +1,105 @@
+What the operator pasted at 15:08 Ottawa on 18 November 2026: part A of step 19 of infra/deploy.md, the application of the doors, and the first lines of part B, the names of the settings of the live Intake and the what-if of its template with the id of that application.
+He ran the lines in Cloud Shell, with the template compiled from main at 96e6521. The first line of the hash is the SHA-256 the log names for that file. Nothing that runs was changed by these lines. The line of the what-if takes every id out of what it prints.
+As pasted, but for the lines with which Cloud Shell starts, the prompt of his shell, which is a dollar sign here, and runs of spaces inside a line, which are two spaces here.
+
+$ az account set --subscription "CloudAgile Gatehouse"
+sha256sum gatehouse-09-intake.json
+0d1d8a558117a2527edceeaa84cabca472afc5256dc691d9bd8a4d10de3ee615  gatehouse-09-intake.json
+$ APP_ID=$(az ad app list --display-name gatehouse-doors --query "[0].appId" -o tsv)
+[ -z "$APP_ID" ] && APP_ID=$(az ad app create --display-name gatehouse-doors --sign-in-audience AzureADMyOrg --requested-access-token-version 2 --query appId -o tsv)
+az ad sp show --id $APP_ID --query displayName -o tsv 2>/dev/null || az ad sp create --id $APP_ID --query displayName -o tsv
+az ad app show --id $APP_ID --query "{audience:signInAudience, tokenVersion:api.requestedAccessTokenVersion, secrets:length(passwordCredentials), keys:length(keyCredentials)}" -o json
+gatehouse-doors
+{
+  "audience": "AzureADMyOrg",
+  "keys": 0,
+  "secrets": 0,
+  "tokenVersion": 2
+}
+$ APP=$(az resource show -g gatehousedev -n gatehousefn --resource-type Microsoft.Web/sites --query id -o tsv)
+LIST="identityProviders.azureActiveDirectory.validation.defaultAuthorizationPolicy.allowedPrincipals.identities"
+az functionapp config appsettings list -g gatehousedev -n gatehousefn --query "[].name" -o tsv | sort | tr '\n' ' '; echo
+az deployment group what-if -g gatehousedev -f gatehouse-09-intake.json -p doorsApplicationId=$APP_ID | sed -E 's/[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}/(an id)/g'
+APPCONFIG_ENDPOINT APPLICATIONINSIGHTS_AUTHENTICATION_STRING APPLICATIONINSIGHTS_CONNECTION_STRING AZURE_CLIENT_ID AzureWebJobsStorage__accountName AzureWebJobsStorage__clientId AzureWebJobsStorage__credential COSMOS_ENDPOINT EVENTGRID_TOPIC_ENDPOINT INDEXER_BLOB_ENDPOINT INDEXER_EMBED_DEPLOYMENT INDEXER_OPENAI_ENDPOINT INDEXER_PG_HOST INDEXER_PG_USER SERVICEHOOK_HEADER_VALUE
+Note: The result may contain false positive predictions (noise).
+You can help us improve the accuracy of the result by opening an issue here: https://aka.ms/WhatIfIssues
+NOTICE! - Want to get What-if without noise? Move to Deployment Stacks What-If https://aka.ms/stackswhatifGA
+
+Resource and property changes are indicated with these symbols:
+  - Delete
+  + Create
+  ~ Modify
+  = Nochange
+  * Ignore
+  x Noeffect
+
+The deployment will update the following scope:
+
+Scope: /subscriptions/(an id)/resourceGroups/gatehousedev
+
+  ~ Microsoft.Storage/storageAccounts/gatehousest/blobServices/default/containers/function-releases [2023-05-01]
+    - properties.defaultEncryptionScope:  "$account-encryption-key"
+    - properties.denyEncryptionScopeOverride: false
+
+  ~ Microsoft.Storage/storageAccounts/gatehousest/providers/Microsoft.Authorization/roleAssignments/(an id) [2022-04-01]
+    ~ properties.principalId:  "(an id)" => "[reference('/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseintakeid', '2023-01-31').principalId]"
+    x properties.principalType: "ServicePrincipal"
+
+  ~ Microsoft.Web/sites/gatehousefn [2024-04-01]
+    + properties.siteConfig.localMySqlEnabled:  false
+    + properties.siteConfig.netFrameworkVersion:  "v4.6"
+    ~ properties.functionAppConfig.deployment.storage.value: "https://gatehousest.blob.core.windows.net/function-releases" => "[format('{0}{1}', reference('/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.Storage/storageAccounts/gatehousest', '2023-05-01').primaryEndpoints.blob, 'function-releases')]"
+
+  ~ Microsoft.Web/sites/gatehousefn/config/authsettingsV2 [2024-04-01]
+    + properties.globalValidation:
+
+        excludedPaths: [
+          0: "/api/servicehook"
+        ]
+        requireAuthentication:  true
+        unauthenticatedClientAction: "Return401"
+
+    + properties.identityProviders:
+
+        azureActiveDirectory.enabled:  true
+        azureActiveDirectory.registration.clientId:  "(an id)"
+        azureActiveDirectory.registration.openIdIssuer:  "https://login.microsoftonline.com/(an id)/v2.0"
+        azureActiveDirectory.validation.allowedAudiences: [
+          0: "(an id)"
+          1: "api://(an id)"
+        ]
+        azureActiveDirectory.validation.defaultAuthorizationPolicy.allowedPrincipals.identities: [
+          0: "(an id)"
+        ]
+
+    + properties.login:
+
+        tokenStore.enabled: false
+
+    ~ properties.platform.enabled: false => true
+
+  = Microsoft.Web/serverfarms/gatehousefnplan [2024-04-01]
+    x sku.tier: "FlexConsumption"
+
+  * Microsoft.App/containerApps/gatehouse-hub
+  * Microsoft.App/managedEnvironments/gatehouseenv
+  * Microsoft.AppConfiguration/configurationStores/gatehouseappcfg
+  * Microsoft.CognitiveServices/accounts/gatehouseai
+  * Microsoft.CognitiveServices/accounts/gatehouseai/projects/gatehouse
+  * Microsoft.CognitiveServices/accounts/gatehouseaieast
+  * Microsoft.CognitiveServices/accounts/gatehousecs
+  * Microsoft.ContainerRegistry/registries/gatehouseacr
+  * Microsoft.DBforPostgreSQL/flexibleServers/gatehousepg
+  * Microsoft.DocumentDB/databaseAccounts/gatehousecosmos
+  * Microsoft.EventGrid/topics/gatehouseeg
+  * Microsoft.Insights/components/gatehouseinsights
+  * Microsoft.KeyVault/vaults/gatehousekv
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouse-deploy
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseid
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseintakeid
+  * Microsoft.OperationalInsights/workspaces/gatehouselogs
+  * Microsoft.ServiceBus/namespaces/gatehousesb
+  * Microsoft.Storage/storageAccounts/gatehousest
+  * microsoft.insights/actiongroups/Application Insights Smart Detection
+
+Resource changes: 4 to modify, 1 no change, 20 to ignore.

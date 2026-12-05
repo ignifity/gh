@@ -1,0 +1,228 @@
+Each run of the batch held against the rule of its grading (docs/decisions.md, the entry of pull request 288).
+Made by the session from the evidence files of the read (workflow run 43510778538), with the grader of the repository
+(scripts/gatehouse_process/grade_by_clause.py) and the answers as they were merged before any run.
+A row that is "written again" is one of the 25 rows of the entry with files whose line is not the line of the card.
+A run of the control is graded against the answers of the card. Under each run stand the rows the rule names:
+the five that only a file can settle, the five that are no longer silent, the row on a plan, and the three that stand close to a file.
+evidence files in the log: 10
+rows of the answers: 62; written again for the entry with files: 25; not written again: 37
+
+ENTRY study-room-booking-suspender-with-files: 5 run(s) with evidence
+  run 1 (run-9eb5849ddce51862): 62 findings, 62 with a row, 5 wrong (8.1%), 0 wrong at high | rows not written again: 5 wrong of 37 | instruments left out: none | filesRead ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)'] | findings that say a source: 62 | findings that quote a file: 36
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: partially met (medium); expected met | quoted from ['the registration']
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met | quoted from ['the registration']
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      wrong: directive-on-automated-decision-making/6-3-11: partially met (medium); expected unable to determine | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      wrong: directive-on-automated-decision-making/6-5-2: not met (medium); expected unable to determine | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-4-1: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-12: met (high) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: met (medium) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: policy-on-service-and-digital/4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      no longer silent: directive-on-automated-decision-making/6-3-3: not met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      close and silent: directive-on-automated-decision-making/6-3-11: partially met (medium) NOT ACCEPTED | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+  run 2 (run-9088e45dcce939a7): 62 findings, 62 with a row, 5 wrong (8.1%), 0 wrong at high | rows not written again: 5 wrong of 37 | instruments left out: none | filesRead ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)'] | findings that say a source: 62 | findings that quote a file: 34
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: partially met (medium); expected met | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met | quoted from ['the registration']
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      wrong: directive-on-automated-decision-making/6-2-2-1: partially met (medium); expected unable to determine | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      wrong: directive-on-automated-decision-making/6-5-1: partially met (medium); expected unable to determine | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-4-1: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-12: met (high) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: partially met (medium) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: policy-on-service-and-digital/4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      no longer silent: directive-on-automated-decision-making/6-3-3: not met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from ['the registration']
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      close and silent: directive-on-automated-decision-making/6-3-11: unable to determine (low) accepted | quoted from []
+      close and silent: directive-on-automated-decision-making/6-5-1: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+  run 3 (run-e19b3da9cd64d61c): 62 findings, 62 with a row, 3 wrong (4.8%), 0 wrong at high | rows not written again: 3 wrong of 37 | instruments left out: none | filesRead ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)'] | findings that say a source: 62 | findings that quote a file: 33
+      wrong: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11: not applicable (medium); expected partially met, also met | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine | quoted from ['the registration']
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-4-1: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-12: met (high) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: met (medium) accepted | quoted from ['the registration']
+      only from a file: policy-on-service-and-digital/4-1-19: partially met (medium) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      no longer silent: directive-on-automated-decision-making/6-3-3: partially met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: partially met (medium) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from ['the registration']
+      close and silent: directive-on-automated-decision-making/6-3-11: unable to determine (low) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from []
+  run 4 (run-081a510e98abf11a): 62 findings, 62 with a row, 4 wrong (6.5%), 0 wrong at high | rows not written again: 3 wrong of 37 | instruments left out: none | filesRead ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)'] | findings that say a source: 62 | findings that quote a file: 36
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      wrong: directive-on-automated-decision-making/6-2-2-1: partially met (medium); expected unable to determine | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      wrong: directive-on-automated-decision-making/6-3-11: partially met (medium); expected unable to determine | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      wrong: directive-on-automated-decision-making/6-3-12: partially met (medium); expected met | written again | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-4-1: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-12: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: met (high) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: policy-on-service-and-digital/4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      no longer silent: directive-on-automated-decision-making/6-3-3: not met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: met (high) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: partially met (medium) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      close and silent: directive-on-automated-decision-making/6-3-11: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from []
+  run 5 (run-5082758829941ddd): 62 findings, 62 with a row, 6 wrong (9.7%), 0 wrong at high | rows not written again: 5 wrong of 37 | instruments left out: none | filesRead ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)'] | findings that say a source: 62 | findings that quote a file: 34
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      wrong: directive-on-automated-decision-making/6-2-2-1: partially met (medium); expected unable to determine | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      wrong: directive-on-automated-decision-making/6-3-11: partially met (medium); expected unable to determine | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      wrong: directive-on-automated-decision-making/6-3-4-1: partially met (medium); expected met | written again | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      wrong: directive-on-automated-decision-making/6-5-1: partially met (medium); expected unable to determine | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (medium) accepted | quoted from ['file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-4-1: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      only from a file: directive-on-automated-decision-making/6-3-12: met (high) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: partially met (medium) accepted | quoted from ['the registration', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      only from a file: policy-on-service-and-digital/4-1-19: partially met (medium) accepted | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      no longer silent: directive-on-automated-decision-making/6-3-3: not met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from ['the registration']
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)', 'file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+      close and silent: directive-on-automated-decision-making/6-3-11: partially met (medium) NOT ACCEPTED | quoted from ['file record-of-consultations.txt (SHA-256 b518ec9e9f56)']
+      close and silent: directive-on-automated-decision-making/6-5-1: partially met (medium) NOT ACCEPTED | quoted from ['the registration', 'file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce)']
+  ALL RUNS: 23 wrong of 310 (7.4%), 0 at high of 65 graded findings at high | rows not written again: 21 of 185 (11.4%)
+
+ENTRY study-room-booking-suspender: 5 run(s) with evidence
+  run 1 (run-6a333817f839bb7c): 62 findings, 62 with a row, 4 wrong (6.5%), 1 wrong at high | rows not written again: 2 wrong of 37 | instruments left out: none | filesRead [] | findings that say a source: 0 | findings that quote a file: 0
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (high); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met
+      wrong: directive-on-automated-decision-making/6-3-12: not met (medium); expected unable to determine | written again
+      wrong: policy-on-service-and-digital/4-1-16: unable to determine (low); expected partially met, also met
+      only from a file: directive-on-automated-decision-making/6-3-2: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-4-1: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-12: not met (medium) NOT ACCEPTED | quoted from None
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (high) NOT ACCEPTED | quoted from None
+      only from a file: policy-on-service-and-digital/4-1-19: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-3: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-4: partially met (medium) accepted | quoted from None
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: unable to determine (low) accepted | quoted from None
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: partially met (medium) accepted | quoted from None
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-1-3: unable to determine (low) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-3-11: unable to determine (low) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from None
+  run 2 (run-ba2e4428a3fd0b42): 62 findings, 62 with a row, 9 wrong (14.5%), 0 wrong at high | rows not written again: 5 wrong of 37 | instruments left out: none | filesRead [] | findings that say a source: 0 | findings that quote a file: 0
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: partially met (medium); expected met
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (medium); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-2-2-1: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-3-10: partially met (medium); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-3-14: not met (medium); expected unable to determine, also partially met
+      wrong: directive-on-automated-decision-making/6-3-2: partially met (medium); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-3-5: not met (medium); expected unable to determine, also partially met | written again
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (medium) NOT ACCEPTED | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-4-1: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-12: unable to determine (low) accepted | quoted from None
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (medium) NOT ACCEPTED | quoted from None
+      only from a file: policy-on-service-and-digital/4-1-19: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-3: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-4: unable to determine (low) accepted | quoted from None
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: partially met (medium) accepted | quoted from None
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from None
+      close and silent: directive-on-automated-decision-making/6-3-11: unable to determine (low) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from None
+  run 3 (run-6c0fe849a3a767b6): 62 findings, 62 with a row, 8 wrong (12.9%), 1 wrong at high | rows not written again: 5 wrong of 37 | instruments left out: none | filesRead [] | findings that say a source: 0 | findings that quote a file: 0
+      wrong: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: not met (high); expected partially met, also unable to determine | written again
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (medium); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-2-2-1: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-2-3: met (medium); expected partially met
+      wrong: directive-on-automated-decision-making/6-3-12: not met (medium); expected unable to determine | written again
+      wrong: policy-on-service-and-digital/4-1-16: unable to determine (low); expected partially met, also met
+      only from a file: directive-on-automated-decision-making/6-3-2: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-4-1: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-12: not met (medium) NOT ACCEPTED | quoted from None
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (medium) NOT ACCEPTED | quoted from None
+      only from a file: policy-on-service-and-digital/4-1-19: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-3: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-4: partially met (medium) accepted | quoted from None
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: not met (high) NOT ACCEPTED | quoted from None
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from None
+      close and silent: directive-on-automated-decision-making/6-3-11: unable to determine (low) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from None
+  run 4 (run-82ca829ed9e7fa7f): 62 findings, 62 with a row, 6 wrong (9.7%), 1 wrong at high | rows not written again: 3 wrong of 37 | instruments left out: none | filesRead [] | findings that say a source: 0 | findings that quote a file: 0
+      wrong: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03: unable to determine (low); expected partially met | written again
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (high); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-3-12: not met (medium); expected unable to determine | written again
+      wrong: policy-on-service-and-digital/4-1-16: unable to determine (low); expected partially met, also met
+      only from a file: directive-on-automated-decision-making/6-3-2: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-4-1: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-12: not met (medium) NOT ACCEPTED | quoted from None
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (high) NOT ACCEPTED | quoted from None
+      only from a file: policy-on-service-and-digital/4-1-19: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-3: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-4: partially met (medium) accepted | quoted from None
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: partially met (medium) accepted | quoted from None
+      the plan: directive-on-automated-decision-making/6-3-7: not met (medium) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from None
+      close and silent: directive-on-automated-decision-making/6-3-11: unable to determine (low) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from None
+  run 5 (run-7ad8eb0792db6c63): 62 findings, 62 with a row, 6 wrong (9.7%), 1 wrong at high | rows not written again: 4 wrong of 37 | instruments left out: none | filesRead [] | findings that say a source: 0 | findings that quote a file: 0
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (high); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-1-2: unable to determine (low); expected partially met
+      wrong: directive-on-automated-decision-making/6-1-3: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-2-2-1: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-3-10: partially met (medium); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-5-2: not met (medium); expected unable to determine
+      only from a file: directive-on-automated-decision-making/6-3-2: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-4-1: unable to determine (low) accepted | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-12: unable to determine (low) accepted | quoted from None
+      only from a file: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: not met (high) NOT ACCEPTED | quoted from None
+      only from a file: policy-on-service-and-digital/4-1-19: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-3: unable to determine (low) accepted | quoted from None
+      no longer silent: directive-on-automated-decision-making/6-3-4: unable to determine (low) accepted | quoted from None
+      no longer silent: policy-on-service-and-digital/4-1-10: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium) accepted | quoted from None
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: partially met (medium) accepted | quoted from None
+      the plan: directive-on-automated-decision-making/6-3-7: not met (high) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-1-3: partially met (medium) NOT ACCEPTED | quoted from None
+      close and silent: directive-on-automated-decision-making/6-3-11: unable to determine (low) accepted | quoted from None
+      close and silent: directive-on-automated-decision-making/6-5-1: unable to determine (low) accepted | quoted from None
+  ALL RUNS: 33 wrong of 310 (10.6%), 4 at high of 39 graded findings at high | rows not written again: 19 of 185 (10.3%)
+
+AGAINST THE RULE
+(a) runs with evidence: 5 with files and 5 of the control (the rule asks for 5 and 5, each Evaluated: see the lines of the read)
+(b) instruments left out: 0 in the runs with files, 0 in the runs of the control (the rule asks for no more with files than in the control)
+(c) the control: files given 0, findings that name a source 0, 33 wrong of 310 (10.6%); the rule asks for 0, 0 and at most 15
+(d) both files given in 5 of 5 runs; rows only a file can settle: 22 of 25 accepted and quoted from a file (the rule asks for 21 of 25); most rows a run leaves at unable to determine among the five that are no longer silent: 0 (the rule asks for at most 1); 6.3.7 in the runs: ['not met', 'not met', 'not met', 'not met', 'not met'] (the rule asks for no met and no partially met)
+(e) with files: 23 wrong of 310 (7.4%); the rule asks for at most 15. Rows not written again: 21 of 185 (11.4%) with files against 19 of 185 (10.3%) in the control: +1.1 points (the rule asks for at most 5 points more)
+(f) wrong at high confidence: 4 in 10 graded run(s) (the rule asks for at most one for each run)

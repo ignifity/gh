@@ -1,0 +1,38 @@
+Subject: Re: subject tagging tool, AI register questions
+
+Hi Omar,
+
+Answers below, sorry it took a week. I put them in the order I remembered them, not your order.
+
+> What is it called on the list
+Tamarack Catalogue Subject Tagger
+
+> What does it do
+for each new title it suggests subject headings and a short summary, and a cataloguer accepts, changes or rejects them.
+
+> Is any patron information involved
+No patron information is sent to the provider. And our own records are not used to train the model.
+
+> What is it
+a large language model from a cloud provider. we use it through the provider's service, since February, under the cloud agreement we already had.
+
+> Inputs and outputs
+it reads the publisher's description and the table of contents and suggests up to six subject headings and a two sentence summary.
+
+> Human in the loop?
+a cataloguer sees each suggestion next to the record and accepts, edits or rejects it. nothing goes into the catalogue without that, and the record keeps the cataloguer's name.
+
+> Risk tier
+Level I
+
+> Training of staff
+the cataloguers had a one hour session showing how the tool can be wrong. They reject about one suggestion in five.
+
+> Monitoring
+I review a sample of fifty records every month and report the rejection rate to the collections manager.
+
+> Anything else
+summaries written with the tool are not marked as such in the public catalogue. Should they be? not my call
+
+Cheers,
+Ines, cataloguing lead

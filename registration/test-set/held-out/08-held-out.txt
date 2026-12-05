@@ -1,0 +1,26 @@
+Notes from call with Hamid (digital team) re study room suspensions, for the AI register
+
+name on our list = Tamarack Study Room Booking Suspender
+
+what it does: suspends a patron's study room booking privilege for 30 days after three missed bookings in a calendar quarter. the system applies the suspension itself, no staff step.
+
+tier: Level II (from the AIA, see below)
+
+the email: when the third missed booking is recorded the system suspends and emails the patron. email says in plain language that an automated system made the suspension, lists the three bookings it counted, and how to ask for a review, by reply email or at any branch desk. branch supervisor answers within five working days.
+same notice is on the booking page and on a poster at each branch desk
+
+built by our digital team in 2024. live at all six branches since January
+
+how it counts: rules count missed bookings from the room booking calendar. theres a small model too, retrained every quarter on door sensor data, it decides if a booking counts as missed when the door sensor shows the room was entered late
+
+AIA done before launch, approved by the Director of Public Services, published on our open data page. Level II.
+
+testing before launch: digital team tested the model on one year of bookings for accuracy, and compared missed booking rates by branch and by age band.
+no GBA Plus done
+nobody outside the digital team has reviewed it
+
+logs: suspensions and reviews are logged in the booking system, kept two years under the records schedule
+
+desk staff got a one hour briefing on how suspensions work and how to explain them
+
+Hamid is away until the 15th, ask Priscilla for anything urgent.

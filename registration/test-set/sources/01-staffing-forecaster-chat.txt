@@ -1,0 +1,18 @@
+Chat export, #branch-services, Monday
+
+[9:02] Priya N: morning all. the AI register people want the staffing forecaster on the list before month end, can somebody help me write it up?
+[9:04] Dev R: sure. you mean the Tamarack Branch Staffing Forecaster right? the monday numbers one
+[9:05] Priya N: yes that one
+[9:07] Dev R: one line for the form: it forecasts visitor volume per branch per week so managers can plan staffing levels
+[9:09] Priya N: and the risk tier?
+[9:11] Dev R: Level I, because the forecast is aggregate and affects no individual. same reason as on the old form
+[9:12] Priya N: ok
+[9:14] Dev R: data: it was trained on three years of gate counts, program calendars and weather
+[9:15] Priya N: when does it run
+[9:15] Dev R: every Monday it puts out the week's volume forecast per branch
+[9:19] Priya N: sorry, phone. dont forget the other thing it makes
+[9:20] Dev R: the reassignment list?
+[9:21] Priya N: yes. it also makes a reassignment list naming which staff members should move to which branch that week, and managers apply the list as given unless someone is on leave
+[9:22] Dev R: got it, ill add that
+[9:30] Priya N: also is the coffee machine on 3 fixed or not
+[9:31] Dev R: lol no

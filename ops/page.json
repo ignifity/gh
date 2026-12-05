@@ -1,0 +1,12 @@
+{
+  "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-scope-directive-automated-decision-making.html",
+  "find": [
+    "In scope",
+    "Out of scope",
+    "Modifications that would",
+    "Full automation",
+    "Partial automation"
+  ],
+  "context": 350,
+  "reason": "Two sections of the guide on scope were published without the labels of their lists: the examples in scope and out of scope, and the modifications that bring an older system under the Directive and the ones that do not. The labels 'Full automation' and 'Partial automation' in another section were read. The markup around the five labels shows what differs, so the rule of the parser is written from the page and not from a description of it."
+}

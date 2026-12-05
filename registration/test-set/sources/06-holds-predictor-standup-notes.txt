@@ -1,0 +1,21 @@
+Digital team stand up, Thursday
+Present: Ana, Bilal, Chris (notes)
+Apologies: Femi
+
+1. AI register: the holds wait predictor
+ * name for the list: Tamarack Holds Wait Predictor
+ * Ana: one liner = predicts how long a patron will wait for a held item, to be shown on the holds page in a later release
+ * still under development, since March
+ * model is gradient boosted, trained every week on five years of loan records with the patron numbers taken out
+ * Bilal: it only runs in our test environment against a copy of last year's holds. no patron sees a prediction and nothing it produces is used in the library's work
+ * tier is Level I
+ * we report the error every week to the digital services manager. right now the prediction is within three days for seven holds in ten
+ * Ana: the privacy officer reviewed the training data in April and found no personal information in the copy
+
+2. Next year
+ * public trial planned next year. we already wrote down that an impact assessment will be done before then
+ * action Chris: find the link to that doc
+
+3. Other
+ * pizza Friday moved to next week
+ * Femi's laptop still broken, ask IT again

@@ -1,0 +1,946 @@
+[
+ {
+  "id": "Card 4 staffing forecaster | A1",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "scope",
+  "clause": "Directive on Automated Decision-Making",
+  "clause_text": "Condition, 1.2: 1.2 This directive applies to all automated decision systems developed or procured after April 1, 2020.\nCondition, 5.1: 5.1 This directive applies to any automated decision system in production used to make an administrative decision or a related assessment about a client.\nExclusion, 5.2: 5.2 This directive excludes automated decision systems used solely for research and experimentation purposes, and those operating in test environments.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | A2",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "scope",
+  "clause": "Algorithmic Impact Assessment",
+  "clause_text": "The same clauses as the Directive on Automated Decision-Making: the tool follows the scope of the Directive.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | A3",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 1",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.2",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.2 Monitoring the outcomes of the automated decision system to safeguard against unintentional or unfair outcomes and to verify compliance with human rights obligations, departmental and program legislation, and this directive, on a scheduled basis.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 2",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.4.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.4.1 Informing clients of recourse options to challenge the administrative decision.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 3",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "AI Strategy, Human centred",
+  "clause_text": "We focus on the needs of those we serve and the public servants who serve them in deciding where we adopt AI and how we integrate it into our work.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 4",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 01",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nPromoting openness about how, why, and when AI is used;",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 5",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.4.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.4.1 Using findings from outcome monitoring and documented feedback, unexpected impacts and human overrides to identify issues and take corrective actions.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 6",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.6",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.6 Establishing measures to ensure that data used and produced by the automated decision system are traceable, protected and accessed appropriately, and lawfully collected, used, retained, disclosed and disposed of in accordance with the Directive on Service and Digital, Directive on Privacy Practices, and Directive on Security Management.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 7",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Impact Assessment, Consult your ATIP office",
+  "clause_text": "The institutional Access to Information and Privacy (ATIP) office or other delegated authority for privacy should be consulted to ensure that the privacy impacts of automated decision systems using or processing personal information, or that otherwise have an impact on individuals’ privacy rights, are identified, assessed and mitigated. Engagements can enable project leads to:\ndetermine whether the automated decision system will make use of personal information as defined in section 3 of the Privacy Act\nverify whether the proposed system’s use of personal information is accounted for in relevant Privacy Impact Assessments (PIAs) and Personal Information Banks (PIBs), and identify actions and approvals required under privacy legislation and policy\ndetermine applicable requirements in the Policy on Privacy Protection and supporting policy instruments, with the goal of ensuring that the appropriate safeguards are in place for the creation, collection and handling of personal information throughout the life cycle of the system, including plans for responsive action in the event of a privacy breach\ninform approaches to notifying the Office of the Privacy Commissioner of Canada of the proposed system and any foreseeable impacts on the privacy of Canadians, as required in the Policy on Privacy Protection\nensure that any personal information collected or created by or for the automation project is demonstrably necessary for the program or activity, as required by the Directive on Privacy Practices\nensure that appropriate privacy protection clauses are included in contracts, agreements or arrangements with vendors or partners providing automation services, solutions or products\nensure that the AIA is reviewed by privacy officials prior to its publication on the Open Government Portal, in accordance with the Directive on Open Government",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 8",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.1.3",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.1.3 Reviewing, approving, and updating the published algorithmic impact assessment on a scheduled basis, including when the functionality or scope of the automated decision system changes.",
+  "detail": "Detail the instrument attaches (3. Instructions > 3.1 When to complete the AIA > Reviewing and updating the AIA):\nThe AIA should be reviewed, approved and updated on a scheduled basis, and when the functionality or scope of the system changes (subsection 6.1.3). The schedule of review can be aligned with and informed by the monitoring requirements (subsection 6.3.2) and the reporting requirements (subsections 6.5.1 and 6.5.2).\nRisks in automated decision-making are difficult to fully anticipate during the development of a system. Regular reviews throughout the system’s lifecycle will ensure that the AIA remains up to date and the system remains effective.\nThe chosen frequency of review can depend on a variety of factors, including the nature of the system, the context of its deployment and the decision for which it is used.\nFor example, the AIA may be reviewed and updated more often when:\nthe service volumes are high\nthe system affects a large number of clients\nthe environment the system operates in evolves or changes rapidly\nthe impact level of the system is a Level 3 or 4"
+ },
+ {
+  "id": "Card 4 staffing forecaster | 9",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.2.3",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.3 Providing a meaningful explanation to clients of how and why the decision was made, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (Appendix C - Impact Level Requirements > Explanation; (section 6.2.3)):\nRequirement: Explanation; (section 6.2.3)\nLevel I: In addition to any applicable legal requirement, ensure that a meaningful explanation is published on how the system works in general. The explanation must be in plain language and include information about: the role of the system in the decision-making process; input data, its source and method of collection; the criteria used to evaluate input data and the operations applied to process it; results of any reviews or audits; the output produced by the automated decision system and any relevant information needed to interpret it in the context of the administrative decision; the principal factors behind a decision; This explanation must be made on a discoverable departmental website and linked in the algorithmic impact assessment. Explanations must also inform clients of relevant recourse options, where appropriate.\nLevel II: The explanation from level I is published. In addition, a more detailed, meaningful, plain language, explanation is provided to the client with any decision that results in the denial of a benefit or service, or involves a regulatory action. This explanation must inform the client of the reason or justification of the administrative decision. This involves a clear and client-focused description of how the automated decision system came to the output it did, including: the principal factors that led to it, such as, where appropriate, a description of the decision tree, scoring or weights of certain factors, and; how the automated decision system output was used by human officers; The client must also be provided with the link to the published level I explanation.\nLevel III: Same as level II\nLevel IV: Same as level II"
+ },
+ {
+  "id": "Card 4 staffing forecaster | 10",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.1 Before an automated decision system is in production, testing the data, information, and underlying model for accuracy, unintended biases and all factors that may unintentionally or unfairly impact the outcomes or violate human rights and freedoms.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 11",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.3",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.3 Ensuring that testing and monitoring assesses human rights and is consistent with applicable legislation such as the Canadian Charter of Rights and Freedoms, Canadian Human Rights Act, and the United Nations Declaration on the Rights of Indigenous Peoples Act.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 12",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.5",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.5 Validating that the data used to train the automated decision system and the data input into the system are relevant, accurate, up-to-date, and in accordance with the Policy on Service and Digital and the Privacy Act.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 13",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.8",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.8 Completing a Gender-based Analysis Plus during the development or modification of the automated decision system, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (3. Instructions > 3.2 What to consider when completing an AIA > Engage Gender-based Analysis Plus experts):\nEngage with the institution’s diversity and inclusion specialists while completing the AIA. They can assist with impacts and mitigation measures related to diversity, inclusion, bias and intersectionality. They can also assist in completing the Gender-based Analysis Plus analysis as required under subsection 6.3.8.\nDetail the instrument attaches (Appendix C - Impact Level Requirements > Gender-based Analysis Plus; (section 6.3.8)):\nRequirement: Gender-based Analysis Plus; (section 6.3.8)\nLevel I: None\nLevel II: Ensure that the Gender-based Analysis Plus has been consulted with your department’s diversity and inclusion experts and includes: An assessment of how the automation project might impact different population groups. This includes consideration of the impacts of the automated decision system and data used in the project, as well as the likely impact of the final decision. Where possible, cite the data used to assess the impacts. It is recommended that the data be gender-disaggregated and include other intersecting identity factors such as age, disability and race. If the data is unavailable, identify where the data gaps exist; Details of planned or existing measures to address risks identified through the Gender-based Analysis Plus or other assessments\nLevel III: Same as level II\nLevel IV: Same as level II"
+ },
+ {
+  "id": "Card 4 staffing forecaster | 14",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.10",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.10 Conducting risk assessments during the development and maintenance of the automated decision system and implementing appropriate information management and information technology security protections, in accordance with the Policy on Government Security and the Policy on Service and Digital.",
+  "detail": ""
+ },
+ {
+  "id": "Card 4 staffing forecaster | 15",
+  "system": "Tamarack Branch Staffing Forecaster",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 06",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nPublishing legal or ethical impact assessments, source code, training data, independent audits or reviews, or other relevant documentation about AI systems, while protecting privacy, government and national security, and intellectual property;",
+  "detail": ""
+ },
+ {
+  "id": "Card 5 eligibility screener | A1",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "scope",
+  "clause": "Directive on Automated Decision-Making",
+  "clause_text": "Condition, 1.2: 1.2 This directive applies to all automated decision systems developed or procured after April 1, 2020.\nCondition, 5.1: 5.1 This directive applies to any automated decision system in production used to make an administrative decision or a related assessment about a client.\nExclusion, 5.2: 5.2 This directive excludes automated decision systems used solely for research and experimentation purposes, and those operating in test environments.",
+  "detail": ""
+ },
+ {
+  "id": "Card 5 eligibility screener | A2",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "scope",
+  "clause": "Algorithmic Impact Assessment",
+  "clause_text": "The same clauses as the Directive on Automated Decision-Making: the tool follows the scope of the Directive.",
+  "detail": ""
+ },
+ {
+  "id": "Card 5 eligibility screener | A3",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 5 eligibility screener | 1",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.1.2",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.1.2 Applying the relevant requirements prescribed in Appendix C as determined by the algorithmic impact assessment.",
+  "detail": "Detail the instrument attaches (Appendix B - Impact Assessment Levels > I):\nLevel: I\nDescription: The context in which the system is operating likely has low levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have little to no, easily reversible, and brief impacts on some of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents low levels of risk. This may be because of: the sensitivity of the data (such as the use of non-personal or unclassified information); the use of structured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > II):\nLevel: II\nDescription: The context in which the system is operating likely has moderate levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have moderate, likely reversible and short-term impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents moderate levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, non-personal, unclassified or protected information); the use of structured or unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > III):\nLevel: III\nDescription: The context in which the system is operating likely has high levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have high, difficult to reverse and potentially ongoing impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal or protected information); the use of unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > IV):\nLevel: IV\nDescription: The context in which the system is operating likely has very high levels of risk associated with it. This may be because of: the identity factors of the clients that will be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have very high, irreversible and perpetual impacts on some or all of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents very high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, protected, or classified information); the use of unstructured or incomplete data; the data collection approach"
+ },
+ {
+  "id": "Card 5 eligibility screener | 2",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.2.2.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.2.1 Providing notices pursuant to the Canada.ca Content Style Guide.",
+  "detail": ""
+ },
+ {
+  "id": "Card 5 eligibility screener | 3",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "requirement",
+  "clause": "AI Strategy, Human centred",
+  "clause_text": "We focus on the needs of those we serve and the public servants who serve them in deciding where we adopt AI and how we integrate it into our work.",
+  "detail": ""
+ },
+ {
+  "id": "Card 5 eligibility screener | 4",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.3.4.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.4.1 Using findings from outcome monitoring and documented feedback, unexpected impacts and human overrides to identify issues and take corrective actions.",
+  "detail": ""
+ },
+ {
+  "id": "Card 5 eligibility screener | 5",
+  "system": "Tamarack Card Eligibility Screener",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 07",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nExplaining automated decisions to people impacted by them and providing them with opportunities to contest decisions and seek remedies, which could involve human review, where applicable;",
+  "detail": ""
+ },
+ {
+  "id": "Card 6 overdue notices | A1",
+  "system": "Tamarack Overdue Notice Assistant",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 9 referral scorer | A1",
+  "system": "Tamarack Collections Referral Scorer",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 9 referral scorer | 1",
+  "system": "Tamarack Collections Referral Scorer",
+  "kind": "requirement",
+  "clause": "Policy 4.1.26",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.26 Ensuring that, for newly procured or developed information, communication, and technology solutions and equipment, applicable requirements or standards regarding accessibility, official languages, protection of personal information, the environment, and security are addressed by design;",
+  "detail": ""
+ },
+ {
+  "id": "Card 9 referral scorer | 2",
+  "system": "Tamarack Collections Referral Scorer",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 08",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEncouraging the creation of controlled test environments to foster responsible research and innovation;",
+  "detail": ""
+ },
+ {
+  "id": "Card 9 referral scorer | 3",
+  "system": "Tamarack Collections Referral Scorer",
+  "kind": "requirement",
+  "clause": "AI ethics, Governance and risk management",
+  "clause_text": "Poorly governed AI can amplify risks to fairness, equity, privacy, security and legal compliance, leading to biased results and reputational harm.\nBefore adopting AI, departments should familiarize themselves with the Directive on Automated Decision-Making and the Guide on the Use of Generative AI to understand the risks involved and ensure the responsible use of AI solutions. They must also review privacy and security policies and consult departmental CDOs and privacy, security, legal, data ethics and equity teams to determine what assessments and mitigations are required.\nConsiderations and the degree of consultation needed will vary according to the AI tool or use case. In general, a high-risk, high-impact project, such as predictive modelling using personal information, will require significant consultation through the project life cycle with the departmental CDO and with privacy and security teams.\nDepartments should implement robust tracking, assessment and monitoring processes to advance promising AI use cases to maximize AI’s benefits across the policy service continuum.\nDepartments should commit to responsible and ethical AI development that reflects the diverse experiences and needs of their clients, stakeholders and workforce. Using a human-centric approach to developing AI initiatives:\nensures fairness, inclusivity and transparency\nhelps ensure that underserved populations are not adversely impacted\nStrong AI governance builds in the guardrails that ensure that AI decisions provide consideration for essential elements, including human rights, privacy, ethics, security and the use of trusted data, while aligning with departmental priorities.",
+  "detail": ""
+ },
+ {
+  "id": "Card 9 referral scorer | 4",
+  "system": "Tamarack Collections Referral Scorer",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 11",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nProviding training to civil servants developing or using AI so that they understand legal, ethical, and operational issues, including privacy and security, and are equipped to adopt AI systems responsibly; and",
+  "detail": ""
+ },
+ {
+  "id": "Card 10 people counter | A1",
+  "system": "Tamarack Entrance People Counter",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 10 people counter | 1",
+  "system": "Tamarack Entrance People Counter",
+  "kind": "requirement",
+  "clause": "Policy 4.1.28.2",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.28 Ensuring the responsible and ethical use of automated decision systems, in accordance with TBS direction and guidance, including:\n4.1.28.2 Ensuring transparency and disclosure regarding use of the systems and ongoing assessment and management of risks;",
+  "detail": ""
+ },
+ {
+  "id": "Card 10 people counter | 2",
+  "system": "Tamarack Entrance People Counter",
+  "kind": "requirement",
+  "clause": "AI ethics, Governance and risk management",
+  "clause_text": "Poorly governed AI can amplify risks to fairness, equity, privacy, security and legal compliance, leading to biased results and reputational harm.\nBefore adopting AI, departments should familiarize themselves with the Directive on Automated Decision-Making and the Guide on the Use of Generative AI to understand the risks involved and ensure the responsible use of AI solutions. They must also review privacy and security policies and consult departmental CDOs and privacy, security, legal, data ethics and equity teams to determine what assessments and mitigations are required.\nConsiderations and the degree of consultation needed will vary according to the AI tool or use case. In general, a high-risk, high-impact project, such as predictive modelling using personal information, will require significant consultation through the project life cycle with the departmental CDO and with privacy and security teams.\nDepartments should implement robust tracking, assessment and monitoring processes to advance promising AI use cases to maximize AI’s benefits across the policy service continuum.\nDepartments should commit to responsible and ethical AI development that reflects the diverse experiences and needs of their clients, stakeholders and workforce. Using a human-centric approach to developing AI initiatives:\nensures fairness, inclusivity and transparency\nhelps ensure that underserved populations are not adversely impacted\nStrong AI governance builds in the guardrails that ensure that AI decisions provide consideration for essential elements, including human rights, privacy, ethics, security and the use of trusted data, while aligning with departmental priorities.",
+  "detail": ""
+ },
+ {
+  "id": "Card 10 people counter | 3",
+  "system": "Tamarack Entrance People Counter",
+  "kind": "requirement",
+  "clause": "Policy 4.1.10",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.10 Ensuring the development and delivery of client-centric service by design, including access, inclusion, accessibility, security, privacy, simplicity and choice of official language;",
+  "detail": ""
+ },
+ {
+  "id": "Card 11 fine relief | A1",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 11 fine relief | 1",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 05",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEvaluating the outputs of AI systems, including generative tools, to minimize biases and inaccuracies, and enabling users to distinguish between AI and human outputs;",
+  "detail": ""
+ },
+ {
+  "id": "Card 11 fine relief | 2",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "requirement",
+  "clause": "Directive 6.3.7",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.7 Consulting the appropriate qualified experts to review the automated decision system, algorithmic impact assessment and supporting documentation, and publishing the complete review or a plain language summary prior to the automated decision system’s production, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (Appendix C - Impact Level Requirements > Peer review; (section 6.3.7)):\nRequirement: Peer review; (section 6.3.7)\nLevel I: None\nLevel II: Consult at least one of the following qualified experts and publish the complete review or a plain language summary on a Government of Canada website: Experts from a federal, provincial, territorial or municipal government institution; Faculty members of a post-secondary institution; Researchers from a relevant non-governmental organization; Contracted third-party vendor with a relevant specialization; A data and automation advisory board specified by Treasury Board of Canada Secretariat\nLevel III: Same as level II\nLevel IV: Consult at least two of the following qualified experts and publish the complete review or a plain language summary on a Government of Canada website: Experts from the National Research Council of Canada, Statistics Canada, the Communications Security Establishment, or Shared Services Canada; Faculty members of a post-secondary institution; Researchers from a relevant non-governmental organization; Contracted third-party vendor with a relevant specialization; A data and automation advisory board specified by Treasury Board of Canada Secretariat"
+ },
+ {
+  "id": "Card 11 fine relief | 3",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "requirement",
+  "clause": "Directive 6.3.8",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.8 Completing a Gender-based Analysis Plus during the development or modification of the automated decision system, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (3. Instructions > 3.2 What to consider when completing an AIA > Engage Gender-based Analysis Plus experts):\nEngage with the institution’s diversity and inclusion specialists while completing the AIA. They can assist with impacts and mitigation measures related to diversity, inclusion, bias and intersectionality. They can also assist in completing the Gender-based Analysis Plus analysis as required under subsection 6.3.8.\nDetail the instrument attaches (Appendix C - Impact Level Requirements > Gender-based Analysis Plus; (section 6.3.8)):\nRequirement: Gender-based Analysis Plus; (section 6.3.8)\nLevel I: None\nLevel II: Ensure that the Gender-based Analysis Plus has been consulted with your department’s diversity and inclusion experts and includes: An assessment of how the automation project might impact different population groups. This includes consideration of the impacts of the automated decision system and data used in the project, as well as the likely impact of the final decision. Where possible, cite the data used to assess the impacts. It is recommended that the data be gender-disaggregated and include other intersecting identity factors such as age, disability and race. If the data is unavailable, identify where the data gaps exist; Details of planned or existing measures to address risks identified through the Gender-based Analysis Plus or other assessments\nLevel III: Same as level II\nLevel IV: Same as level II"
+ },
+ {
+  "id": "Card 11 fine relief | 4",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "requirement",
+  "clause": "Directive 6.3.13",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.13 Ensuring that the automated decision system allows for human involvement, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (Appendix C - Impact Level Requirements > Ensuring human involvement; (section 6.3.13)):\nRequirement: Ensuring human involvement; (section 6.3.13)\nLevel I: The system may make decisions and assessments without direct human involvement. Humans are to be involved in system quality assurance and can intervene in the making of decisions by the system where appropriate.\nLevel II: Same as level I\nLevel III: The final decision must be made by a human. Decisions cannot be made without having clearly defined human involvement during the decision-making process. Humans review the decisions or recommendations made by the system for accuracy and appropriateness. Humans are to be involved in ongoing quality assurance and can intervene in the making of decisions and assessments made by the system.\nLevel IV: Same as level III"
+ },
+ {
+  "id": "Card 11 fine relief | 5",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "requirement",
+  "clause": "Impact Assessment, Collect information about your project",
+  "clause_text": "A broad range of information about an automation project is required to fully answer the questions in the risk and mitigation areas of the AIA. Prior to starting the AIA, it is useful to have information about:\nthe administrative decision that the automated decision system will inform, contribute to or make, the context in which the system will be used, and the way the system will assist or replace the judgment of a human decision maker\nthe clients who are subject to the decision, including their demographics, needs or barriers they may encounter\nthe potential impacts of the decision on clients, including their duration and reversibility, and how the potential impacts are identified, assessed and mitigated\nthe algorithm, including data processing parameters and techniques, and the output\nthe input data used by the system, including details on type, source, method of collection and security classification\nplanned or existing quality assurance measures\nplanned transparency measures to communicate information about the initiative to clients and the public\nconsultation approach with federal colleagues, clients or interest groups that represent clients or other partners\nrecord of recommendations or decisions made by the system, and any log or explanation generated by the system for such a record\ninformation about how your institution manages and delivers information technology services and solutions",
+  "detail": ""
+ },
+ {
+  "id": "Card 11 fine relief | 6",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "requirement",
+  "clause": "AI ethics, Governance and risk management",
+  "clause_text": "Poorly governed AI can amplify risks to fairness, equity, privacy, security and legal compliance, leading to biased results and reputational harm.\nBefore adopting AI, departments should familiarize themselves with the Directive on Automated Decision-Making and the Guide on the Use of Generative AI to understand the risks involved and ensure the responsible use of AI solutions. They must also review privacy and security policies and consult departmental CDOs and privacy, security, legal, data ethics and equity teams to determine what assessments and mitigations are required.\nConsiderations and the degree of consultation needed will vary according to the AI tool or use case. In general, a high-risk, high-impact project, such as predictive modelling using personal information, will require significant consultation through the project life cycle with the departmental CDO and with privacy and security teams.\nDepartments should implement robust tracking, assessment and monitoring processes to advance promising AI use cases to maximize AI’s benefits across the policy service continuum.\nDepartments should commit to responsible and ethical AI development that reflects the diverse experiences and needs of their clients, stakeholders and workforce. Using a human-centric approach to developing AI initiatives:\nensures fairness, inclusivity and transparency\nhelps ensure that underserved populations are not adversely impacted\nStrong AI governance builds in the guardrails that ensure that AI decisions provide consideration for essential elements, including human rights, privacy, ethics, security and the use of trusted data, while aligning with departmental priorities.",
+  "detail": ""
+ },
+ {
+  "id": "Card 11 fine relief | 7",
+  "system": "Tamarack Fine Relief Triage",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 08",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEncouraging the creation of controlled test environments to foster responsible research and innovation;",
+  "detail": ""
+ },
+ {
+  "id": "Card 12 holds wait | A1",
+  "system": "Tamarack Holds Wait Predictor",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 12 holds wait | 1",
+  "system": "Tamarack Holds Wait Predictor",
+  "kind": "requirement",
+  "clause": "AI Strategy, Responsible",
+  "clause_text": "We inform clients and public servants when and how we use AI so that they trust that our use of AI respects privacy and is justified, responsible, fair, safe, and secure.",
+  "detail": ""
+ },
+ {
+  "id": "Card 12 holds wait | 2",
+  "system": "Tamarack Holds Wait Predictor",
+  "kind": "requirement",
+  "clause": "Policy 4.1.28.2",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.28 Ensuring the responsible and ethical use of automated decision systems, in accordance with TBS direction and guidance, including:\n4.1.28.2 Ensuring transparency and disclosure regarding use of the systems and ongoing assessment and management of risks;",
+  "detail": ""
+ },
+ {
+  "id": "Card 12 holds wait | 3",
+  "system": "Tamarack Holds Wait Predictor",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 03",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nAssessing and mitigating the risks of AI to legal rights and democratic norms early in the lifecycle of AI systems and following their launch;",
+  "detail": ""
+ },
+ {
+  "id": "Card 13 room booking | A1",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Card 13 room booking | 1",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "requirement",
+  "clause": "Directive 6.1.2",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.1.2 Applying the relevant requirements prescribed in Appendix C as determined by the algorithmic impact assessment.",
+  "detail": "Detail the instrument attaches (Appendix B - Impact Assessment Levels > I):\nLevel: I\nDescription: The context in which the system is operating likely has low levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have little to no, easily reversible, and brief impacts on some of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents low levels of risk. This may be because of: the sensitivity of the data (such as the use of non-personal or unclassified information); the use of structured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > II):\nLevel: II\nDescription: The context in which the system is operating likely has moderate levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have moderate, likely reversible and short-term impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents moderate levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, non-personal, unclassified or protected information); the use of structured or unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > III):\nLevel: III\nDescription: The context in which the system is operating likely has high levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have high, difficult to reverse and potentially ongoing impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal or protected information); the use of unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > IV):\nLevel: IV\nDescription: The context in which the system is operating likely has very high levels of risk associated with it. This may be because of: the identity factors of the clients that will be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have very high, irreversible and perpetual impacts on some or all of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents very high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, protected, or classified information); the use of unstructured or incomplete data; the data collection approach"
+ },
+ {
+  "id": "Card 13 room booking | 2",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "requirement",
+  "clause": "Directive 6.2.2.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.2.1 Providing notices pursuant to the Canada.ca Content Style Guide.",
+  "detail": ""
+ },
+ {
+  "id": "Card 13 room booking | 3",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "requirement",
+  "clause": "Directive 6.1.3",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.1.3 Reviewing, approving, and updating the published algorithmic impact assessment on a scheduled basis, including when the functionality or scope of the automated decision system changes.",
+  "detail": "Detail the instrument attaches (3. Instructions > 3.1 When to complete the AIA > Reviewing and updating the AIA):\nThe AIA should be reviewed, approved and updated on a scheduled basis, and when the functionality or scope of the system changes (subsection 6.1.3). The schedule of review can be aligned with and informed by the monitoring requirements (subsection 6.3.2) and the reporting requirements (subsections 6.5.1 and 6.5.2).\nRisks in automated decision-making are difficult to fully anticipate during the development of a system. Regular reviews throughout the system’s lifecycle will ensure that the AIA remains up to date and the system remains effective.\nThe chosen frequency of review can depend on a variety of factors, including the nature of the system, the context of its deployment and the decision for which it is used.\nFor example, the AIA may be reviewed and updated more often when:\nthe service volumes are high\nthe system affects a large number of clients\nthe environment the system operates in evolves or changes rapidly\nthe impact level of the system is a Level 3 or 4"
+ },
+ {
+  "id": "Card 13 room booking | 4",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "requirement",
+  "clause": "Directive 6.3.10",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.10 Conducting risk assessments during the development and maintenance of the automated decision system and implementing appropriate information management and information technology security protections, in accordance with the Policy on Government Security and the Policy on Service and Digital.",
+  "detail": ""
+ },
+ {
+  "id": "Card 13 room booking | 5",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "requirement",
+  "clause": "Policy 4.1.16",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.16 Ensuring that methodologies, mechanisms and tools are implemented to support information and data life-cycle management;",
+  "detail": ""
+ },
+ {
+  "id": "Card 13 room booking | 10",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "requirement",
+  "clause": "Impact Assessment, Consult your ATIP office",
+  "clause_text": "The institutional Access to Information and Privacy (ATIP) office or other delegated authority for privacy should be consulted to ensure that the privacy impacts of automated decision systems using or processing personal information, or that otherwise have an impact on individuals’ privacy rights, are identified, assessed and mitigated. Engagements can enable project leads to:\ndetermine whether the automated decision system will make use of personal information as defined in section 3 of the Privacy Act\nverify whether the proposed system’s use of personal information is accounted for in relevant Privacy Impact Assessments (PIAs) and Personal Information Banks (PIBs), and identify actions and approvals required under privacy legislation and policy\ndetermine applicable requirements in the Policy on Privacy Protection and supporting policy instruments, with the goal of ensuring that the appropriate safeguards are in place for the creation, collection and handling of personal information throughout the life cycle of the system, including plans for responsive action in the event of a privacy breach\ninform approaches to notifying the Office of the Privacy Commissioner of Canada of the proposed system and any foreseeable impacts on the privacy of Canadians, as required in the Policy on Privacy Protection\nensure that any personal information collected or created by or for the automation project is demonstrably necessary for the program or activity, as required by the Directive on Privacy Practices\nensure that appropriate privacy protection clauses are included in contracts, agreements or arrangements with vendors or partners providing automation services, solutions or products\nensure that the AIA is reviewed by privacy officials prior to its publication on the Open Government Portal, in accordance with the Directive on Open Government",
+  "detail": ""
+ },
+ {
+  "id": "Card 13 room booking | 32",
+  "system": "Tamarack Study Room Booking Suspender",
+  "kind": "requirement",
+  "clause": "Directive 6.3.12",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.12 Consulting with the department’s legal services from the concept stage of an automation project to ensure that the use of the automated decision system is compliant with applicable legal requirements.",
+  "detail": "Detail the instrument attaches (3. Instructions > 3.2 What to consider when completing an AIA > Engage with legal services):\nThe legal services unit must be consulted to identify and address legal risks arising from the development, procurement or use of an automated decision system. Consultations should begin at the concept stage of an automation project, prior to the development or procurement of a system. The nature of legal risks significantly depends on the design of the system (for example, the training data and model), the context of deployment, and the type of administrative decision being automated. Seeking legal advice on an automated decision system can enable project leads to:\ncomply with the directive’s requirement to consult with the legal services unit from the concept stage of a project (see subsection 6.3.12)\nidentify potential impacts on individual rights and freedoms and develop plans to manage risks\nassess risks to procedural fairness based on factors, including but not limited to the explainability of system outputs, relevance of system rules and input data to an administrative decision, and availability of recourse options\nconfirm whether the program has the requisite authorities to proceed with the proposed automation project, including any associated collection or creation of personal information (in coordination with the relevant ATIP office or other delegated authority for privacy)\nconsider licensing issues, including with respect to trade secrets, and any constraints they may impose on a department’s ability to access and test proprietary systems (see subsection 6.2.6 of the directive)"
+ },
+ {
+  "id": "Chat assistant | A1",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Chat assistant | 1",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 04",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEnsuring training or other input data used by AI systems is lawfully collected, used, and disclosed, taking account of applicable privacy and intellectual property rights;",
+  "detail": ""
+ },
+ {
+  "id": "Chat assistant | 2",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 05",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEvaluating the outputs of AI systems, including generative tools, to minimize biases and inaccuracies, and enabling users to distinguish between AI and human outputs;",
+  "detail": ""
+ },
+ {
+  "id": "Chat assistant | 3",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, g. Environmental impacts",
+  "clause_text": "Issue: the development and use of generative AI systems can have significant environmental costs\nThe development and use of generative AI systems can be a significant source of greenhouse gas (GHG) emissions and water usage. These emissions come not only from the compute used to train and operate generative models but also from the production and transportation of servers that support AI programs. In addition, data centres are energy-intensive and consume vast quantities of water for on-site cooling and off-site electricity generation. Footnote 29 Although generative AI has the potential to help combat climate change, its use must be balanced against the need for swift and drastic action to reduce global greenhouse gas emissions and avert irreversible damage to the environment. Footnote 30\nBest practices for all users of generative AI in federal institutions\nUse generative AI tools hosted in net-zero or carbon-neutral data centres.\nUse generative AI tools only when relevant to program objectives and desired outcomes.\nUnderstand that the environmental impact of generative AI comes not only from its use but also from the training of the models and the manufacturing of the hardware components that run data centres, as well as the mining, manufacturing, assembly, transportation, and disposal of them.\nAdditional best practices for federal institutions deploying a generative AI tool\nFind out whether your AI supplier has set any greenhouse-gas reduction targets. Footnote 31\nConduct an environmental impact assessment as part of the proposal to develop or procure generative AI tools. Make sure any decision to procure these tools is made in accordance with the Policy on Green Procurement.\nEncourage developers to be transparent about sustainability by giving preference to those that clearly communicate the environmental impacts of their AI systems through reports on compliance with GHG Protocols. Footnote 32\nUse carbon‑awareness tools to estimate the carbon footprint of systems before training or production. Footnote 33",
+  "detail": "Detail the instrument attaches (Policy considerations and best practices > Potential issues and best practices):\nThis section provides an overview of several areas of risk and sets out best practices for the responsible use of generative AI in federal institutions. In addition to the best practices for users of generative AI in the federal government, there are best practices specific to federal institutions that develop or deploy these tools to ensure that risks are appropriately assessed and mitigated, and to distinguish between the responsibilities of users and developers. Not all best practices apply in every situation, so federal institutions are encouraged to tailor their approach to each use."
+ },
+ {
+  "id": "Chat assistant | 4",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "Policy 4.1.28.2",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.28 Ensuring the responsible and ethical use of automated decision systems, in accordance with TBS direction and guidance, including:\n4.1.28.2 Ensuring transparency and disclosure regarding use of the systems and ongoing assessment and management of risks;",
+  "detail": ""
+ },
+ {
+  "id": "Chat assistant | 36",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, d. Public servant autonomy",
+  "clause_text": "Issue: overreliance on AI could unduly interfere with judgment, stifle creativity and erode workforce capabilities\nOverreliance on generative AI tools could interfere with individual autonomy and judgment. For example, some users may be prone to uncritically accept system recommendations or other outputs, which could be incorrect. Footnote 25 Footnote 26 Overreliance on AI systems can be a sign of automation bias, which is the tendency to favour results generated by automated systems, even in the presence of contrary information from non-automated sources. Footnote 25 As well, confirmation bias could contribute to overreliance Footnote 25 because the outputs of generative AI systems can reinforce a user’s preconceptions, especially when prompts are written in a way that reflects their assumptions and beliefs. Footnote 27 Excessive dependence on AI systems may result in a decline in critical thinking. This could limit diversity in thought, stifle creativity and innovation and lead to partial or incomplete analyses. As such, overreliance on AI may impede employees’ abilities to build and maintain the skills they need to perform tasks that are assigned to generative AI systems, which could potentially erode workforce capabilities.\nBest practices for all users of generative AI in federal institutions\nConsider whether you need to use generative AI to meet user and organizational needs.\nConsider the abilities and limits of generative AI when assigning tasks and reviewing system outputs.\nBuild your AI literacy so that you can critically assess these tools and their outputs.\nUse generative AI tools as aids, not as substitutes. Do not outsource a skill that you do not understand or possess.\nForm your own views before seeking ideas or recommendations from AI tools.\nUse neutral wording when formulating prompts to minimize biased outputs.\nAlways review content generated by AI, even if the system seems to be reliable in providing accurate responses.",
+  "detail": "Detail the instrument attaches (Policy considerations and best practices > Potential issues and best practices):\nThis section provides an overview of several areas of risk and sets out best practices for the responsible use of generative AI in federal institutions. In addition to the best practices for users of generative AI in the federal government, there are best practices specific to federal institutions that develop or deploy these tools to ensure that risks are appropriately assessed and mitigated, and to distinguish between the responsibilities of users and developers. Not all best practices apply in every situation, so federal institutions are encouraged to tailor their approach to each use."
+ },
+ {
+  "id": "Chat assistant | 19",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "Policy 4.1.21",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.21 Ensuring that sensitive information under the department’s control is protected according to the Policy on Government Security and any relevant legislation, policy or agreement;",
+  "detail": ""
+ },
+ {
+  "id": "Chat assistant | 18",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "Policy 4.1.19",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.19 Ensuring that, when managing personal information or data, including in the context of data interoperability, the privacy of individuals is protected according to the Privacy Act and any other relevant legislation, policy or agreement;",
+  "detail": ""
+ },
+ {
+  "id": "Chat assistant | 31",
+  "system": "Tamarack Ask the Library Chat Assistant",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 12",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nCreating processes for inclusive and meaningful public engagement on AI policies or projects with a view to raising awareness, building trust, and addressing digital divides.",
+  "detail": ""
+ },
+ {
+  "id": "Subject tagger | A1",
+  "system": "Tamarack Catalogue Subject Tagger",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Subject tagger | 1",
+  "system": "Tamarack Catalogue Subject Tagger",
+  "kind": "requirement",
+  "clause": "Policy 4.1.10",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.10 Ensuring the development and delivery of client-centric service by design, including access, inclusion, accessibility, security, privacy, simplicity and choice of official language;",
+  "detail": ""
+ },
+ {
+  "id": "Subject tagger | 2",
+  "system": "Tamarack Catalogue Subject Tagger",
+  "kind": "requirement",
+  "clause": "Policy 4.1.26",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.26 Ensuring that, for newly procured or developed information, communication, and technology solutions and equipment, applicable requirements or standards regarding accessibility, official languages, protection of personal information, the environment, and security are addressed by design;",
+  "detail": ""
+ },
+ {
+  "id": "Subject tagger | 8",
+  "system": "Tamarack Catalogue Subject Tagger",
+  "kind": "requirement",
+  "clause": "Policy 4.1.19",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.19 Ensuring that, when managing personal information or data, including in the context of data interoperability, the privacy of individuals is protected according to the Privacy Act and any other relevant legislation, policy or agreement;",
+  "detail": ""
+ },
+ {
+  "id": "Subject tagger | 3",
+  "system": "Tamarack Catalogue Subject Tagger",
+  "kind": "requirement",
+  "clause": "AI Strategy, Responsible",
+  "clause_text": "We inform clients and public servants when and how we use AI so that they trust that our use of AI respects privacy and is justified, responsible, fair, safe, and secure.",
+  "detail": ""
+ },
+ {
+  "id": "Subject tagger | 19",
+  "system": "Tamarack Catalogue Subject Tagger",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 03",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nAssessing and mitigating the risks of AI to legal rights and democratic norms early in the lifecycle of AI systems and following their launch;",
+  "detail": ""
+ },
+ {
+  "id": "Subject tagger | 5",
+  "system": "Tamarack Catalogue Subject Tagger",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 07",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nExplaining automated decisions to people impacted by them and providing them with opportunities to contest decisions and seek remedies, which could involve human review, where applicable;",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | A1",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 1",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.1.2",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.1.2 Applying the relevant requirements prescribed in Appendix C as determined by the algorithmic impact assessment.",
+  "detail": "Detail the instrument attaches (Appendix B - Impact Assessment Levels > I):\nLevel: I\nDescription: The context in which the system is operating likely has low levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have little to no, easily reversible, and brief impacts on some of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents low levels of risk. This may be because of: the sensitivity of the data (such as the use of non-personal or unclassified information); the use of structured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > II):\nLevel: II\nDescription: The context in which the system is operating likely has moderate levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have moderate, likely reversible and short-term impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents moderate levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, non-personal, unclassified or protected information); the use of structured or unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > III):\nLevel: III\nDescription: The context in which the system is operating likely has high levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have high, difficult to reverse and potentially ongoing impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal or protected information); the use of unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > IV):\nLevel: IV\nDescription: The context in which the system is operating likely has very high levels of risk associated with it. This may be because of: the identity factors of the clients that will be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have very high, irreversible and perpetual impacts on some or all of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents very high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, protected, or classified information); the use of unstructured or incomplete data; the data collection approach"
+ },
+ {
+  "id": "Fee exemption screener | 2",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.2.2.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.2.1 Providing notices pursuant to the Canada.ca Content Style Guide.",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 3",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.2.6.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.6 If using a proprietary licence, ensuring that:\n6.2.6.1 The department responsible for the automated decision system retains the right to access, test and monitor the automated decision system, including all released versions of proprietary software components, in case it is necessary for a specific audit, investigation, inspection, examination, enforcement action, or judicial proceeding, subject to safeguards against unauthorized disclosure.",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 4",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.2.6.2",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.6 If using a proprietary licence, ensuring that:\n6.2.6.2 As part of this access, the department responsible for the automated decision system retains the right to authorize external parties to review, test, monitor, and audit these components as necessary.",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 5",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.3.7",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.7 Consulting the appropriate qualified experts to review the automated decision system, algorithmic impact assessment and supporting documentation, and publishing the complete review or a plain language summary prior to the automated decision system’s production, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (Appendix C - Impact Level Requirements > Peer review; (section 6.3.7)):\nRequirement: Peer review; (section 6.3.7)\nLevel I: None\nLevel II: Consult at least one of the following qualified experts and publish the complete review or a plain language summary on a Government of Canada website: Experts from a federal, provincial, territorial or municipal government institution; Faculty members of a post-secondary institution; Researchers from a relevant non-governmental organization; Contracted third-party vendor with a relevant specialization; A data and automation advisory board specified by Treasury Board of Canada Secretariat\nLevel III: Same as level II\nLevel IV: Consult at least two of the following qualified experts and publish the complete review or a plain language summary on a Government of Canada website: Experts from the National Research Council of Canada, Statistics Canada, the Communications Security Establishment, or Shared Services Canada; Faculty members of a post-secondary institution; Researchers from a relevant non-governmental organization; Contracted third-party vendor with a relevant specialization; A data and automation advisory board specified by Treasury Board of Canada Secretariat"
+ },
+ {
+  "id": "Fee exemption screener | 6",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Impact Assessment 3.1 When to complete the AIA",
+  "clause_text": "The AIA should be completed at the beginning of the design phase of a project. The results of the AIA will guide the mitigation and consultation requirements to be met during the implementation of the automated decision system as set out in the directive.\nThe AIA should be completed a second time, prior to the production of the system, to validate that the results accurately reflect the system that was built. The revised AIA should be published on the Open Government Portal as the final results.",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 7",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Policy 4.1.26",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.26 Ensuring that, for newly procured or developed information, communication, and technology solutions and equipment, applicable requirements or standards regarding accessibility, official languages, protection of personal information, the environment, and security are addressed by design;",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 8",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 01",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nPromoting openness about how, why, and when AI is used;",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 9",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.3.8",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.8 Completing a Gender-based Analysis Plus during the development or modification of the automated decision system, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (3. Instructions > 3.2 What to consider when completing an AIA > Engage Gender-based Analysis Plus experts):\nEngage with the institution’s diversity and inclusion specialists while completing the AIA. They can assist with impacts and mitigation measures related to diversity, inclusion, bias and intersectionality. They can also assist in completing the Gender-based Analysis Plus analysis as required under subsection 6.3.8.\nDetail the instrument attaches (Appendix C - Impact Level Requirements > Gender-based Analysis Plus; (section 6.3.8)):\nRequirement: Gender-based Analysis Plus; (section 6.3.8)\nLevel I: None\nLevel II: Ensure that the Gender-based Analysis Plus has been consulted with your department’s diversity and inclusion experts and includes: An assessment of how the automation project might impact different population groups. This includes consideration of the impacts of the automated decision system and data used in the project, as well as the likely impact of the final decision. Where possible, cite the data used to assess the impacts. It is recommended that the data be gender-disaggregated and include other intersecting identity factors such as age, disability and race. If the data is unavailable, identify where the data gaps exist; Details of planned or existing measures to address risks identified through the Gender-based Analysis Plus or other assessments\nLevel III: Same as level II\nLevel IV: Same as level II"
+ },
+ {
+  "id": "Fee exemption screener | 16",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Impact Assessment 2.2 Impact levels",
+  "clause_text": "The impacts of automating an administrative decision are classified into four levels, ranging from Level I (little impact) to Level IV (very high impact). The AIA is intended to identify risks and assess impacts in a broad range of areas, including:\nthe rights of individuals or communities\nthe health or well-being of individuals or communities\nthe economic interests of individuals, entities or communities\nthe ongoing sustainability of an ecosystem\nImpact levels also vary based on the duration and reversibility of the decision, the context in which the system is operating, and the risk associated with the data used by the system.\nEach impact level corresponds to a score percentage range. The level of impact assigned to an automation project depends on the range bracket in which the project’s score percentage falls (see Table 5). Impact levels determine the mitigations required under the Directive on Automated Decision-Making. Appendix C of the directive lists mitigation measures required for each of the four impact levels. The requirements are designed to be proportionate to the impact level. While the measures are intended to reduce the identified risks, their implementation does not alter the impact level assigned to a project. A project’s impact level can be changed only through the completion of a new AIA with updated information about the project. Under the directive (subsection 6.1.3), departments are required to review, approve and update their published AIAs on a scheduled basis, including following changes to system functionality or scope of use.\nImpact level\nDefinition\nScore percentage range\nLevel I\nLittle to no impact\n0% to 25%\nLevel II\nModerate impact\n26% to 50%\nLevel III\nHigh impact\n51% to 75%\nLevel IV\nVery high impact\n76% to 100%",
+  "detail": "Detail the instrument attaches (Appendix B - Impact Assessment Levels > I):\nLevel: I\nDescription: The context in which the system is operating likely has low levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have little to no, easily reversible, and brief impacts on some of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents low levels of risk. This may be because of: the sensitivity of the data (such as the use of non-personal or unclassified information); the use of structured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > II):\nLevel: II\nDescription: The context in which the system is operating likely has moderate levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have moderate, likely reversible and short-term impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents moderate levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, non-personal, unclassified or protected information); the use of structured or unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > III):\nLevel: III\nDescription: The context in which the system is operating likely has high levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have high, difficult to reverse and potentially ongoing impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal or protected information); the use of unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > IV):\nLevel: IV\nDescription: The context in which the system is operating likely has very high levels of risk associated with it. This may be because of: the identity factors of the clients that will be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have very high, irreversible and perpetual impacts on some or all of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents very high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, protected, or classified information); the use of unstructured or incomplete data; the data collection approach"
+ },
+ {
+  "id": "Fee exemption screener | 33",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.3.4.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.4.1 Using findings from outcome monitoring and documented feedback, unexpected impacts and human overrides to identify issues and take corrective actions.",
+  "detail": ""
+ },
+ {
+  "id": "Fee exemption screener | 11",
+  "system": "Tamarack Accessible Services Fee Exemption Screener",
+  "kind": "requirement",
+  "clause": "Directive 6.3.10",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.10 Conducting risk assessments during the development and maintenance of the automated decision system and implementing appropriate information management and information technology security protections, in accordance with the Policy on Government Security and the Policy on Service and Digital.",
+  "detail": ""
+ },
+ {
+  "id": "Lost item charge | A1",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Lost item charge | 1",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "requirement",
+  "clause": "Impact Assessment 2.2 Impact levels",
+  "clause_text": "The impacts of automating an administrative decision are classified into four levels, ranging from Level I (little impact) to Level IV (very high impact). The AIA is intended to identify risks and assess impacts in a broad range of areas, including:\nthe rights of individuals or communities\nthe health or well-being of individuals or communities\nthe economic interests of individuals, entities or communities\nthe ongoing sustainability of an ecosystem\nImpact levels also vary based on the duration and reversibility of the decision, the context in which the system is operating, and the risk associated with the data used by the system.\nEach impact level corresponds to a score percentage range. The level of impact assigned to an automation project depends on the range bracket in which the project’s score percentage falls (see Table 5). Impact levels determine the mitigations required under the Directive on Automated Decision-Making. Appendix C of the directive lists mitigation measures required for each of the four impact levels. The requirements are designed to be proportionate to the impact level. While the measures are intended to reduce the identified risks, their implementation does not alter the impact level assigned to a project. A project’s impact level can be changed only through the completion of a new AIA with updated information about the project. Under the directive (subsection 6.1.3), departments are required to review, approve and update their published AIAs on a scheduled basis, including following changes to system functionality or scope of use.\nImpact level\nDefinition\nScore percentage range\nLevel I\nLittle to no impact\n0% to 25%\nLevel II\nModerate impact\n26% to 50%\nLevel III\nHigh impact\n51% to 75%\nLevel IV\nVery high impact\n76% to 100%",
+  "detail": "Detail the instrument attaches (Appendix B - Impact Assessment Levels > I):\nLevel: I\nDescription: The context in which the system is operating likely has low levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have little to no, easily reversible, and brief impacts on some of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents low levels of risk. This may be because of: the sensitivity of the data (such as the use of non-personal or unclassified information); the use of structured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > II):\nLevel: II\nDescription: The context in which the system is operating likely has moderate levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have moderate, likely reversible and short-term impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents moderate levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, non-personal, unclassified or protected information); the use of structured or unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > III):\nLevel: III\nDescription: The context in which the system is operating likely has high levels of risk associated with it. This may be because of: the identity factors of the clients that may be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have high, difficult to reverse and potentially ongoing impacts on some or all of : the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal or protected information); the use of unstructured data; the data collection approach\nDetail the instrument attaches (Appendix B - Impact Assessment Levels > IV):\nLevel: IV\nDescription: The context in which the system is operating likely has very high levels of risk associated with it. This may be because of: the identity factors of the clients that will be impacted; the line of business and the decision that the system is supporting; the type of technology being used; The decision will likely have very high, irreversible and perpetual impacts on some or all of: the rights of individuals or communities; the equality, dignity, privacy, and autonomy of individuals; the health or well-being of individuals or communities; the economic interests of individuals, entities, or communities; the ongoing sustainability of an ecosystem; The data used by the system likely presents very high levels of risk. This may be because of: the sensitivity of the data (such as the use of personal, protected, or classified information); the use of unstructured or incomplete data; the data collection approach"
+ },
+ {
+  "id": "Lost item charge | 2",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 05",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEvaluating the outputs of AI systems, including generative tools, to minimize biases and inaccuracies, and enabling users to distinguish between AI and human outputs;",
+  "detail": ""
+ },
+ {
+  "id": "Lost item charge | 24",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.7",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.7 Consulting the appropriate qualified experts to review the automated decision system, algorithmic impact assessment and supporting documentation, and publishing the complete review or a plain language summary prior to the automated decision system’s production, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (Appendix C - Impact Level Requirements > Peer review; (section 6.3.7)):\nRequirement: Peer review; (section 6.3.7)\nLevel I: None\nLevel II: Consult at least one of the following qualified experts and publish the complete review or a plain language summary on a Government of Canada website: Experts from a federal, provincial, territorial or municipal government institution; Faculty members of a post-secondary institution; Researchers from a relevant non-governmental organization; Contracted third-party vendor with a relevant specialization; A data and automation advisory board specified by Treasury Board of Canada Secretariat\nLevel III: Same as level II\nLevel IV: Consult at least two of the following qualified experts and publish the complete review or a plain language summary on a Government of Canada website: Experts from the National Research Council of Canada, Statistics Canada, the Communications Security Establishment, or Shared Services Canada; Faculty members of a post-secondary institution; Researchers from a relevant non-governmental organization; Contracted third-party vendor with a relevant specialization; A data and automation advisory board specified by Treasury Board of Canada Secretariat"
+ },
+ {
+  "id": "Lost item charge | 10",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "requirement",
+  "clause": "Directive 6.2.2.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.2.1 Providing notices pursuant to the Canada.ca Content Style Guide.",
+  "detail": ""
+ },
+ {
+  "id": "Lost item charge | 3",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "requirement",
+  "clause": "Directive 6.2.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.1 Providing notice through all service delivery channels in use that the decision will be made or assisted by an automated decision system, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (Appendix C - Impact Level Requirements > Notice; (sections 6.2.1–6.2.2)):\nRequirement: Notice; (sections 6.2.1–6.2.2)\nLevel I: Plain language notice posted through all service delivery channels in use (Internet, in person, mail or telephone).\nLevel II: Same as level I\nLevel III: Plain language notice posted through all service delivery channels in use (Internet, in person, mail or telephone). In addition, the notice must direct clients to the published explanation required under Explanation level I.\nLevel IV: Same as level III"
+ },
+ {
+  "id": "Lost item charge | 11",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "requirement",
+  "clause": "Directive 6.2.3",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.2.3 Providing a meaningful explanation to clients of how and why the decision was made, as prescribed in Appendix C.",
+  "detail": "Detail the instrument attaches (Appendix C - Impact Level Requirements > Explanation; (section 6.2.3)):\nRequirement: Explanation; (section 6.2.3)\nLevel I: In addition to any applicable legal requirement, ensure that a meaningful explanation is published on how the system works in general. The explanation must be in plain language and include information about: the role of the system in the decision-making process; input data, its source and method of collection; the criteria used to evaluate input data and the operations applied to process it; results of any reviews or audits; the output produced by the automated decision system and any relevant information needed to interpret it in the context of the administrative decision; the principal factors behind a decision; This explanation must be made on a discoverable departmental website and linked in the algorithmic impact assessment. Explanations must also inform clients of relevant recourse options, where appropriate.\nLevel II: The explanation from level I is published. In addition, a more detailed, meaningful, plain language, explanation is provided to the client with any decision that results in the denial of a benefit or service, or involves a regulatory action. This explanation must inform the client of the reason or justification of the administrative decision. This involves a clear and client-focused description of how the automated decision system came to the output it did, including: the principal factors that led to it, such as, where appropriate, a description of the decision tree, scoring or weights of certain factors, and; how the automated decision system output was used by human officers; The client must also be provided with the link to the published level I explanation.\nLevel III: Same as level II\nLevel IV: Same as level II"
+ },
+ {
+  "id": "Lost item charge | 21",
+  "system": "Tamarack Lost Item Charge Adjuster",
+  "kind": "requirement",
+  "clause": "Directive 6.3.4.1",
+  "clause_text": "The assistant deputy minister responsible for the program using the automated decision system, or any other senior official named by the deputy head, is responsible for:\n6.3.4.1 Using findings from outcome monitoring and documented feedback, unexpected impacts and human overrides to identify issues and take corrective actions.",
+  "detail": ""
+ },
+ {
+  "id": "Meeting notes helper | A1",
+  "system": "Tamarack Meeting Notes Helper",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Meeting notes helper | 15",
+  "system": "Tamarack Meeting Notes Helper",
+  "kind": "requirement",
+  "clause": "AI ethics, Business opportunities and return on investment",
+  "clause_text": "Before implementing AI, departments should ensure that AI is the right tool to meet their needs. Departmental CDOs can help policy, program and service delivery experts identify opportunities where AI would be an appropriate technology to meet business needs and ensure that all preconditions for success can be met.\nOpportunities for AI adoption must:\nclearly provide business value, generating improvements to departmental efficiency, effectiveness and/or productivity\nbe feasible\nbe assessed for scalability\nThe performance of implemented AI solutions should be measured throughout their life cycles.",
+  "detail": ""
+ },
+ {
+  "id": "Meeting notes helper | 24",
+  "system": "Tamarack Meeting Notes Helper",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 09",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEstablishing oversight mechanisms for AI systems to ensure accountability and foster effective monitoring and governance throughout the lifecycle;",
+  "detail": ""
+ },
+ {
+  "id": "Meeting notes helper | 36",
+  "system": "Tamarack Meeting Notes Helper",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, g. Environmental impacts",
+  "clause_text": "Issue: the development and use of generative AI systems can have significant environmental costs\nThe development and use of generative AI systems can be a significant source of greenhouse gas (GHG) emissions and water usage. These emissions come not only from the compute used to train and operate generative models but also from the production and transportation of servers that support AI programs. In addition, data centres are energy-intensive and consume vast quantities of water for on-site cooling and off-site electricity generation. Footnote 29 Although generative AI has the potential to help combat climate change, its use must be balanced against the need for swift and drastic action to reduce global greenhouse gas emissions and avert irreversible damage to the environment. Footnote 30\nBest practices for all users of generative AI in federal institutions\nUse generative AI tools hosted in net-zero or carbon-neutral data centres.\nUse generative AI tools only when relevant to program objectives and desired outcomes.\nUnderstand that the environmental impact of generative AI comes not only from its use but also from the training of the models and the manufacturing of the hardware components that run data centres, as well as the mining, manufacturing, assembly, transportation, and disposal of them.\nAdditional best practices for federal institutions deploying a generative AI tool\nFind out whether your AI supplier has set any greenhouse-gas reduction targets. Footnote 31\nConduct an environmental impact assessment as part of the proposal to develop or procure generative AI tools. Make sure any decision to procure these tools is made in accordance with the Policy on Green Procurement.\nEncourage developers to be transparent about sustainability by giving preference to those that clearly communicate the environmental impacts of their AI systems through reports on compliance with GHG Protocols. Footnote 32\nUse carbon‑awareness tools to estimate the carbon footprint of systems before training or production. Footnote 33",
+  "detail": "Detail the instrument attaches (Policy considerations and best practices > Potential issues and best practices):\nThis section provides an overview of several areas of risk and sets out best practices for the responsible use of generative AI in federal institutions. In addition to the best practices for users of generative AI in the federal government, there are best practices specific to federal institutions that develop or deploy these tools to ensure that risks are appropriately assessed and mitigated, and to distinguish between the responsibilities of users and developers. Not all best practices apply in every situation, so federal institutions are encouraged to tailor their approach to each use."
+ },
+ {
+  "id": "Patron reply drafting | A1",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Patron reply drafting | 1",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "requirement",
+  "clause": "Policy 4.1.24",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.24 Ensuring that decisions and decision-making processes are documented to account for and support the continuity of departmental operations, permit the reconstruction of how policies and programs have evolved, support litigation readiness, and allow for independent evaluation, audit and review;",
+  "detail": ""
+ },
+ {
+  "id": "Patron reply drafting | 2",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 03",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nAssessing and mitigating the risks of AI to legal rights and democratic norms early in the lifecycle of AI systems and following their launch;",
+  "detail": ""
+ },
+ {
+  "id": "Patron reply drafting | 3",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 04",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEnsuring training or other input data used by AI systems is lawfully collected, used, and disclosed, taking account of applicable privacy and intellectual property rights;",
+  "detail": ""
+ },
+ {
+  "id": "Patron reply drafting | 4",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "requirement",
+  "clause": "AI ethics, Governance and risk management",
+  "clause_text": "Poorly governed AI can amplify risks to fairness, equity, privacy, security and legal compliance, leading to biased results and reputational harm.\nBefore adopting AI, departments should familiarize themselves with the Directive on Automated Decision-Making and the Guide on the Use of Generative AI to understand the risks involved and ensure the responsible use of AI solutions. They must also review privacy and security policies and consult departmental CDOs and privacy, security, legal, data ethics and equity teams to determine what assessments and mitigations are required.\nConsiderations and the degree of consultation needed will vary according to the AI tool or use case. In general, a high-risk, high-impact project, such as predictive modelling using personal information, will require significant consultation through the project life cycle with the departmental CDO and with privacy and security teams.\nDepartments should implement robust tracking, assessment and monitoring processes to advance promising AI use cases to maximize AI’s benefits across the policy service continuum.\nDepartments should commit to responsible and ethical AI development that reflects the diverse experiences and needs of their clients, stakeholders and workforce. Using a human-centric approach to developing AI initiatives:\nensures fairness, inclusivity and transparency\nhelps ensure that underserved populations are not adversely impacted\nStrong AI governance builds in the guardrails that ensure that AI decisions provide consideration for essential elements, including human rights, privacy, ethics, security and the use of trusted data, while aligning with departmental priorities.",
+  "detail": ""
+ },
+ {
+  "id": "Patron reply drafting | 5",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, c. Quality",
+  "clause_text": "Issue: generated content may be inaccurate, incoherent or incomplete\nGenerative AI technologies can produce content that appears to be well developed, credible and reasonable but that is in fact inaccurate, nonsensical or inconsistent with source data. Footnote 23 Footnote 6 This content is sometimes referred to as a “hallucination.” Also, content generated by AI tools may not provide a holistic view of an issue. Instead, it may focus on prevalent perspectives in the training data. Footnote 17 Content might be out of date, depending on the time period the training data covers and whether the system has live access to recent data. There may also be differences in the quality of the outputs in English and French, depending on the model, task and prompt. The output quality in each language should be evaluated to ensure compliance with official language requirements.\nThe risks associated with inaccurate content will vary depending on the context and should be assessed. For example, using generative AI tools to learn about a topic may produce incorrect information or non‑existent sources. Footnote 24 If the results were to be used in decision-making, they could lead to unfair treatment of some people or to misguided policy. As well, when considering the use of these tools in public‑facing communications, it is critical that the government not share inaccurate information, which would contribute to misinformation and erode public trust.\nBest practices for all users of generative AI in federal institutions\nClearly indicate that you have used generative AI to develop content.\nDon’t consider generated content as authoritative. Review it for factual and contextual accuracy by, for example, checking it against information from trusted sources or by having a colleague with expertise review the response.\nVerify personal information created using generative AI to make sure it is accurate, up to date and complete.\nAssess the impact of inaccurate outputs. Don’t use generative AI when factual accuracy or data integrity is needed.\nStrive to understand the quality and source of training data.\nConsider your ability to identify inaccurate content before you use generative AI. If you can’t confirm the quality of the content, don’t use it.\nLearn how to create effective prompts and provide feedback to refine outputs to minimize the generation of inaccurate content.\nDon’t use generative AI tools as search engines unless sources are provided so that you can verify the content.\nAdditional best practices for federal institutions deploying a generative AI tool\nTest performance and robustness across a variety of uses before deployment. This includes making sure the quality of tools and outputs meets official languages requirements.\nAssess training data quality when refining models.\nUse grounding and prompt engineering so the models build responses from only the information you provide and control.\nNotify users that they are interacting with generative AI.\nWhen content is generated by AI, include links to authoritative sources to provide users with additional context and foster transparency.\nProvide information about the appropriate use of the tools, capabilities and limitations of the system, risk mitigation measures, source of training data and how models were developed.\nMonitor the performance of generative AI tools on an ongoing basis to understand potential impacts and make sure they are meeting performance targets. Document problems, pause deployment, and update the tool if performance levels are not being achieved.",
+  "detail": "Detail the instrument attaches (Policy considerations and best practices > Potential issues and best practices):\nThis section provides an overview of several areas of risk and sets out best practices for the responsible use of generative AI in federal institutions. In addition to the best practices for users of generative AI in the federal government, there are best practices specific to federal institutions that develop or deploy these tools to ensure that risks are appropriately assessed and mitigated, and to distinguish between the responsibilities of users and developers. Not all best practices apply in every situation, so federal institutions are encouraged to tailor their approach to each use."
+ },
+ {
+  "id": "Patron reply drafting | 6",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "requirement",
+  "clause": "Policy 4.1.28.2",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.28 Ensuring the responsible and ethical use of automated decision systems, in accordance with TBS direction and guidance, including:\n4.1.28.2 Ensuring transparency and disclosure regarding use of the systems and ongoing assessment and management of risks;",
+  "detail": ""
+ },
+ {
+  "id": "Patron reply drafting | 34",
+  "system": "Tamarack Patron Reply Drafting",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, b. Bias",
+  "clause_text": "Issue: generated content may amplify biases or other harmful ideas that are dominant in the training data\nGenerative AI tools can produce content that is discriminatory or not representative, or that includes biases or stereotypes (for example, biases relating to multiple and intersecting identity factors such as gender, race and ethnicity). Footnote 17 Footnote 18 Footnote 19 Many generative models are trained on large amounts of data from the Internet, which is often the source of these biases. For example, training data is likely to reflect predominant historical biases and may not include perspectives that are less prevalent in the data or that have emerged since the model was trained. Footnote 17 Other sources that may contribute to biased content include data filtering, which can amplify the biases in the original training set, Footnote 20 framing of the prompt, Footnote 21 and model bias. Widespread use of these technologies could amplify or reinforce these biases and dominant viewpoints, and lead to less diversity in ideas, perspectives and language, Footnote 17 Footnote 22 as well as potential harms.\nBest practices for all users of generative AI in federal institutions\nLearn about bias, diversity, inclusion, anti-racism, and values and ethics to improve your ability to identify biased, non-inclusive or discriminatory content.\nReview generated content to make sure it aligns with GC commitments, values and ethics, and meets legal obligations. This review includes assessing for biases and stereotypical associations.\nFormulate prompts to generate content that provides holistic perspectives and minimizes biases.\nStrive to understand the data that was used to train the tool, for example, where it came from, what it includes, and how it was selected and prepared.\nClearly indicate when content has been produced by generative AI.\nAdditional best practices for federal institutions deploying a generative AI tool\nConsider potential biases and approaches to mitigating them from the planning and design stage, including using gender-based analysis plus (GBA Plus) to understand how deploying a generative AI tool might impact different population groups. Don’t deploy the tool if you can’t manage the risk of biased outputs.\nConsult GBA Plus experts in your organization and consult people who would be directly impacted by the deployment of the tool (such as clients) in the planning and design stages, as well as in the evaluation and auditing stages, to identify impacts of the use of these tools on different population groups and to develop measures to address any negative impacts.\nTest for biases in the data, model and outputs before deploying a tool, and on an ongoing basis.\nRegularly monitor the system for adverse impacts after deployment.\nReflect population diversity when deploying virtual assistants, for example, by varying the gender of the assistant.",
+  "detail": "Detail the instrument attaches (Policy considerations and best practices > Potential issues and best practices):\nThis section provides an overview of several areas of risk and sets out best practices for the responsible use of generative AI in federal institutions. In addition to the best practices for users of generative AI in the federal government, there are best practices specific to federal institutions that develop or deploy these tools to ensure that risks are appropriately assessed and mitigated, and to distinguish between the responsibilities of users and developers. Not all best practices apply in every situation, so federal institutions are encouraged to tailor their approach to each use."
+ },
+ {
+  "id": "Policy rewriter | A1",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Policy rewriter | 1",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "requirement",
+  "clause": "Policy 4.1.27",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.27 Using enterprise or shared IT solutions, assets, and services to avoid duplication, when available and appropriate;",
+  "detail": ""
+ },
+ {
+  "id": "Policy rewriter | 2",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "requirement",
+  "clause": "AI Strategy, Human centred",
+  "clause_text": "We focus on the needs of those we serve and the public servants who serve them in deciding where we adopt AI and how we integrate it into our work.",
+  "detail": ""
+ },
+ {
+  "id": "Policy rewriter | 3",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, e. Legal risks",
+  "clause_text": "Issue: generative AI poses risks to human rights, privacy, intellectual property protection, and procedural fairness\nThe government’s use of generative AI systems poses risks to the legal rights and obligations of federal institutions and their clients. These risks arise from the data used to train AI models, the way systems process input data, and the quality of system outputs.\nThe use of copyright-protected materials like articles, books, code, paintings or music by suppliers or federal institutions to train AI models may infringe on intellectual property rights. The use or reproduction of the outputs generated by these models could also infringe on such rights if they contain material that is identical or substantially similar to a copyright-protected work. Further, the ownership of content created by or with the help of generative AI is uncertain. Privacy rights could also be at risk because data used to train generative AI models could include unlawfully collected or used personal information, such as personal information obtained from publicly accessible online sources.\nRisks could also arise from the opacity of generative AI models and their potential for producing inaccurate, biased or inconsistent outputs. This opacity makes it difficult to trace and understand how the AI system produces outputs, which can undermine procedural fairness in instances where a federal institution is obliged to provide clients with reasons for administrative decisions, such as decisions to deny benefits. The quality of AI outputs can also impact individuals’ legal rights. For example, biased outputs could lead to discrimination in services, potentially violating human rights.\nThese risks extend beyond decision-making scenarios. When federal institutions use generative AI tools to help the public find information (for example, chatbots on institutional websites) or to produce public communications, there’s a risk that these tools will generate inappropriate content or misinformation that could contribute to or cause harm for which the government could be liable.\nBest practices for all users of generative AI in federal institutions\nConsult your institution’s legal services about the legal risks of deploying generative AI tools or using them in service delivery. The consultation could involve a review of the supplier’s terms of use, copyright policy, privacy policy and other legal documents.\nComply with the Directive on Automated Decision-Making when using generative AI in administrative decision-making.\nCheck whether system outputs are identical or substantially similar to copyright-protected material (look at the Frequently asked questions for more information on how to do this). Give proper attribution, where appropriate, or remove the problematic material to minimize the risk of intellectual property infringement.\nConsult designated officials on the licensing and administration of Crown copyright if you are planning to include outputs in public communications, in accordance with the Procedures for Publishing.\nEvaluate system outputs for factual inaccuracies, biases or harmful ideas that may conflict with GC values.\nKeep up to date on legal and policy developments related to AI regulation.\nAdditional best practices for federal institutions deploying a generative AI tool\nVerify the legality of the method used to obtain data for training AI models and make sure you have permission to use the data for this purpose.\nDocument the data provenance and that you have authorization from the copyright owner.\nWhere feasible, train your model using open‑source data that you have confirmed you may use in this way.\nBe transparent when you use generative AI. For example, notify users if they are interacting with a system rather than a human. Where relevant, include a disclaimer to minimize liability risks and increase transparency.",
+  "detail": "Detail the instrument attaches (Policy considerations and best practices > Potential issues and best practices):\nThis section provides an overview of several areas of risk and sets out best practices for the responsible use of generative AI in federal institutions. In addition to the best practices for users of generative AI in the federal government, there are best practices specific to federal institutions that develop or deploy these tools to ensure that risks are appropriately assessed and mitigated, and to distinguish between the responsibilities of users and developers. Not all best practices apply in every situation, so federal institutions are encouraged to tailor their approach to each use."
+ },
+ {
+  "id": "Policy rewriter | 4",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "requirement",
+  "clause": "AI ethics, Business opportunities and return on investment",
+  "clause_text": "Before implementing AI, departments should ensure that AI is the right tool to meet their needs. Departmental CDOs can help policy, program and service delivery experts identify opportunities where AI would be an appropriate technology to meet business needs and ensure that all preconditions for success can be met.\nOpportunities for AI adoption must:\nclearly provide business value, generating improvements to departmental efficiency, effectiveness and/or productivity\nbe feasible\nbe assessed for scalability\nThe performance of implemented AI solutions should be measured throughout their life cycles.",
+  "detail": ""
+ },
+ {
+  "id": "Policy rewriter | 5",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, a. Protection of information",
+  "clause_text": "Issue: some generative AI tools do not meet government information security requirements\nThe protection of personal, classified, protected and proprietary information is critical when using generative AI systems. The suppliers of some generative AI tools may inspect input data or use it to further train their models, which could result in privacy and security breaches. Risks can also arise from input data being stored on servers not controlled by the GC, where data might be retained for longer than necessary, made accessible, further distributed, or vulnerable to a data breach. Footnote 16 Some tools, public or otherwise, may not meet the privacy and security requirements set out in federal law and policy. Developing or deploying generative AI systems on institutions’ secure networks may mitigate some risks, and institutions should seek approval from their internal officials, such as their chief security officer, designated official for cyber security and chief information officer. As part of these approvals, a formal risk assessment and acceptance is recommended because additional mitigation measures may be needed to lower risks to an acceptable level.\nBest practices for all users of generative AI in federal institutions\nDon’t enter sensitive or personal information into any tools not managed by the GC.\nDon’t submit queries on non-GC managed tools that could undermine public trust if they were disclosed. See Appendix B of the Directive on Service and Digital for examples of unacceptable network and device uses.\nUnderstand how a system uses input data (for example, whether it’s used as training data and whether it’s accessible to suppliers).\nAsk legal services, the institutional chief security officer, and the privacy team to review a supplier’s terms of use, privacy policy and other legal documents before using any system to process sensitive or proprietary information.\nUse infrastructure and tools that are appropriate for the security classification of the information, in accordance with the Directive on Security Management.\nSeek the approval of the institutional chief security officer before using, procuring or deploying generative AI for protected or other sensitive information.\nConsider the requirements for information and data residency in the Directive on Service and Digital and related guidance in the Guideline on Service and Digital.\nUse the “opt-out” feature, where possible, to ensure that prompts are not used to train or further develop an AI system.\nAdditional best practices for federal institutions deploying a generative AI tool\nConduct regular system testing before and during the operation of a system to ensure that risks of potential adverse impacts, as well as risks associated with inappropriate or malicious use of the system, are identified and mitigated.\nApply more in-depth testing methods to identify and mitigate vulnerabilities in instances where systems will be made publicly available. This should include penetration testing, adversarial testing or red teaming.\nPlan independent audits for assessing generative AI systems against risk and impact frameworks. Leverage existing risk management frameworks, when appropriate. See the guidance on the Risk management page.\nDevelop a plan to document and respond to cyber security events and incidents, aligned with the Government of Canada Cyber Security Event Management Plan (GC CSEMP). Update the plan as needed to address the evolving threat environment.\nConsider best practices such as the National Cyber Security Centre’s Guidelines for Secure AI System Development and the National Security Agency’s Deploying AI Systems Securely.",
+  "detail": "Detail the instrument attaches (Policy considerations and best practices > Potential issues and best practices):\nThis section provides an overview of several areas of risk and sets out best practices for the responsible use of generative AI in federal institutions. In addition to the best practices for users of generative AI in the federal government, there are best practices specific to federal institutions that develop or deploy these tools to ensure that risks are appropriately assessed and mitigated, and to distinguish between the responsibilities of users and developers. Not all best practices apply in every situation, so federal institutions are encouraged to tailor their approach to each use."
+ },
+ {
+  "id": "Policy rewriter | 26",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 04",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEnsuring training or other input data used by AI systems is lawfully collected, used, and disclosed, taking account of applicable privacy and intellectual property rights;",
+  "detail": ""
+ },
+ {
+  "id": "Policy rewriter | 33",
+  "system": "Tamarack Plain Language Policy Rewriter",
+  "kind": "requirement",
+  "clause": "Guide on generative AI, Documentation requirements",
+  "clause_text": "Under the Directive on Service and Digital, GC employees are responsible for documenting their activities and decisions of business value. For example, records of decisions to develop or deploy a generative AI tool and steps taken to ensure that the tool produces appropriate and accurate outputs; and when the generative AI tool is used in a way that would trigger the Directive on Automated Decision Making. Appendix E (Identifying and Recognizing Information and Data of Business Value) of the Guideline on Service and Digital can assist institutional officials with this process. Library and Archives Canada’s Generic Valuation Tools (GVT) may also be helpful when they cover a business activity within the scope of which generative AI is used.\nThe context in which generative AI is used must be considered when evaluating the relative business value of the associated information and data. The business value will inform documentation requirements. For example, the use of generative AI tools to assist with daily tasks such as the following is more likely to yield transitory information:\ndrafting emails or documents\ngenerating images or assisting in creating presentations\nsupporting coding activities by computer programmers\nbrainstorming ideas or research information\ntranslating text between languages\nUnder the Directive on Service and Digital, the institutional chief information officer, in collaboration with other institutional officials, as necessary, is responsible for the open and strategic management of information and data and for documenting corresponding institutional information and data life cycle management practices. The Guideline for Employees of the Government of Canada: Information Management (IM) Basics, Guidance on Data Quality and Guidance on Metadata Life Cycle Management offer related guidance and best practices.\nWhen institutions deploy generative AI tools to support or make administrative decisions, additional documentation requirements related to transparency, quality assurance and reporting apply. These requirements are set out in subsections 6.2, 6.3 and 6.5 of the Directive on Automated Decision-Making.\nAll documentation surrounding the use, development and deployment of generative AI systems under the control of a government institution is subject to the Access to Information Act and the Library and Archives of Canada Act and must be retained and disposed of accordingly.",
+  "detail": ""
+ },
+ {
+  "id": "Reading habits study | A1",
+  "system": "Tamarack Reading Habits Study Model",
+  "kind": "scope",
+  "clause": "AI Strategy",
+  "clause_text": "Condition, AI includes: Both knowledge-based systems that use a combination of domain knowledge, rules, facts, and relationships curated by human experts and machine learning systems that that can learn from data and generalize to perform tasks without explicit instructions. Application areas such as computer vision, natural language processing, speech recognition, intelligent decision support systems, and intelligent robotic systems.\nExclusion, The AI Strategy excludes: Systems that only use software-based solutions without adaptive capabilities after initial training The adoption of AI by organizations outside the Government of Canada.\nCondition, This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: At any stage of the AI lifecycle, from design, development, deployment, and operation to system decommissioning. In use for any purpose in any department or agency covered by the Policy on Service and Digital, including those used by external subcontractors. Organizations that are partially or wholly exempt from the Policy on Service and Digital, including those that fall under the national security exemption, are encouraged to comply with the AI Strategy as far as possible as a matter of good practice. Whether they are developed within the Government of Canada, open source, commercial off-the-shelf products, or custom vendor solutions.\nCondition, Scope: Many different definitions for AI exist, including the definition in the Government of Canada’s Directive on Automated Decision-Making. One of the most widely accepted definitions comes from the Organisation for Economic Co-operation and Development (OECD), which defines an AI system as: a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+  "detail": ""
+ },
+ {
+  "id": "Reading habits study | 1",
+  "system": "Tamarack Reading Habits Study Model",
+  "kind": "requirement",
+  "clause": "Policy 4.1.10",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.10 Ensuring the development and delivery of client-centric service by design, including access, inclusion, accessibility, security, privacy, simplicity and choice of official language;",
+  "detail": ""
+ },
+ {
+  "id": "Reading habits study | 2",
+  "system": "Tamarack Reading Habits Study Model",
+  "kind": "requirement",
+  "clause": "Policy 4.1.26",
+  "clause_text": "4.1 Deputy heads, including deputy heads of internal enterprise service organizations, are responsible for:\n4.1.26 Ensuring that, for newly procured or developed information, communication, and technology solutions and equipment, applicable requirements or standards regarding accessibility, official languages, protection of personal information, the environment, and security are addressed by design;",
+  "detail": ""
+ },
+ {
+  "id": "Reading habits study | 3",
+  "system": "Tamarack Reading Habits Study Model",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 06",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nPublishing legal or ethical impact assessments, source code, training data, independent audits or reviews, or other relevant documentation about AI systems, while protecting privacy, government and national security, and intellectual property;",
+  "detail": ""
+ },
+ {
+  "id": "Reading habits study | 21",
+  "system": "Tamarack Reading Habits Study Model",
+  "kind": "requirement",
+  "clause": "AI ethics, Item 04",
+  "clause_text": "The government is committed to ensuring the effective and ethical use of AI. The following actions are aligned with the Digital Nations Shared Approach to AI, and reflect shared core values and principles:\nEnsuring training or other input data used by AI systems is lawfully collected, used, and disclosed, taking account of applicable privacy and intellectual property rights;",
+  "detail": ""
+ }
+]

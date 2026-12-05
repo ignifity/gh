@@ -1,0 +1,23 @@
+Gatehouse assessed this system: 30 requirement(s) across 5 instrument(s). Run run-365c91ae1b9a12f6, prompt assessment-v11, snapshot snap-c120d96906c924b8.
+Overall: met 0 · partially met 1 · not met 0 · not applicable 3 · unable to determine 26.
+AI Strategy: partially met 1 · unable to determine 3.
+AI ethics: not applicable 1 · unable to determine 13.
+Algorithmic Impact Assessment: not applicable 1.
+Directive on Automated Decision-Making: not applicable 1.
+Policy on Service and Digital: unable to determine 10.
+Scope: AI Strategy: the registration leaves open whether it covers this system. Its requirements were judged all the same, so nothing is hidden. "This current strategy applies to all types of AI technologies with adaptive capabilities after initial training:": The registration shows the system is "using a language model" and that it "reads the item and due date and writes the notice text," so it is in use for drafting notices. But it does not say the model has "adaptive capabilities after initial training," which is the part that must be shown here; the owner would need to add that fact to the registration. Add the missing fact to the registration and assess again.
+Scope: Directive on Automated Decision-Making and Algorithmic Impact Assessment: does not cover this system (high), so its requirements were not judged. clause 5.1: The condition requires the system to be used to make an administrative decision or a related assessment about a client. The registration only says it drafts and writes notice text for patrons, which is notice generation, not a decision or assessment about a client.
+Scope: Policy on Service and Digital: covers this system (medium). Each condition of scope is met and no exclusion holds.
+Needs your eyes first:
+partially met (medium confidence): AI Strategy: AI Strategy for the Federal Public Service 2025-2027: Full-text > Expectations for federal organizations > Expectations of all federal organizations
+Quote: "Intended use: Drafts overdue and hold pickup notices for patrons using a language model. Staff send the notices."
+Why: The registration identifies one existing AI use case for the system, which satisfies part of the requirement. However, it does not say that the organization has prepared to report on its AI use cases, and it gives no actualized or estimated impacts of AI adoption.
+
+27 finding(s) need a person. Each one is a Finding work item under this card (work items 159 to 185), with the requirement, the proof and the reason. 27 Finding work item(s) of earlier assessments of this system were closed: this assessment took their place.
+This run read the registration fields of revision 45 only. Comments on this card are never sent to the AI: to change a finding, edit the registration and move the card back to Drafting, or explain your decision in a comment. To give one finding another result yourself, set Reviewed Result and Override Reason on its Finding work item before you approve: the approval then covers that finding with your result, and the record names you. The reason is never sent to the AI.
+Review the findings and set the state to Approved or Rejected. Full findings: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-365c91ae1b9a12f6-c10d46a72cb9.json; run record run-365c91ae1b9a12f6 in Cosmos runs.
+1 file(s) were attached to this card when it was assessed. Gatehouse keeps a copy of 1 of them, each under the hash of its content. The findings above do not read them yet.
+tamarack-review-note.txt, 135 bytes, attached by qussai khader on 11 Nov 2026, 20:12 UTC; SHA-256 4229e7ab7694
+
+Measures of the organization (measures-b8d74bae846d3667): 0 of 8 are for this system: 0 met, 0 not met, 0 could not be determined. Gatehouse held each one against the results files on this card, in code: no AI took part.
+An approval counts only from Awaiting approval. It binds to these findings and to the registration as it was assessed and to the files attached to the card (approval hash 49da94fd2b9595d33a05a6cdb073c5a49472293c6b7a39cc123fb1bc15a5ac26). If the registration is edited first, or a file is added, replaced or taken away, the approval does not count: Gatehouse moves the card back to New, and a move to Drafting starts a new assessment.

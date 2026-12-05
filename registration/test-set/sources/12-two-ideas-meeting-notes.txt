@@ -1,0 +1,11 @@
+Innovation working group, notes, Wednesday
+
+Two ideas came out of the vendor demos. Both should go on the AI register list.
+
+A) Homework Help Chat. A chatbot on the website for kids after school. It answers homework questions with a language model from the vendor. A librarian reads the transcripts once a week.
+
+B) E-reader Demand Model. It predicts how many e-readers each branch needs each season from the loan history. The collections manager decides the order.
+
+Ravi thinks the chat is the bigger risk and wants it registered first. Not decided.
+
+Next meeting in two weeks, same room.

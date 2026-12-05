@@ -1,0 +1,88 @@
+What the preview and the flag for card 3 printed (workflow run 45506242334, 24 November 2026, 18:01 to 18:02 Ottawa; pull request 387).
+The lines of the step "Run the check ops/reassessment.json asks for, or the daily one" after the request it printed, which is ops/reassessment.json at commit 985f4e8.
+
+SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+asked: preview of the register against snap-0dc5fea249299ab9 is run-2a5fc4ad36e4a01d (ops-45506242334.1/preview)
+[1s] not started
+[31s] Drafting, 10 system(s)
+[42s] Checked, 14 system(s)
+CHECK run-2a5fc4ad36e4a01d: preview against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit 769ca2192917dbcd462b0512f9f87e882e1b9c8a
+  asked by: reassessment workflow, run 45506242334 (signed in as principal 4090a99295c5)
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 38 | files changed
+      The files attached to the card were changed after run run-2831c92dbcb10d72 was approved: 1 added, 0 taken away, 0 renamed. The approval was bound to the files as they were.
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 48 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Approved at revision 33 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 634 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 686 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 738 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  14 system(s): current 2, files changed 1, not approved 11
+  signed in: as the request expects, principal 4090a99295c5
+  interface: the record is what interfaces/openapi.json says a run record is
+PREVIEW: would send back to New: [3]; could not be compared: no system
+TIMER run-e40e5d2f9e898d6f: the check of 2026-11-24 (timer/2026-11-24) against snap-0dc5fea249299ab9; Checked
+  made at 2026-11-24T09:30:29.4513448+00:00, 0 minute(s) after 09:30 UTC; asked by the timer of the Intake
+  interface: the record is what interfaces/openapi.json says a run record is
+  pages: the official pages give what is published: 381 chunks, snapshot snap-0dc5fea249299ab9
+  register: 14 system(s): current 2, not affected 1, not approved 11; would send back to New: no system; could not be compared: no system
+TIMER: the pages give what is published, and every approved system stands as it was approved.
+asked: flag of the register against snap-0dc5fea249299ab9 is run-d7fcc36b8f6c68bc (ops-45506242334.1/flag)
+[0s] Drafting, 0 system(s)
+[10s] Checked, 14 system(s)
+CHECK run-d7fcc36b8f6c68bc: flag against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit 769ca2192917dbcd462b0512f9f87e882e1b9c8a
+  asked by: reassessment workflow, run 45506242334 (signed in as principal 4090a99295c5)
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 38 | files changed | sent back to New
+      The files attached to the card were changed after run run-2831c92dbcb10d72 was approved: 1 added, 0 taken away, 0 renamed. The approval was bound to the files as they were.
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 48 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Approved at revision 33 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 634 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 686 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 738 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  14 system(s): current 2, files changed 1, not approved 11
+  signed in: as the request expects, principal 4090a99295c5
+  interface: the record is what interfaces/openapi.json says a run record is
+FLAG: sent back to New: [3]
+done

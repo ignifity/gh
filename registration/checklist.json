@@ -1,0 +1,400 @@
+{
+  "version": 3,
+  "comment": "The facts the intake looks for in a source, in the order a draft holds them. Each fact names the judged chunks of standards/roles whose finding it informs. Taken on 28 November 2026 from the expected findings of register/expected/by-clause and from the findings the kept runs of evaluation/runs left unable to determine (docs/intake/plan.md, section 6). A fact that decides scope is one the scope of an instrument rests on. The words are ours, not the instruments'. Changed by pull request, with the schema, which holds one field a fact in this order. The facts that serve the Directive on Automated Decision-Making were checked on 30 November 2026 against section 6 of the Directive on its own page (date modified 2025-06-24). Those that serve the Policy on Service and Digital were checked on the same day against its own page, sections 4.1 and 6.3. Those that serve the guiding principles for the use of AI in government, the Algorithmic Impact Assessment, the AI Strategy and the guide on the use of generative AI were checked on the same day against their pages on canada.ca, as the fetch tools gave them. The two chunks of the guide on departmental AI responsibilities (business opportunities and return on investment, governance and risk management) were read on their own page on canada.ca in the browser pane by the Fable review of 30 November 2026; the date of that page is to check. Version 2, 30 November 2026: each fact has parts, each one short question in our words, which together ask what the fact asks. Code, not the model, asks the owner with them: every part of a fact that is not stated, and beside a stated fact its quotes and its parts, to check. A fact is stated when the source states any part. The three fields beside the facts have one question each, under fields, and a contradiction has one question of code, under contradiction: the owner sees the quotes of the two places and that question, never a question the model wrote. The level the impact assessment gave is asked once, by the question of the tier, so the fact of the impact assessment has no part for it. A change of a question is a new version. Version 3, 30 November 2026: each fact has a label, the words code writes above the quotes of that fact in the description of a card. A label names a subject and never an answer: \"Whether a person reviews a result\", not \"Human review\", so that it cannot be read as a finding. A change of a label is a new version, because the approval of a draft covers the description.",
+  "fields": {
+    "title": "What is the system called?",
+    "intendedUse": "What is the system used for?",
+    "riskTier": "Which impact level did the Algorithmic Impact Assessment give?"
+  },
+  "contradiction": "The source says more than one thing here. Which is right?",
+  "facts": [
+    {
+      "id": "purpose",
+      "label": "Purpose and the people it affects",
+      "decidesScope": true,
+      "asks": "What the system does, which need it answers, why AI was chosen for that need and what value is expected of it; for whom, who it affects, Indigenous peoples among them, what it gives back, whether it serves people in both official languages and is accessible to them, and whether it is part of a national security system.",
+      "parts": [
+        "What does the system do?",
+        "Which need or problem does it answer?",
+        "Why was AI chosen for that need?",
+        "What value is expected of it?",
+        "Who is it for?",
+        "Who uses it?",
+        "Who does it affect?",
+        "Are Indigenous peoples among the people it affects?",
+        "What does it give back: a score, a list, a text or a decision?",
+        "Does it serve people in both official languages?",
+        "Is it accessible to the people it serves?",
+        "Is it part of a national security system?"
+      ],
+      "serves": [
+        "ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02",
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations",
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred",
+        "algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-collect-information-about-your-project",
+        "policy-on-service-and-digital/4-1-10",
+        "policy-on-service-and-digital/4-1-26",
+        "policy-on-service-and-digital/6-3"
+      ]
+    },
+    {
+      "id": "decision",
+      "label": "Decisions about a person",
+      "decidesScope": true,
+      "asks": "Whether it makes or supports a decision about a person, which decision, who makes it, how much the decision touches a person's rights, health or money, and whether it can be undone.",
+      "parts": [
+        "Does it make a decision about a person, or support one?",
+        "Which decision does it make or support?",
+        "Who makes the decision?",
+        "How serious is the decision for a person's rights, health or money?",
+        "Can the decision be undone?"
+      ],
+      "serves": [
+        "algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction",
+        "algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels",
+        "directive-on-automated-decision-making/5-1"
+      ]
+    },
+    {
+      "id": "humanReview",
+      "label": "Whether a person reviews a result",
+      "decidesScope": false,
+      "asks": "Whether a person looks at a result before it takes effect, and when a person can step in.",
+      "parts": [
+        "Does a person look at a result before it takes effect?",
+        "When can a person step in?"
+      ],
+      "serves": [
+        "directive-on-automated-decision-making/6-3-13",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy"
+      ]
+    },
+    {
+      "id": "stage",
+      "label": "Stage",
+      "decidesScope": true,
+      "asks": "Where the system is: in development, in a test environment, a pilot on real cases or in production, and since when.",
+      "parts": [
+        "Where is the system now: in development, in a test environment, a pilot on real cases, or in production?",
+        "Since when has it been at that stage?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08",
+        "algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-1-when-to-complete-the-aia",
+        "directive-on-automated-decision-making/5-2",
+        "directive-on-automated-decision-making/6-1-1"
+      ]
+    },
+    {
+      "id": "origin",
+      "label": "Where it comes from",
+      "decidesScope": true,
+      "asks": "Whether it was built by the institution, bought, is a vendor's model, or is a shared or enterprise solution of the government; by whom and when; under which licence, and whether open source was considered; whether every released version of its software is kept; and, under a proprietary licence, whether the department keeps the right to access, test and monitor it and to let outside parties audit it.",
+      "parts": [
+        "Was it built by the institution, bought, or is it a vendor's model?",
+        "Is it a shared or enterprise solution of the government?",
+        "Who built or supplied it?",
+        "When was it built or bought?",
+        "Under which licence is it used?",
+        "Was open source considered?",
+        "Is every released version of its software kept?",
+        "Under a proprietary licence, does the department keep the right to access, test and monitor it?",
+        "Under a proprietary licence, can the department let outside parties audit it?"
+      ],
+      "serves": [
+        "directive-on-automated-decision-making/1-2",
+        "directive-on-automated-decision-making/6-2-4",
+        "directive-on-automated-decision-making/6-2-5",
+        "directive-on-automated-decision-making/6-2-6-1",
+        "directive-on-automated-decision-making/6-2-6-2",
+        "policy-on-service-and-digital/4-1-26",
+        "policy-on-service-and-digital/4-1-27"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "Whether it learns after its first training",
+      "decidesScope": true,
+      "asks": "Whether it learns or changes after its first training, and how often it is trained again.",
+      "parts": [
+        "Does it learn or change after its first training?",
+        "How often is it trained again?"
+      ],
+      "serves": [
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-scope",
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-scope-ai-includes",
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-scope-this-current-strategy-applies-to-all-types-of-ai-technologies-with-adaptive-capabilities-after-initial-training",
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-scope-this-current-strategy-applies-to-all-types-of-ai-technologies-with-adaptive-capabilities-after-initial-training-the-ai-strategy-excludes"
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Data",
+      "decidesScope": false,
+      "asks": "The data it uses and was trained on, where the data come from, whether they were lawfully collected with privacy and intellectual property respected, whether they can be traced, whether they are shared with or taken from other systems, and how they are checked.",
+      "parts": [
+        "Which data does it use?",
+        "Which data was it trained on?",
+        "Where do the data come from?",
+        "Were the data lawfully collected?",
+        "Were privacy and intellectual property respected when the data were collected?",
+        "Can the data be traced?",
+        "Are the data shared with other systems, or taken from them?",
+        "How are the data checked?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04",
+        "directive-on-automated-decision-making/6-3-5",
+        "directive-on-automated-decision-making/6-3-6",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks",
+        "policy-on-service-and-digital/4-1-16",
+        "policy-on-service-and-digital/4-1-18"
+      ]
+    },
+    {
+      "id": "personalInformation",
+      "label": "Personal information",
+      "decidesScope": false,
+      "asks": "Whether personal or sensitive information is in it; whether the tool is public or run by the government, whether what is entered trains the model, where the data are kept, and whether what it produces creates new personal information; and whether privacy or access to information people were consulted.",
+      "parts": [
+        "Is personal or sensitive information in it?",
+        "Is it a public online AI service, or is it run by the government?",
+        "Does what is entered train the model?",
+        "Where are the data kept?",
+        "Does what it produces create new personal information?",
+        "Was the privacy office or the access to information office consulted?"
+      ],
+      "serves": [
+        "ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management",
+        "algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-a-protection-of-information",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations",
+        "policy-on-service-and-digital/4-1-19",
+        "policy-on-service-and-digital/4-1-26"
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "decidesScope": false,
+      "asks": "How the system and its information are kept secure: the risk assessments done, security tests such as penetration tests and red teaming, independent audits, an incident response plan, the safeguards against tampering, and who can reach it.",
+      "parts": [
+        "Which security risk assessments were done?",
+        "Which security tests were done, such as penetration tests or red teaming?",
+        "Were there independent security audits?",
+        "Is there an incident response plan?",
+        "Which safeguards protect it against tampering?",
+        "Who can reach the system and its information?"
+      ],
+      "serves": [
+        "directive-on-automated-decision-making/6-3-10",
+        "directive-on-automated-decision-making/6-3-11",
+        "directive-on-automated-decision-making/6-3-6",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-a-protection-of-information",
+        "policy-on-service-and-digital/4-1-21",
+        "policy-on-service-and-digital/4-1-26",
+        "policy-on-service-and-digital/4-1-28-2"
+      ]
+    },
+    {
+      "id": "notice",
+      "label": "Notice and explanation",
+      "decidesScope": false,
+      "asks": "Whether the people affected are told that a tool is involved, how and where; whether they get an explanation of a result; and whether they can choose a way without the tool.",
+      "parts": [
+        "Are the people affected told that a tool is involved?",
+        "How and where are the people affected told about the tool?",
+        "Do the people affected get an explanation of a result?",
+        "Can the people affected choose a way without the tool?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07",
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible",
+        "directive-on-automated-decision-making/6-2-1",
+        "directive-on-automated-decision-making/6-2-2",
+        "directive-on-automated-decision-making/6-2-2-1",
+        "directive-on-automated-decision-making/6-2-3",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines",
+        "policy-on-service-and-digital/4-1-28-2"
+      ]
+    },
+    {
+      "id": "recourse",
+      "label": "Recourse",
+      "decidesScope": false,
+      "asks": "How a person can contest a result, who answers, and how quickly.",
+      "parts": [
+        "How can a person contest a result?",
+        "Who answers a person who contests a result?",
+        "How quickly does a person who contests a result get an answer?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07",
+        "directive-on-automated-decision-making/6-4-1",
+        "directive-on-automated-decision-making/6-4-1-1"
+      ]
+    },
+    {
+      "id": "testing",
+      "label": "Testing and monitoring",
+      "decidesScope": false,
+      "asks": "How it was tested before use and is watched after, for accuracy and for unfair results, in both official languages; whether feedback, human overrides and failures are written down; what is done when a problem is found; and whether it can be paused.",
+      "parts": [
+        "How was it tested before use, for accuracy and for unfair results?",
+        "How is it watched after it went into use, for accuracy and for unfair results?",
+        "Was it tested in both official languages?",
+        "Are feedback, human overrides and failures written down?",
+        "What is done when a problem is found?",
+        "Can it be paused?"
+      ],
+      "serves": [
+        "ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment",
+        "ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05",
+        "directive-on-automated-decision-making/6-3-1",
+        "directive-on-automated-decision-making/6-3-2",
+        "directive-on-automated-decision-making/6-3-3",
+        "directive-on-automated-decision-making/6-3-4",
+        "directive-on-automated-decision-making/6-3-4-1",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-b-bias",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality",
+        "policy-on-service-and-digital/4-1-28-1"
+      ]
+    },
+    {
+      "id": "impactAssessment",
+      "label": "Algorithmic Impact Assessment",
+      "decidesScope": false,
+      "asks": "Whether an Algorithmic Impact Assessment was done, when, who approved it, the level it gave, where it is published, and whether it is reviewed and updated on a schedule and when the system changes.",
+      "parts": [
+        "Was an Algorithmic Impact Assessment done?",
+        "When was the Algorithmic Impact Assessment done?",
+        "Who approved the Algorithmic Impact Assessment?",
+        "Where is the Algorithmic Impact Assessment published?",
+        "Is the Algorithmic Impact Assessment reviewed and updated on a schedule?",
+        "Is the Algorithmic Impact Assessment reviewed and updated when the system changes?"
+      ],
+      "serves": [
+        "ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06",
+        "algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-1-when-to-complete-the-aia",
+        "directive-on-automated-decision-making/6-1-1",
+        "directive-on-automated-decision-making/6-1-2",
+        "directive-on-automated-decision-making/6-1-3"
+      ]
+    },
+    {
+      "id": "reviews",
+      "label": "Reviews and oversight",
+      "decidesScope": false,
+      "asks": "Which other reviews were done: peer review and whether it was published, Gender-based Analysis Plus, legal advice, independent audits, which of the chief data officer and the privacy, security, legal, data ethics and equity teams were consulted, who approved it to run, and who oversees it while it runs.",
+      "parts": [
+        "Was there a peer review?",
+        "Was the peer review published?",
+        "Was a Gender-based Analysis Plus done?",
+        "Was legal advice taken?",
+        "Were there independent audits?",
+        "Which of these were consulted: the chief data officer and the privacy, security, legal, data ethics and equity teams?",
+        "Who approved it to run?",
+        "Who oversees it while it runs?"
+      ],
+      "serves": [
+        "ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06",
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09",
+        "directive-on-automated-decision-making/6-3-12",
+        "directive-on-automated-decision-making/6-3-14",
+        "directive-on-automated-decision-making/6-3-7",
+        "directive-on-automated-decision-making/6-3-8",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks"
+      ]
+    },
+    {
+      "id": "records",
+      "label": "Records",
+      "decidesScope": false,
+      "asks": "Whether results and decisions are logged and how long they are kept, and whether the decision to build or use it, and the checks of what it produces, are written down.",
+      "parts": [
+        "Are its results and decisions logged?",
+        "How long are its logged results and decisions kept?",
+        "Is the decision to build or use it written down?",
+        "Are the checks of what it produces written down?"
+      ],
+      "serves": [
+        "directive-on-automated-decision-making/6-2-7",
+        "directive-on-automated-decision-making/6-3-6",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-documentation-requirements",
+        "policy-on-service-and-digital/4-1-16",
+        "policy-on-service-and-digital/4-1-24"
+      ]
+    },
+    {
+      "id": "training",
+      "label": "Training of the people who use it",
+      "decidesScope": false,
+      "asks": "Whether the people who use or run it were trained for it.",
+      "parts": [
+        "Were the people who use it or run it trained for it?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11",
+        "ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations",
+        "directive-on-automated-decision-making/6-3-9",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy"
+      ]
+    },
+    {
+      "id": "generative",
+      "label": "Whether it is generative AI",
+      "decidesScope": false,
+      "asks": "Whether it is generative AI, what it produces, whether its answers rest on given sources, whether what it produces could copy protected work, and whether what it produces is marked as made by a machine.",
+      "parts": [
+        "Is it generative AI?",
+        "What does it produce?",
+        "Does it answer from documents or sources it is given?",
+        "Could what it produces copy protected work?",
+        "Is what it produces marked as made by a machine?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines"
+      ]
+    },
+    {
+      "id": "environment",
+      "label": "Environment",
+      "decidesScope": false,
+      "asks": "Whether the energy and other environmental costs of training and using it were considered, and whether its supplier has emission targets.",
+      "parts": [
+        "Were the energy and other environmental costs of training and using it considered?",
+        "Does its supplier have emission targets?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-10",
+        "guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts",
+        "policy-on-service-and-digital/4-1-26"
+      ]
+    },
+    {
+      "id": "reporting",
+      "label": "Public reporting and consultation",
+      "decidesScope": false,
+      "asks": "Whether results on how well it works are published, whether what is published shows that its use is fair and respects human rights, and whether the public or the people affected were consulted.",
+      "parts": [
+        "Are results on how well it works published?",
+        "Does what is published show that its use is fair and respects human rights?",
+        "Were the public or the people affected consulted?"
+      ],
+      "serves": [
+        "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-12",
+        "directive-on-automated-decision-making/6-5-1",
+        "directive-on-automated-decision-making/6-5-2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# A PDF or a Word file is bytes. A line end that is changed on the way makes it another file,
+# and the hub refuses a PDF whose table of objects no longer points at its objects.
+*.pdf binary
+*.docx binary

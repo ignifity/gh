@@ -1,0 +1,59 @@
+What the first run of the judge that processes in Canada printed (workflow run 43638727907, 14 November 2026, 15:40 Ottawa; pull request 313).
+One evaluation run of the entry meeting-notes-helper, asked of the judge canada-east-gpt-4o. It is not part of the test of both judges: it was asked alone, to learn that the hub knows the judge, that the service takes the request, and how long a run takes.
+The lines of the step "Run the batch ops/evaluation.json asks for", from the first line of the batch to its last. The evidence file, which the step printed compressed between EVIDENCE-BEGIN and EVIDENCE-END, is left out.
+
+batch ops-43638727907.1: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 1 card(s), 1 run(s) each, asked of the judge canada-east-gpt-4o
+asked: card meeting-notes-helper run 1 is run-5f30d709eae73a7e (ops-43638727907.1/meeting-notes-helper/1)
+[1s] meeting-notes-helper/1 not started 0
+[31s] meeting-notes-helper/1 Drafting 0
+[61s] meeting-notes-helper/1 Drafting 29
+[91s] meeting-notes-helper/1 Evaluated 38
+
+GRADE-BEGIN ops-43638727907.1/meeting-notes-helper/1 run-5f30d709eae73a7e
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 12 November 2026, while assessment-v11 is live and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided no
+  RIGHT              Algorithmic Impact Assessment: decided no
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 36 of 36 rows
+  exact 32 (88.9%), accepted as the second reading 4 (11.1%), wrong 0 (0.0%)
+
+By instrument:
+  ai-ethics: graded 14, exact 13, accepted 1, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 3, accepted 0, wrong 0 (0.0%)
+  guide-on-the-use-of-generative-artificial-intelligence: graded 9, exact 9, accepted 0, wrong 0 (0.0%)
+  policy-on-service-and-digital: graded 10, exact 7, accepted 3, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 0 of 0 (n/a)
+  medium: 0 of 0 (n/a)
+  low: 36 of 36 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 2
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43638727907.1/meeting-notes-helper/1
+
+SUMMARY
+batch ops-43638727907.1 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+asked of the judge canada-east-gpt-4o | judged by the deployment: gatehouse-judge-canada
+card meeting-notes-helper run 1 | run-5f30d709eae73a7e | Evaluated | revision 0 | 38 findings: not applicable 2, unable to determine 36 | 60 calls, 86300 in, 3853 out (0 reasoning) | by clause PASS
+
+BY CLAUSE
+card meeting-notes-helper run 1 | graded 36: exact 32 (88.9%), accepted 4, wrong 0 (0.0%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 1 graded run(s) of the batch | graded 36: exact 32 (88.9%), accepted 4, wrong 0 (0.0%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 14, exact 13, accepted 1, wrong 0 (0.0%)
+by instrument | ai-strategy: graded 3, exact 3, accepted 0, wrong 0 (0.0%)
+by instrument | guide-on-the-use-of-generative-artificial-intelligence: graded 9, exact 9, accepted 0, wrong 0 (0.0%)
+by instrument | policy-on-service-and-digital: graded 10, exact 7, accepted 3, wrong 0 (0.0%)
+how often each confidence level was right: high 0 of 0 (n/a), medium 0 of 0 (n/a), low 36 of 36 (100.0%)
+done: every run ended as Evaluated

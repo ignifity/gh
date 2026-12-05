@@ -1,0 +1,160 @@
+The third read of the queue of the listener. Workflow run 43309476904, 12 November 2026, 16:21 Ottawa.
+Lines of the log of the script ops/run_events.py, without the time of the runner. The times in the lines are UTC.
+The request takes 50 events at most, and more waited: the fourth read took the rest.
+
+EVENTS of the listener pipeline. Why: The third read of the queue of the listener. Since the last read the flag sent cards 3 and 4 back to New, and the owner of card 3 sent it for a new assessment. A system that follows Gatehouse should have been told of each of these moves. The pipeline reads the queue the way that system would. What the session expects is in docs/decisions.md, written before the result.
+QUEUE: a call without a token is refused (401).
+EVENT 1: StateChanged | workitems/3/revisions/21 | work item 3, revision 21 | from Approved to New | by gatehouseid | at 2026-11-12T20:39:18.6108984+00:00 | event 7a04eb58-a69
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 2: StateChanged | workitems/4/revisions/41 | work item 4, revision 41 | from Approved to New | by gatehouseid | at 2026-11-12T20:39:18.6108847+00:00 | event 41c5e272-87f
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 3: StateChanged | workitems/3/revisions/24 | work item 3, revision 24 | from Drafting to New | by qussai khader | at 2026-11-12T21:14:59.8545077+00:00 | event 0e02cc1f-047
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 4: StateChanged | workitems/396/revisions/2 | work item 396, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.548115+00:00 | event 33e8d2d8-aae
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 5: StateChanged | workitems/398/revisions/2 | work item 398, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.5207078+00:00 | event 6a6d09b8-2a4
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 6: StateChanged | workitems/397/revisions/2 | work item 397, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.5753442+00:00 | event c39fcb0e-352
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 7: StateChanged | workitems/400/revisions/2 | work item 400, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.6493871+00:00 | event 8ba79e52-4dc
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 8: StateChanged | workitems/401/revisions/2 | work item 401, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.7163844+00:00 | event bbd22aa4-3f1
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 9: StateChanged | workitems/399/revisions/2 | work item 399, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.7348571+00:00 | event 836f9c7d-ab0
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 10: StateChanged | workitems/395/revisions/2 | work item 395, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.5710721+00:00 | event 10b6d684-1de
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 11: StateChanged | workitems/404/revisions/2 | work item 404, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.7901464+00:00 | event b31516a9-9f9
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 12: StateChanged | workitems/402/revisions/2 | work item 402, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.8238426+00:00 | event 1c36ad2b-49d
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 13: StateChanged | workitems/403/revisions/2 | work item 403, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.8901223+00:00 | event 6fd6627d-768
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 14: StateChanged | workitems/405/revisions/2 | work item 405, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.9055294+00:00 | event 83fcc249-02b
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 15: StateChanged | workitems/408/revisions/2 | work item 408, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.9351461+00:00 | event db38720c-cef
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 16: StateChanged | workitems/406/revisions/2 | work item 406, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:42.9635934+00:00 | event c29d0ea9-304
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 17: StateChanged | workitems/407/revisions/2 | work item 407, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.0150682+00:00 | event e2933c3b-ada
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 18: StateChanged | workitems/410/revisions/2 | work item 410, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.0454758+00:00 | event 7ac5ddc6-e4e
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 19: StateChanged | workitems/412/revisions/2 | work item 412, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.076436+00:00 | event a55c4a3b-b78
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 20: StateChanged | workitems/411/revisions/2 | work item 411, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.1076078+00:00 | event afd27df8-eab
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 21: StateChanged | workitems/409/revisions/2 | work item 409, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.1681869+00:00 | event 18a8124b-46a
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 22: StateChanged | workitems/413/revisions/2 | work item 413, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.1828787+00:00 | event 11f7f232-167
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 23: StateChanged | workitems/416/revisions/2 | work item 416, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.2028278+00:00 | event 81b5e9e8-401
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 24: StateChanged | workitems/418/revisions/2 | work item 418, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.2735071+00:00 | event fcd630dc-451
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 25: StateChanged | workitems/414/revisions/2 | work item 414, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.2992001+00:00 | event b97d53b3-c99
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 26: StateChanged | workitems/415/revisions/2 | work item 415, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.3237572+00:00 | event e18fc392-da9
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 27: StateChanged | workitems/417/revisions/2 | work item 417, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.4351026+00:00 | event ab279a07-7b0
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 28: StateChanged | workitems/3/revisions/27 | work item 3, revision 27 | from Drafting to Awaiting approval | by gatehouseid | at 2026-11-12T21:17:43.4632402+00:00 | event 3b3e8ad8-858
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 29: StateChanged | workitems/419/revisions/2 | work item 419, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:17:43.581288+00:00 | event 6cbbf499-6e7
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 30: StateChanged | workitems/420/revisions/2 | work item 420, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:31.2417351+00:00 | event cdcf6864-b9e
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 31: StateChanged | workitems/421/revisions/2 | work item 421, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:31.3794688+00:00 | event a0a248a5-5f4
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 32: StateChanged | workitems/424/revisions/2 | work item 424, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:31.5494773+00:00 | event f44f35c6-ab2
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 33: StateChanged | workitems/423/revisions/2 | work item 423, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:31.5408312+00:00 | event 9c5c70c4-dee
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 34: StateChanged | workitems/422/revisions/2 | work item 422, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:31.693702+00:00 | event c87f9492-433
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 35: StateChanged | workitems/428/revisions/2 | work item 428, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.738162+00:00 | event 3693409c-5cf
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 36: StateChanged | workitems/425/revisions/2 | work item 425, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.769311+00:00 | event 8bf11953-578
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 37: StateChanged | workitems/426/revisions/2 | work item 426, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.790082+00:00 | event 107806a2-05a
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 38: StateChanged | workitems/427/revisions/2 | work item 427, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.7991714+00:00 | event 797a6bbf-892
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 39: StateChanged | workitems/429/revisions/2 | work item 429, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.909406+00:00 | event ac5785f1-c9f
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 40: StateChanged | workitems/430/revisions/2 | work item 430, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.9122886+00:00 | event 86b6badb-b5c
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 41: StateChanged | workitems/438/revisions/2 | work item 438, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.968276+00:00 | event 4c618f0d-23c
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 42: StateChanged | workitems/431/revisions/2 | work item 431, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:35.9869251+00:00 | event 3b1d521b-427
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 43: StateChanged | workitems/433/revisions/2 | work item 433, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.035299+00:00 | event e1de7710-6d4
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 44: StateChanged | workitems/432/revisions/2 | work item 432, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.0670599+00:00 | event 37dde4ad-3ba
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 45: StateChanged | workitems/442/revisions/2 | work item 442, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.1049832+00:00 | event b84f6cf5-ac3
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 46: StateChanged | workitems/434/revisions/2 | work item 434, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.1576565+00:00 | event a6586a0d-f18
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 47: StateChanged | workitems/435/revisions/2 | work item 435, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.161264+00:00 | event c369f83e-f9e
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 48: StateChanged | workitems/436/revisions/2 | work item 436, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.1902008+00:00 | event 71ba4ccc-de0
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 49: StateChanged | workitems/446/revisions/2 | work item 446, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.2440961+00:00 | event 2c2a2587-e0a
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EVENT 50: StateChanged | workitems/437/revisions/2 | work item 437, revision 2 | from New to Closed | by gatehouseid | at 2026-11-12T21:19:36.2830735+00:00 | event 6fbc9fcc-c9c
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+50 event(s) were read, which is the most this request takes. More may wait.
+EXPECTED: StateChanged of work item 3: found, event 1
+EXPECTED: StateChanged of work item 4: found, event 2
+EVENTS: 50 read from the queue of pipeline, 50 as the interface says, 50 taken off the queue. 2 of 2 expected found.

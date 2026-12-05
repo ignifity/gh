@@ -1,0 +1,50 @@
+The read of card 6 by the pipeline, workflow run 43126664316, 11 November 2026, 19:21 Ottawa.
+Copied from the log of the run, without the record in full, which the log holds between RECORD-BEGIN and RECORD-END.
+
+Reason: A read of card 6 after it was assessed against six instruments: the five and the Guide on the use of generative artificial intelligence, which its frameworks field now names (essential outcome 4B). The read prints the record whole, with the nine findings on the guide, and the approval. What the session expects is in docs/decisions.md, written before the assessment. Nothing is written anywhere: the door only reads.
+DOOR: a call without a key is refused (401).
+
+SYSTEM 6: latest assessment
+  run run-c308ded2a6b23787 | state Approved | prompt assessment-v11 | snapshot snap-0dc5fea249299ab9 | revision 56 | made 2026-11-12T00:17:05.6561842+00:00
+  findings 39: met 0, partially met 1, not met 0, not applicable 4, unable to determine 34
+  scope: AI Strategy: applies unable to determine, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies no, requirements judged no
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 1 attached to the card when it was assessed, 1 kept by the hub; the approval is bound to them (fingerprint e2db6973fd22)
+    file: tamarack-review-note.txt | 135 bytes | SHA-256 ec43dfa6c8bc85f939c0bbc0219ed5c6dd71143ab5a48a898114c7c2b4f55a52 | attached by qussai khader at 2026-11-11T20:38:30.283+00:00, revision 48 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/ec43dfa6c8bc85f939c0bbc0219ed5c6dd71143ab5a48a898114c7c2b4f55a52
+  measures: catalog measures-b8d74bae846d3667; 0 of 8 are for this system: 0 met, 0 not met, 0 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 6.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 6.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 6.
+    measure input-data-age: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure input-records-complete: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure outcome-gap-between-groups: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-2, whose instrument is not judged for this system.
+    measure test-set-accuracy: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-1, whose instrument is not judged for this system.
+    measure test-set-accuracy-higher-impact: not applicable | This measure is for the risk tiers Level II, Level III, Level IV. The risk tier of this system is Level I.
+  finding work items: 35 (325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359); closed of earlier assessments: 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269
+  decision: approved by qussai khader at 2026-11-12T00:19:48.753+00:00, revision 59, approval hash e0d4d8475a22, written on the card yes, overrides 0
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-c308ded2a6b23787-27f49f2c54cf.json
+  interface: the record is what interfaces/openapi.json says a run record is
+
+READ: 1 system(s), 0 not as expected.
+
+The nine findings on the Guide on the use of generative artificial intelligence, taken from the record:
+
+  unable to determine | low confidence | Policy considerations and best practices > Privacy considerations
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.2
+  unable to determine | low confidence | Policy considerations and best practices > Documentation requirements
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.3
+  unable to determine | low confidence | Policy considerations and best practices > Potential issues and best practices > a. Protection of information
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.a
+  unable to determine | low confidence | Policy considerations and best practices > Potential issues and best practices > b. Bias
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.b
+  unable to determine | low confidence | Policy considerations and best practices > Potential issues and best practices > c. Quality
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.c
+  partially met | medium confidence | Policy considerations and best practices > Potential issues and best practices > d. Public servant autonomy
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.d
+  unable to determine | low confidence | Policy considerations and best practices > Potential issues and best practices > e. Legal risks
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.e
+  unable to determine | low confidence | Policy considerations and best practices > Potential issues and best practices > f. Distinguishing humans from machines
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.f
+  unable to determine | low confidence | Policy considerations and best practices > Potential issues and best practices > g. Environmental impacts
+      https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.g

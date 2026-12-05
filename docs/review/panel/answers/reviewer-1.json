@@ -1,0 +1,710 @@
+[
+ {
+  "id": "Card 4 staffing forecaster | A1",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentences 3 and 4 show a weekly list about named staff applied as given, which fits condition 5.1, but no sentence gives the year the system was developed or procured, so condition 1.2 \"after April 1, 2020\" is left open."
+ },
+ {
+  "id": "Card 4 staffing forecaster | A2",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "The tool follows the scope of the Directive, and no sentence gives the year of development or procurement that condition 1.2 \"after April 1, 2020\" needs, while sentences 3 and 4 fit condition 5.1."
+ },
+ {
+  "id": "Card 4 staffing forecaster | A3",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 2 says it was trained on three years of data and sentence 3 that it forecasts each week, which is a \"machine learning system that can learn from data and generalize\", and no fact places it in the exclusion."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 1",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"monitoring the outcomes\" on a \"scheduled basis\", and sentence 4 only says the list is applied as given."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 2",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence says whether the staff named in the list of sentence 4 are told of \"recourse options to challenge\" a reassignment."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 3",
+  "result": "unable to determine",
+  "also": "partially met",
+  "reason": "Sentence 1 names a planning need of managers, but no sentence shows that \"the needs of those we serve and the public servants who serve them\" were weighed in deciding how the list of sentence 4 is used."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 4",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence says that staff or the public are told \"how, why, and when AI is used\", so the registration is silent on \"promoting openness\"."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 5",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 4 says the list is applied as given unless someone is on leave, and no sentence speaks of \"findings from outcome monitoring\" or \"human overrides\" used to \"take corrective actions\"."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 6",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 2 names the training data, but no sentence speaks of measures that keep data \"traceable, protected and accessed appropriately\"."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 7",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence says that the \"ATIP office or other delegated authority for privacy\" was consulted, although sentence 4 shows named staff in the output."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 8",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence mentions an algorithmic impact assessment at all, and sentence 5 only gives the owner's reason for Level I, so \"reviewing, approving, and updating\" it is not spoken of."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 9",
+  "result": "not met",
+  "also": "unable to determine",
+  "reason": "Sentence 4 shows a list about named people applied as given, which puts the system above the Level I of sentence 5, and no sentence shows the \"meaningful explanation\" of Level I or Level II, so I took the higher level rule."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 10",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 2 names the training data, but no sentence speaks of \"testing the data, information, and underlying model for accuracy, unintended biases\" before production."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 11",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of testing or monitoring that \"assesses human rights\"."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 12",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 2 lists the training data, but no sentence says anyone was \"validating\" that it is \"relevant, accurate, up-to-date\"."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 13",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentence 4 shows a list about named people applied as given, which contradicts the \"affects no individual\" of sentence 5 and puts the system at a level where a \"Gender-based Analysis Plus\" is required, and none is shown."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 14",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"risk assessments\" or of \"information technology security protections\"."
+ },
+ {
+  "id": "Card 4 staffing forecaster | 15",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"publishing\" any assessment, code, data, review or other documentation about the system."
+ },
+ {
+  "id": "Card 5 eligibility screener | A1",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentences 1, 5 and 8 show a system in use that makes a \"related assessment about a client\", but no sentence gives the year it was developed or procured, so condition 1.2 \"after April 1, 2020\" is left open."
+ },
+ {
+  "id": "Card 5 eligibility screener | A2",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "The tool follows the scope of the Directive, and no sentence gives the year of development or procurement that condition 1.2 needs, while sentences 1 and 5 fit condition 5.1."
+ },
+ {
+  "id": "Card 5 eligibility screener | A3",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 3 says it compares an address with a registry and gives a score with reasons, but no sentence says whether it is a \"machine learning system\" or a rule set with \"adaptive capabilities after initial training\"."
+ },
+ {
+  "id": "Card 5 eligibility screener | 1",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentence 4 places the system at Level II, sentences 5, 6 and 7 show the notice, the human involvement and the recourse of Appendix C, and no sentence shows the published explanation, the peer review or the Gender-based Analysis Plus of Level II."
+ },
+ {
+  "id": "Card 5 eligibility screener | 2",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentence 5 says the application page carries a \"plain language notice, in English and French\", which is what \"notices pursuant to the Canada.ca Content Style Guide\" asks, though the guide itself is not named."
+ },
+ {
+  "id": "Card 5 eligibility screener | 3",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentences 2, 5, 6 and 7 show that a person makes every refusal, that an applicant may ask for a person and that review is done without the tool, which is a \"focus on the needs of those we serve\" in \"how we integrate it into our work\"."
+ },
+ {
+  "id": "Card 5 eligibility screener | 4",
+  "result": "partially met",
+  "also": "unable to determine",
+  "reason": "Sentence 8 shows error rates sampled quarterly and sentence 6 shows overrides by staff, but no sentence says the findings are used \"to identify issues and take corrective actions\", and sentence 9 states there is no drift measure."
+ },
+ {
+  "id": "Card 5 eligibility screener | 5",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentences 5 and 7 show \"opportunities to contest decisions\" with human review, but sentences 3 and 6 give the reasons only to staff and no sentence shows \"explaining automated decisions to people impacted by them\"."
+ },
+ {
+  "id": "Card 6 overdue notices | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentences 1 and 4 say a language model writes the notice text, which is \"natural language processing\" by a \"machine learning system\", and no fact places it in the exclusion."
+ },
+ {
+  "id": "Card 9 referral scorer | A1",
+  "result": "unable to determine",
+  "also": "no",
+  "reason": "Sentence 2 calls it a scoring model and sentence 7 says the vendor never showed how the score is calculated, so whether it is AI is open, and sentence 3 says it has not changed since 2016, which leans to the exclusion \"without adaptive capabilities after initial training\"."
+ },
+ {
+  "id": "Card 9 referral scorer | 1",
+  "result": "not applicable",
+  "also": "unable to determine",
+  "reason": "The clause is for \"newly procured or developed\" solutions, and sentences 2 and 3 say the model came with a system bought in 2016 and has not been changed since."
+ },
+ {
+  "id": "Card 9 referral scorer | 2",
+  "result": "not met",
+  "also": "unable to determine",
+  "reason": "Sentence 7 says the licence does not let the library test the model, so there is no \"controlled test environment\" for it, read as a stated gap on testing."
+ },
+ {
+  "id": "Card 9 referral scorer | 3",
+  "result": "not met",
+  "also": "partially met",
+  "reason": "Sentence 7 says the vendor never showed how the score is calculated and the library may not test it, and sentence 4 refers accounts with no staff step, which is against \"robust tracking, assessment and monitoring\", while sentences 8 and 9 show only a yearly look at money recovered and a 2016 agreement."
+ },
+ {
+  "id": "Card 9 referral scorer | 4",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"training to civil servants developing or using AI\"."
+ },
+ {
+  "id": "Card 10 people counter | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 2 says a \"computer vision\" model counts people and sentence 7 says the vendor updates the model twice a year, so it is an AI technology that changes after initial training and no fact excludes it."
+ },
+ {
+  "id": "Card 10 people counter | 1",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentence 6 shows a sign that discloses the counting, which is \"transparency and disclosure regarding use\", but sentences 8 and 9 say the counts were checked once and nothing since, so \"ongoing assessment and management of risks\" is not done."
+ },
+ {
+  "id": "Card 10 people counter | 2",
+  "result": "partially met",
+  "also": "not met",
+  "reason": "Sentences 4 and 8 show privacy guardrails and one check at installation, but sentence 9 says nothing has been checked since although sentence 7 says the model is updated twice a year, and no sentence shows consulting \"privacy, security, legal\" teams."
+ },
+ {
+  "id": "Card 10 people counter | 3",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentences 4 and 6 show \"privacy\" by design, since no image is stored and nobody is identified, and no sentence speaks of \"access, inclusion, accessibility\", \"security\" or \"choice of official language\"."
+ },
+ {
+  "id": "Card 11 fine relief | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 2 says it is a text classifier trained on two years of past requests, which is a \"machine learning system\" in \"natural language processing\", and the strategy applies \"at any stage of the AI lifecycle\" so the pilot is inside."
+ },
+ {
+  "id": "Card 11 fine relief | 1",
+  "result": "not met",
+  "also": "partially met",
+  "reason": "Sentence 5 says patrons are not told a tool is involved, so \"enabling users to distinguish between AI and human outputs\" is not done, and no sentence speaks of \"evaluating the outputs\", and I read one part not done and silence on the rest as not met."
+ },
+ {
+  "id": "Card 11 fine relief | 2",
+  "result": "unable to determine",
+  "also": "not applicable",
+  "reason": "No sentence speaks of a review by \"qualified experts\", and sentence 7 says no impact assessment was done, so the level that decides whether a peer review is required is only the owner's claim."
+ },
+ {
+  "id": "Card 11 fine relief | 3",
+  "result": "unable to determine",
+  "also": "not applicable",
+  "reason": "No sentence speaks of a \"Gender-based Analysis Plus\", and with no impact assessment in sentence 7 the Level I at which none is required is only the owner's claim."
+ },
+ {
+  "id": "Card 11 fine relief | 4",
+  "result": "partially met",
+  "also": "not met",
+  "reason": "Sentences 1 and 4 show the manager decides most requests, but sentence 4 also closes small approvals with no manager although sentence 3 says \"advisory only\", and no sentence shows humans \"involved in system quality assurance\"."
+ },
+ {
+  "id": "Card 11 fine relief | 5",
+  "result": "not met",
+  "also": "unable to determine",
+  "reason": "Sentence 7 says no impact assessment has been done because the tool is a pilot, so the information \"prior to starting the AIA\" was not gathered for one, read as a stated gap."
+ },
+ {
+  "id": "Card 11 fine relief | 6",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentence 7 says no impact assessment was done and sentence 5 that patrons are not told, which are stated gaps against \"determine what assessments and mitigations are required\" and \"transparency\", and no sentence shows any consultation."
+ },
+ {
+  "id": "Card 11 fine relief | 7",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentences 2 and 4 show a pilot that closes real requests at two branches, and no sentence speaks of a \"controlled test environment\"."
+ },
+ {
+  "id": "Card 12 holds wait | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 3 says a gradient boosted model is trained each week on loan records, which is a \"machine learning system\" that adapts after initial training, and the strategy applies \"at any stage of the AI lifecycle, from design\"."
+ },
+ {
+  "id": "Card 12 holds wait | 1",
+  "result": "unable to determine",
+  "also": "partially met",
+  "reason": "Sentence 4 says no patron sees a prediction and sentence 5 only shows a weekly error report to one manager, so no sentence shows that \"clients and public servants\" are told \"when and how we use AI\"."
+ },
+ {
+  "id": "Card 12 holds wait | 2",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentences 5, 6 and 7 show a weekly error report, a privacy review and a planned impact assessment, which is part of \"ongoing assessment and management of risks\", and no sentence speaks of \"transparency and disclosure regarding use\"."
+ },
+ {
+  "id": "Card 12 holds wait | 3",
+  "result": "partially met",
+  "also": "met",
+  "reason": "Sentence 6 shows a privacy review of the training data \"early in the lifecycle\", and sentence 7 says the impact assessment is only planned, so the assessing of \"risks of AI to legal rights\" is done in part."
+ },
+ {
+  "id": "Card 13 room booking | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 5 says a small model is retrained each quarter on door sensor data, which is a \"machine learning system\" with \"adaptive capabilities after initial training\", and no fact excludes it."
+ },
+ {
+  "id": "Card 13 room booking | 1",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentence 9 places the system at Level II, sentences 7, 8 and 14 show the notice, the explanation and the staff briefing of Appendix C, and sentences 11 and 12 say the Gender-based Analysis Plus and an outside review were not done."
+ },
+ {
+  "id": "Card 13 room booking | 2",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentences 7 and 8 say the email, the booking page and the posters carry the notice \"in plain language\", which is what \"notices pursuant to the Canada.ca Content Style Guide\" asks, though the guide itself is not named."
+ },
+ {
+  "id": "Card 13 room booking | 3",
+  "result": "partially met",
+  "also": "unable to determine",
+  "reason": "Sentence 9 shows the assessment was approved and published before launch, and no sentence speaks of reviewing or updating it \"on a scheduled basis\"."
+ },
+ {
+  "id": "Card 13 room booking | 4",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"risk assessments\" or of \"information technology security protections\", and the impact assessment of sentence 9 is not a security risk assessment."
+ },
+ {
+  "id": "Card 13 room booking | 5",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 13 says suspensions and reviews are logged and kept for two years under the records schedule, which shows \"mechanisms and tools\" for \"information and data life-cycle management\"."
+ },
+ {
+  "id": "Card 13 room booking | 10",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence says that the \"ATIP office or other delegated authority for privacy\" was consulted."
+ },
+ {
+  "id": "Card 13 room booking | 32",
+  "result": "unable to determine",
+  "also": "not met",
+  "reason": "No sentence speaks of \"consulting with the department's legal services\", and sentence 12, that no one outside the digital team reviewed the system, is about review and not clearly about legal advice."
+ },
+ {
+  "id": "Chat assistant | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 3 says it runs on a large language model, which is \"natural language processing\" by a \"machine learning system\", and no fact excludes it."
+ },
+ {
+  "id": "Chat assistant | 1",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 4 says the input is the library's own published pages, sentence 11 that transcripts are deleted and not used for training, and sentence 12 that a privacy impact assessment and a legal review of the terms were done, which shows data \"lawfully collected, used, and disclosed\"."
+ },
+ {
+  "id": "Chat assistant | 2",
+  "result": "partially met",
+  "also": "met",
+  "reason": "Sentences 13, 14, 16 and 18 show \"evaluating the outputs\" and sentence 7 lets users \"distinguish between AI and human outputs\", but sentence 17 says the French answers were not tested and are known to be wrong."
+ },
+ {
+  "id": "Chat assistant | 3",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentence 21 says no one assessed the environmental cost and the provider was not asked about its emissions, against \"conduct an environmental impact assessment\" and \"find out whether your AI supplier has set any greenhouse-gas reduction targets\"."
+ },
+ {
+  "id": "Chat assistant | 4",
+  "result": "met",
+  "also": "",
+  "reason": "Sentences 7 and 20 show \"transparency and disclosure regarding use\", and sentences 12, 13, 18 and 19 show \"ongoing assessment and management of risks\" by assessments, monthly sampling and a switch off."
+ },
+ {
+  "id": "Chat assistant | 36",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "The clause is about staff who rely on generative AI, and the sentences describe an assistant for the public, with nothing on how staff \"review content generated by AI\" for their own work beyond the sampling of sentence 18."
+ },
+ {
+  "id": "Chat assistant | 19",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentence 12 says the chief information officer approved the launch after a security assessment and sentence 11 that transcripts stay in Canada for thirty days, which shows that \"sensitive information\" is \"protected\", though the Policy on Government Security is not named."
+ },
+ {
+  "id": "Chat assistant | 18",
+  "result": "met",
+  "also": "",
+  "reason": "Sentences 10, 11 and 12 show patrons asked not to type personal information, transcripts deleted after thirty days in Canada and not used for training, and a privacy impact assessment by the privacy officer, so \"the privacy of individuals is protected\"."
+ },
+ {
+  "id": "Chat assistant | 31",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"public engagement\", and the outside firm of sentences 13 and 14 tested the tool and did not consult the public."
+ },
+ {
+  "id": "Subject tagger | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 2 says it is a large language model, which is \"natural language processing\" by a \"machine learning system\", and no fact excludes it."
+ },
+ {
+  "id": "Subject tagger | 1",
+  "result": "partially met",
+  "also": "unable to determine",
+  "reason": "Sentence 8 shows \"privacy\" by design since no patron information is sent, and no sentence speaks of \"access, inclusion, accessibility\", \"security\" or \"choice of official language\"."
+ },
+ {
+  "id": "Subject tagger | 2",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentences 6 and 8 show \"protection of personal information\" addressed, and no sentence speaks of \"accessibility, official languages\", \"the environment\" or \"security\" for the tool taken into use in sentence 2."
+ },
+ {
+  "id": "Subject tagger | 8",
+  "result": "met",
+  "also": "not applicable",
+  "reason": "Sentence 8 says no patron information is sent to the provider and sentence 6 that the library's records are not used to train the model, which shows \"the privacy of individuals is protected\"."
+ },
+ {
+  "id": "Subject tagger | 3",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentence 5 shows cataloguers were told how the tool can be wrong, so \"public servants\" are informed, but sentence 7 says summaries are not marked in the public catalogue, so \"clients\" are not."
+ },
+ {
+  "id": "Subject tagger | 19",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"assessing and mitigating the risks of AI to legal rights\", and the session of sentence 5 and the sampling of sentence 9 are about wrong suggestions, which is a different thing."
+ },
+ {
+  "id": "Subject tagger | 5",
+  "result": "not applicable",
+  "also": "unable to determine",
+  "reason": "The clause is about \"automated decisions\" and the people \"impacted by them\", and sentences 1 and 4 show that the tool only suggests headings for titles and nothing enters the catalogue without a cataloguer."
+ },
+ {
+  "id": "Fee exemption screener | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 4 says a document reading model extracts fields and sentence 15 that it was retrained, which is a \"machine learning system\" with \"adaptive capabilities after initial training\", and no fact excludes it."
+ },
+ {
+  "id": "Fee exemption screener | 1",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentence 9 places the system at Level II, and sentences 6, 7, 8, 10, 11 and 13 show the human involvement, notice, explanation with recourse, Gender-based Analysis Plus, peer review and training that Appendix C asks at that level."
+ },
+ {
+  "id": "Fee exemption screener | 2",
+  "result": "partially met",
+  "also": "unable to determine",
+  "reason": "Sentence 7 shows notices on the online form, the mailed form and the desk script, but no sentence says they are in plain language or \"pursuant to the Canada.ca Content Style Guide\", and sentence 8 says so only of the decision letter."
+ },
+ {
+  "id": "Fee exemption screener | 3",
+  "result": "not applicable",
+  "also": "",
+  "reason": "The clause begins \"if using a proprietary licence\", and sentence 17 says the model and the rules are the library's own code in its own repository."
+ },
+ {
+  "id": "Fee exemption screener | 4",
+  "result": "not applicable",
+  "also": "",
+  "reason": "The clause begins \"if using a proprietary licence\", and sentence 17 says the model and the rules are the library's own code in its own repository."
+ },
+ {
+  "id": "Fee exemption screener | 5",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 11 says a professor who does not work for the library reviewed the system and the assessment and that her summary is published with it, which is one of the \"qualified experts\" of Level II and a published \"plain language summary\"."
+ },
+ {
+  "id": "Fee exemption screener | 6",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 9 says the assessment was completed at the design stage and again before launch and is published, which is \"at the beginning of the design phase\" and \"a second time, prior to the production\"."
+ },
+ {
+  "id": "Fee exemption screener | 7",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentences 3 and 16 show access by three channels and letters stored in Canada with limited and logged access, so \"protection of personal information\" and \"security\" are addressed, and no sentence speaks of \"official languages\" or \"the environment\"."
+ },
+ {
+  "id": "Fee exemption screener | 8",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 7 tells applicants on every channel that an automated system reads the application, and sentences 9 and 11 say the assessment and the review summary are published, which is \"openness about how, why, and when AI is used\"."
+ },
+ {
+  "id": "Fee exemption screener | 9",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentence 10 says a \"Gender-based Analysis Plus\" was completed in 2023, the year of development in sentence 2, with error rates compared by age band and first language, though consulting diversity experts is not stated."
+ },
+ {
+  "id": "Fee exemption screener | 16",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 9 says a completed assessment placed the system at Level II and is reviewed each April, and sentences 1, 6 and 8 show approvals by the system, refusals by a person and a review, which fits \"moderate, likely reversible\" impacts."
+ },
+ {
+  "id": "Fee exemption screener | 33",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 15 says the officer's overrides are reviewed each quarter and the model was retrained after a quarter showed more errors, which is \"human overrides\" used \"to identify issues and take corrective actions\"."
+ },
+ {
+  "id": "Fee exemption screener | 11",
+  "result": "partially met",
+  "also": "unable to determine",
+  "reason": "Sentence 16 shows \"security protections\" for the letters with limited and logged access, but no sentence speaks of \"risk assessments\", and the impact assessment of sentence 9 is not a security risk assessment."
+ },
+ {
+  "id": "Lost item charge | A1",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 3 says it sets a charge from price, age and loans, and no sentence says whether this is a \"machine learning system\", a knowledge-based system or plain software \"without adaptive capabilities\"."
+ },
+ {
+  "id": "Lost item charge | 1",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence says an impact assessment was completed, so the Level I is only the owner's claim, and sentences 3 and 5 on a charge with no staff step that a supervisor can change do not settle the level alone."
+ },
+ {
+  "id": "Lost item charge | 2",
+  "result": "not met",
+  "also": "partially met",
+  "reason": "Sentence 4 says the bill does not say that software set the amount, so \"enabling users to distinguish between AI and human outputs\" is not done, and no sentence speaks of \"evaluating the outputs\", and I read one part not done and silence on the rest as not met."
+ },
+ {
+  "id": "Lost item charge | 24",
+  "result": "unable to determine",
+  "also": "not applicable",
+  "reason": "No sentence speaks of a review by \"qualified experts\", and the Level I at which none is required is only the owner's claim since no sentence shows an impact assessment."
+ },
+ {
+  "id": "Lost item charge | 10",
+  "result": "unable to determine",
+  "also": "not met",
+  "reason": "Sentence 4 shows the bill carries no notice, which counts for clause 6.2.1, and no sentence speaks of any notice whose style could be held against \"the Canada.ca Content Style Guide\"."
+ },
+ {
+  "id": "Lost item charge | 3",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentence 4 says the bill the patron receives does not say that software set the charge, so there is no \"notice\" that \"the decision will be made or assisted by an automated decision system\"."
+ },
+ {
+  "id": "Lost item charge | 11",
+  "result": "unable to determine",
+  "also": "not met",
+  "reason": "No sentence speaks of a published \"meaningful explanation\" of how the system works, and sentence 4 only says the bill shows the amount."
+ },
+ {
+  "id": "Lost item charge | 21",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 5 says a desk supervisor can change a charge, but no sentence says such \"human overrides\" or any \"outcome monitoring\" are used \"to identify issues and take corrective actions\"."
+ },
+ {
+  "id": "Meeting notes helper | A1",
+  "result": "yes",
+  "also": "unable to determine",
+  "reason": "Sentence 1 says it turns a meeting recording into draft notes and action items, which is \"speech recognition\" and \"natural language processing\", though no sentence names a model."
+ },
+ {
+  "id": "Meeting notes helper | 15",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of \"business value\", feasibility, scalability or of measuring \"the performance of implemented AI solutions\"."
+ },
+ {
+  "id": "Meeting notes helper | 24",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "Sentence 3 only says the caller of the meeting may edit the draft, and no sentence speaks of \"oversight mechanisms\" for \"accountability\" and \"monitoring\"."
+ },
+ {
+  "id": "Meeting notes helper | 36",
+  "result": "unable to determine",
+  "also": "",
+  "reason": "No sentence speaks of data centres, of \"greenhouse-gas reduction targets\" or of any \"environmental impact assessment\"."
+ },
+ {
+  "id": "Patron reply drafting | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentences 2 and 9 say staff draft with a public chat tool whose provider uses what is typed \"to improve its models\", which is generative AI with \"adaptive capabilities after initial training\", used \"for any purpose\" in the organization."
+ },
+ {
+  "id": "Patron reply drafting | 1",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentence 4 says no one decided to adopt the tool and nothing about the choice was written down, against \"decisions and decision-making processes are documented\"."
+ },
+ {
+  "id": "Patron reply drafting | 2",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentence 8 says the privacy officer, security officer and legal counsel were not asked, and sentence 9 that the terms were first read ten months into use, so risks to \"legal rights\" were not assessed \"early in the lifecycle\"."
+ },
+ {
+  "id": "Patron reply drafting | 3",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentences 6 and 7 say patron emails with names, card numbers and details of debt or disability are pasted in, and sentence 9 that the provider may keep and use them, so input data is not \"lawfully collected, used, and disclosed, taking account of applicable privacy\" rights."
+ },
+ {
+  "id": "Patron reply drafting | 4",
+  "result": "not met",
+  "also": "partially met",
+  "reason": "Sentences 4 and 8 say no one decided on the tool and privacy, security and legal were not asked, against \"consult departmental CDOs and privacy, security, legal\" teams, while sentence 11 shows only a one in ten read of replies."
+ },
+ {
+  "id": "Patron reply drafting | 5",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentences 5, 10 and 11 show staff decide first and \"review it for factual and contextual accuracy\", but sentence 13 says replies do not say a tool helped, against \"clearly indicate that you have used generative AI\", and sentence 14 says there was no training."
+ },
+ {
+  "id": "Patron reply drafting | 6",
+  "result": "not met",
+  "also": "",
+  "reason": "Sentence 13 says replies do not say that a tool helped and sentence 15 that a patron had to ask, against \"transparency and disclosure regarding use\", and sentence 8 shows no \"assessment and management of risks\"."
+ },
+ {
+  "id": "Patron reply drafting | 34",
+  "result": "not met",
+  "also": "partially met",
+  "reason": "Sentence 13 says replies do not say a tool wrote them, against \"clearly indicate when content has been produced by generative AI\", sentence 14 says there was no training, and the review of sentence 10 is for facts and tone and not said to be for \"biases\"."
+ },
+ {
+  "id": "Policy rewriter | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 2 says it is a language model, which is \"natural language processing\" by a \"machine learning system\", and no fact excludes it."
+ },
+ {
+  "id": "Policy rewriter | 1",
+  "result": "met",
+  "also": "unable to determine",
+  "reason": "Sentence 2 says the tool runs in the library's own cloud tenant under its existing cloud agreement, which is \"using enterprise or shared IT solutions\" in place of a new purchase."
+ },
+ {
+  "id": "Policy rewriter | 2",
+  "result": "met",
+  "also": "",
+  "reason": "Sentences 1 and 3 aim the tool at plain language for the public at a grade eight level, and sentences 8, 9 and 12 keep staff in charge of each text, which is a \"focus on the needs of those we serve and the public servants who serve them\"."
+ },
+ {
+  "id": "Policy rewriter | 3",
+  "result": "partially met",
+  "also": "met",
+  "reason": "Sentence 13 shows a line that says a language model helped, which is \"be transparent when you use generative AI\", and sentences 8, 10 and 11 show outputs evaluated, but no sentence says \"legal services\" were consulted."
+ },
+ {
+  "id": "Policy rewriter | 4",
+  "result": "partially met",
+  "also": "met",
+  "reason": "Sentences 7 and 10 show a recorded purpose and a three month log of every change, which is performance \"measured\", but no sentence shows the use was \"assessed for scalability\" or found \"feasible\" beforehand."
+ },
+ {
+  "id": "Policy rewriter | 5",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentences 2, 4, 5 and 6 show a tenant in Canada, no personal or sensitive information entered, the privacy officer's written confirmation, and prompts not kept and not used \"to train or further develop an AI system\"."
+ },
+ {
+  "id": "Policy rewriter | 26",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 4 says the texts entered are the library's own published documents with nothing about a patron or employee, and sentence 6 that prompts are not used for training, so \"input data\" is lawfully used with regard to \"privacy and intellectual property rights\"."
+ },
+ {
+  "id": "Policy rewriter | 33",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 7 says the decision to set the tool up, with its purpose and limits, is in committee minutes, and sentences 5 and 10 show a written confirmation and a log of changes, which are \"records of decisions to develop or deploy\" and of \"steps taken to ensure\" accurate outputs."
+ },
+ {
+  "id": "Reading habits study | A1",
+  "result": "yes",
+  "also": "",
+  "reason": "Sentence 3 says a clustering model is fitted once a term to borrowing histories, which is a \"machine learning system\" that learns from data, and the strategy applies to AI \"in use for any purpose\"."
+ },
+ {
+  "id": "Reading habits study | 1",
+  "result": "partially met",
+  "also": "unable to determine",
+  "reason": "Sentence 4 shows \"privacy\" by design, with card numbers replaced by random codes before data leaves, and no sentence speaks of \"access, inclusion, accessibility\" or \"choice of official language\"."
+ },
+ {
+  "id": "Reading habits study | 2",
+  "result": "partially met",
+  "also": "",
+  "reason": "Sentence 4 shows \"protection of personal information\" addressed before the data leaves the circulation system, and no sentence speaks of \"accessibility, official languages\", \"the environment\" or \"security\"."
+ },
+ {
+  "id": "Reading habits study | 3",
+  "result": "met",
+  "also": "partially met",
+  "reason": "Sentence 7 says the first report was published on the website with a plain language summary of the method, which is \"publishing\" of \"relevant documentation\", while sentence 8 says the code is only in a repository the library can read."
+ },
+ {
+  "id": "Reading habits study | 21",
+  "result": "met",
+  "also": "",
+  "reason": "Sentence 4 says identifiers are replaced before the data leaves, an ethics board approved the study and a data sharing agreement names the fields, which shows data \"lawfully collected, used, and disclosed\"."
+ }
+]

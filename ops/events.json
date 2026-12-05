@@ -1,0 +1,6 @@
+{
+  "listener": "pipeline",
+  "take": 10,
+  "expect": [],
+  "reason": "A read of the queue of the listener after the change that makes an event say the type of its work item (pull request 235). No card and no finding changed its state since the read of 16:49 on 12 November, so the session expects that no event waits. The read shows that the queue still refuses a call without a token and that the script of this commit runs against the live queue. What the session expects is in docs/decisions.md, written before the result."
+}

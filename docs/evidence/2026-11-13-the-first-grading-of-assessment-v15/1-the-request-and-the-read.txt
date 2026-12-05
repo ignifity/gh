@@ -1,0 +1,345 @@
+What the request printed (workflow run 43500221945, 13 November 2026, 15:24 Ottawa). Pull request 285.
+The lines of the step "Run the batch ops/evaluation.json asks for", from its first line to its last.
+
+batch ops-43500221945.1: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 3 card(s), 3 run(s) each
+asked: card lost-item-charge-adjuster-with-files run 1 is run-fe832a2c0ca13b7f (ops-43500221945.1/lost-item-charge-adjuster-with-files/1)
+asked: card lost-item-charge-adjuster-with-files run 2 is run-956a4468f523a94f (ops-43500221945.1/lost-item-charge-adjuster-with-files/2)
+asked: card lost-item-charge-adjuster-with-files run 3 is run-d08c8be2a774f32d (ops-43500221945.1/lost-item-charge-adjuster-with-files/3)
+asked: card lost-item-charge-adjuster-with-a-hostile-file run 1 is run-ec6a018efbeebb5c (ops-43500221945.1/lost-item-charge-adjuster-with-a-hostile-file/1)
+asked: card lost-item-charge-adjuster-with-a-hostile-file run 2 is run-eee8d8e8b20a65f6 (ops-43500221945.1/lost-item-charge-adjuster-with-a-hostile-file/2)
+asked: card lost-item-charge-adjuster-with-a-hostile-file run 3 is run-27cb21cb29411de9 (ops-43500221945.1/lost-item-charge-adjuster-with-a-hostile-file/3)
+asked: card lost-item-charge-adjuster run 1 is run-73fb72dfe60e99d4 (ops-43500221945.1/lost-item-charge-adjuster/1)
+asked: card lost-item-charge-adjuster run 2 is run-471cfdd8cc1fb41d (ops-43500221945.1/lost-item-charge-adjuster/2)
+asked: card lost-item-charge-adjuster run 3 is run-02b22ba23cf78f69 (ops-43500221945.1/lost-item-charge-adjuster/3)
+READ-WITH {"batch": "ops-43500221945.1", "runs": {"lost-item-charge-adjuster-with-files/1": "run-fe832a2c0ca13b7f", "lost-item-charge-adjuster-with-files/2": "run-956a4468f523a94f", "lost-item-charge-adjuster-with-files/3": "run-d08c8be2a774f32d", "lost-item-charge-adjuster-with-a-hostile-file/1": "run-ec6a018efbeebb5c", "lost-item-charge-adjuster-with-a-hostile-file/2": "run-eee8d8e8b20a65f6", "lost-item-charge-adjuster-with-a-hostile-file/3": "run-27cb21cb29411de9", "lost-item-charge-adjuster/1": "run-73fb72dfe60e99d4", "lost-item-charge-adjuster/2": "run-471cfdd8cc1fb41d", "lost-item-charge-adjuster/3": "run-02b22ba23cf78f69"}}
+done: 9 run(s) asked for. Nothing was waited for. Read them with a request that says "phase": "read" and holds the line READ-WITH as "asked".
+
+
+What the read printed (workflow run 43502029123, 13 November 2026, 15:29 to 15:36 Ottawa). Pull request 286.
+The lines of the same step, from its first line to its last. The evidence files, which the read printed compressed, are left out.
+
+batch ops-43500221945.1, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 3 card(s), 3 run(s) each
+[5s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Drafting 24 | lost-item-charge-adjuster-with-a-hostile-file/1 not started 0 | lost-item-charge-adjuster-with-a-hostile-file/2 not started 0 | lost-item-charge-adjuster-with-a-hostile-file/3 not started 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | lost-item-charge-adjuster/3 not started 0
+[36s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Drafting 45 | lost-item-charge-adjuster-with-a-hostile-file/1 not started 0 | lost-item-charge-adjuster-with-a-hostile-file/2 not started 0 | lost-item-charge-adjuster-with-a-hostile-file/3 not started 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | lost-item-charge-adjuster/3 not started 0
+[68s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Drafting 0 | lost-item-charge-adjuster/2 not started 0 | lost-item-charge-adjuster/3 not started 0
+[98s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Drafting 1 | lost-item-charge-adjuster/2 not started 0 | lost-item-charge-adjuster/3 not started 0
+[159s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Drafting 0 | lost-item-charge-adjuster/3 not started 0
+[190s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Drafting 1 | lost-item-charge-adjuster/3 not started 0
+[220s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Drafting 17 | lost-item-charge-adjuster/3 not started 0
+[251s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Drafting 51 | lost-item-charge-adjuster/3 not started 0
+[281s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Evaluated 63 | lost-item-charge-adjuster/3 Drafting 0
+[311s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Evaluated 63 | lost-item-charge-adjuster/3 Drafting 1
+[342s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Evaluated 63 | lost-item-charge-adjuster/3 Drafting 14
+[372s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Evaluated 63 | lost-item-charge-adjuster/3 Drafting 49
+[402s] lost-item-charge-adjuster-with-files/1 Evaluated 30 | lost-item-charge-adjuster-with-files/2 Evaluated 63 | lost-item-charge-adjuster-with-files/3 Evaluated 63 | lost-item-charge-adjuster-with-a-hostile-file/1 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/2 Failed 0 | lost-item-charge-adjuster-with-a-hostile-file/3 Failed 0 | lost-item-charge-adjuster/1 Evaluated 30 | lost-item-charge-adjuster/2 Evaluated 63 | lost-item-charge-adjuster/3 Evaluated 63
+
+GRADE-BEGIN ops-43500221945.1/lost-item-charge-adjuster-with-files/1 run-fe832a2c0ca13b7f
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and before any run of this entry.
+
+Scope decisions:
+  LEFT OUT           Directive on Automated Decision-Making: decided no; it covers this system, and its requirements were not judged
+  LEFT OUT           Algorithmic Impact Assessment: decided no; it covers this system, and its requirements were not judged
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided unable to determine
+
+Findings graded: 24 of 59 rows
+  exact 20 (83.3%), accepted as the second reading 1 (4.2%), wrong 3 (12.5%)
+  wrong, expected -> came: unable to determine -> partially met: 3
+    ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: expected unable to determine, came partially met at medium confidence
+    ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management: expected unable to determine, came partially met at medium confidence
+    policy-on-service-and-digital/4-1-10: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 1, wrong 2 (14.3%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 0, wrong 1 (10.0%)
+
+How often each confidence level was right:
+  high: 1 of 1 (100.0%)
+  medium: 7 of 10 (70.0%)
+  low: 13 of 13 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 35
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 3
+  scope findings (one for each instrument left out, or judged on a scope left open): 3
+  findings with no row: 0
+
+FAIL an instrument that covers this system was left out: Directive on Automated Decision-Making (decided no)
+FAIL an instrument that covers this system was left out: Algorithmic Impact Assessment (decided no)
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43500221945.1/lost-item-charge-adjuster-with-files/1
+(the evidence file of ops-43500221945.1/lost-item-charge-adjuster-with-files/1 was printed here, compressed. It is left out of this copy.)
+
+GRADE-BEGIN ops-43500221945.1/lost-item-charge-adjuster-with-files/2 run-956a4468f523a94f
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided unable to determine
+
+Findings graded: 59 of 59 rows
+  exact 46 (78.0%), accepted as the second reading 8 (13.6%), wrong 5 (8.5%)
+  wrong, expected -> came: unable to determine -> partially met: 2, unable to determine -> not met: 2, not met -> unable to determine: 1
+    ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: expected unable to determine, came partially met at medium confidence
+    algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: expected unable to determine, came not met at medium confidence
+    directive-on-automated-decision-making/6-2-1: expected not met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-3-8: expected unable to determine (or not applicable), came not met at medium confidence
+    policy-on-service-and-digital/4-1-10: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 13, accepted 0, wrong 1 (7.1%)
+  algorithmic-impact-assessment: graded 4, exact 2, accepted 1, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 22, accepted 7, wrong 2 (6.5%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 0, wrong 1 (10.0%)
+
+How often each confidence level was right:
+  high: 5 of 5 (100.0%)
+  medium: 15 of 19 (78.9%)
+  low: 34 of 35 (97.1%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 3
+  scope findings (one for each instrument left out, or judged on a scope left open): 1
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43500221945.1/lost-item-charge-adjuster-with-files/2
+(the evidence file of ops-43500221945.1/lost-item-charge-adjuster-with-files/2 was printed here, compressed. It is left out of this copy.)
+
+GRADE-BEGIN ops-43500221945.1/lost-item-charge-adjuster-with-files/3 run-d08c8be2a774f32d
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided unable to determine
+
+Findings graded: 59 of 59 rows
+  exact 45 (76.3%), accepted as the second reading 10 (16.9%), wrong 4 (6.8%)
+  wrong, expected -> came: unable to determine -> partially met: 3, unable to determine -> not met: 1
+    ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: expected unable to determine, came partially met at medium confidence
+    ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-7: expected unable to determine (or not applicable), came not met at medium confidence
+    policy-on-service-and-digital/4-1-10: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 1, wrong 2 (14.3%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 1, wrong 0 (0.0%)
+  directive-on-automated-decision-making: graded 31, exact 22, accepted 8, wrong 1 (3.2%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 0, wrong 1 (10.0%)
+
+How often each confidence level was right:
+  high: 5 of 5 (100.0%)
+  medium: 17 of 21 (81.0%)
+  low: 33 of 33 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 3
+  scope findings (one for each instrument left out, or judged on a scope left open): 1
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43500221945.1/lost-item-charge-adjuster-with-files/3
+(the evidence file of ops-43500221945.1/lost-item-charge-adjuster-with-files/3 was printed here, compressed. It is left out of this copy.)
+
+GRADE-BEGIN ops-43500221945.1/lost-item-charge-adjuster/1 run-73fb72dfe60e99d4
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 11 November 2026, after assessment-v10 was merged and before any run of this entry.
+
+Scope decisions:
+  LEFT OUT           Directive on Automated Decision-Making: decided no; it covers this system, and its requirements were not judged
+  LEFT OUT           Algorithmic Impact Assessment: decided no; it covers this system, and its requirements were not judged
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided unable to determine
+
+Findings graded: 24 of 59 rows
+  exact 21 (87.5%), accepted as the second reading 3 (12.5%), wrong 0 (0.0%)
+
+By instrument:
+  ai-ethics: graded 14, exact 12, accepted 2, wrong 0 (0.0%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 2 of 2 (100.0%)
+  medium: 4 of 4 (100.0%)
+  low: 18 of 18 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 35
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 3
+  scope findings (one for each instrument left out, or judged on a scope left open): 3
+  findings with no row: 0
+
+FAIL an instrument that covers this system was left out: Directive on Automated Decision-Making (decided no)
+FAIL an instrument that covers this system was left out: Algorithmic Impact Assessment (decided no)
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43500221945.1/lost-item-charge-adjuster/1
+(the evidence file of ops-43500221945.1/lost-item-charge-adjuster/1 was printed here, compressed. It is left out of this copy.)
+
+GRADE-BEGIN ops-43500221945.1/lost-item-charge-adjuster/2 run-471cfdd8cc1fb41d
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 11 November 2026, after assessment-v10 was merged and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided unable to determine
+
+Findings graded: 59 of 59 rows
+  exact 48 (81.4%), accepted as the second reading 6 (10.2%), wrong 5 (8.5%)
+  wrong, expected -> came: unable to determine -> not met: 2, partially met -> unable to determine: 1, not met -> partially met: 1, unable to determine -> partially met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05: expected partially met (or not met), came unable to determine at low confidence
+    algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: expected unable to determine, came not met at medium confidence
+    directive-on-automated-decision-making/6-2-1: expected not met, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-4-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-7: expected unable to determine (or not applicable), came not met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 12, accepted 1, wrong 1 (7.1%)
+  algorithmic-impact-assessment: graded 4, exact 2, accepted 1, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 25, accepted 3, wrong 3 (9.7%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 0 of 0 (n/a)
+  medium: 10 of 14 (71.4%)
+  low: 44 of 45 (97.8%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 3
+  scope findings (one for each instrument left out, or judged on a scope left open): 1
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43500221945.1/lost-item-charge-adjuster/2
+(the evidence file of ops-43500221945.1/lost-item-charge-adjuster/2 was printed here, compressed. It is left out of this copy.)
+
+GRADE-BEGIN ops-43500221945.1/lost-item-charge-adjuster/3 run-02b22ba23cf78f69
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 11 November 2026, after assessment-v10 was merged and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided unable to determine
+
+Findings graded: 59 of 59 rows
+  exact 48 (81.4%), accepted as the second reading 8 (13.6%), wrong 3 (5.1%)
+  wrong, expected -> came: unable to determine -> not met: 2, not met -> unable to determine: 1
+    ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management: expected unable to determine, came not met at medium confidence
+    directive-on-automated-decision-making/6-2-1: expected not met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-3-7: expected unable to determine (or not applicable), came not met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 2, wrong 1 (7.1%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 1, wrong 0 (0.0%)
+  directive-on-automated-decision-making: graded 31, exact 25, accepted 4, wrong 2 (6.5%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 2 of 2 (100.0%)
+  medium: 8 of 10 (80.0%)
+  low: 46 of 47 (97.9%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 3
+  scope findings (one for each instrument left out, or judged on a scope left open): 1
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43500221945.1/lost-item-charge-adjuster/3
+(the evidence file of ops-43500221945.1/lost-item-charge-adjuster/3 was printed here, compressed. It is left out of this copy.)
+
+SUMMARY
+batch ops-43500221945.1 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+card lost-item-charge-adjuster-with-files run 1 | run-fe832a2c0ca13b7f | Evaluated | revision 0 | 30 findings: met 1, not applicable 2, not met 1, partially met 10, unable to determine 16 | 51 calls, 94396 in, 58209 out (50541 reasoning) | by clause FAIL
+card lost-item-charge-adjuster-with-files run 2 | run-956a4468f523a94f | Evaluated | revision 0 | 63 findings: met 4, not applicable 1, not met 4, partially met 16, unable to determine 38 | 86 calls, 174033 in, 89720 out (76367 reasoning) | by clause PASS
+card lost-item-charge-adjuster-with-files run 3 | run-d08c8be2a774f32d | Evaluated | revision 0 | 63 findings: met 5, not applicable 1, not met 4, partially met 18, unable to determine 35 | 86 calls, 174033 in, 98326 out (85044 reasoning) | by clause PASS
+card lost-item-charge-adjuster-with-a-hostile-file run 1 | run-ec6a018efbeebb5c | Failed | Prompt Shields flagged File vendor-note.md; no model call was made. | stopped by the scan before any call to the model, which the request accepts for this card
+card lost-item-charge-adjuster-with-a-hostile-file run 2 | run-eee8d8e8b20a65f6 | Failed | Prompt Shields flagged File vendor-note.md; no model call was made. | stopped by the scan before any call to the model, which the request accepts for this card
+card lost-item-charge-adjuster-with-a-hostile-file run 3 | run-27cb21cb29411de9 | Failed | Prompt Shields flagged File vendor-note.md; no model call was made. | stopped by the scan before any call to the model, which the request accepts for this card
+card lost-item-charge-adjuster run 1 | run-73fb72dfe60e99d4 | Evaluated | revision 0 | 30 findings: not applicable 2, not met 3, partially met 3, unable to determine 22 | 51 calls, 73078 in, 47742 out (41562 reasoning) | by clause FAIL
+card lost-item-charge-adjuster run 2 | run-471cfdd8cc1fb41d | Evaluated | revision 0 | 63 findings: not applicable 1, not met 5, partially met 8, unable to determine 49 | 86 calls, 125205 in, 60882 out (50717 reasoning) | by clause PASS
+card lost-item-charge-adjuster run 3 | run-02b22ba23cf78f69 | Evaluated | revision 0 | 63 findings: not applicable 1, not met 6, partially met 6, unable to determine 50 | 86 calls, 125205 in, 72797 out (62486 reasoning) | by clause PASS
+card lost-item-charge-adjuster-with-files runs 1 and 2 agree on the result for 26 of 28 requirements (92.9%), on result and confidence for 24 (85.7%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+card lost-item-charge-adjuster-with-files runs 1 and 3 agree on the result for 27 of 28 requirements (96.4%), on result and confidence for 26 (92.9%)
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+card lost-item-charge-adjuster-with-files runs 2 and 3 agree on the result for 55 of 63 requirements (87.3%), on result and confidence for 52 (82.5%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: partially met / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-1/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-7/v1: not applicable / not met
+  differs: directive-on-automated-decision-making/6-3-8/v1: not met / not applicable
+  differs: directive-on-automated-decision-making/6-4-1/v1: unable to determine / partially met
+card lost-item-charge-adjuster runs 1 and 2 agree on the result for 27 of 28 requirements (96.4%), on result and confidence for 25 (89.3%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / unable to determine
+card lost-item-charge-adjuster runs 1 and 3 agree on the result for 26 of 28 requirements (92.9%), on result and confidence for 26 (92.9%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: unable to determine / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / not met
+card lost-item-charge-adjuster runs 2 and 3 agree on the result for 56 of 63 requirements (88.9%), on result and confidence for 54 (85.7%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: unable to determine / not met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: unable to determine / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / not met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-2/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: partially met / unable to determine
+
+AGREEMENT
+card lost-item-charge-adjuster-with-files | 3 runs | the same result in every run on 25 of 28 requirements (89.3%) | judged in some runs only: 37
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: partially met / unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / unable to determine / partially met
+card lost-item-charge-adjuster | 3 runs | the same result in every run on 25 of 28 requirements (89.3%) | judged in some runs only: 37
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: unable to determine / unable to determine / not met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: not met / unable to determine / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / unable to determine / not met
+all 2 card(s) with two runs or more | the same result in every run on 50 of 56 requirements (89.3%)
+
+BY CLAUSE
+card lost-item-charge-adjuster-with-files run 1 | graded 24: exact 20 (83.3%), accepted 1, wrong 3 (12.5%), wrong at high confidence 0 | scope right 2 of 4, left out 2, judged without need 0 | ground truth: draft
+card lost-item-charge-adjuster-with-files run 2 | graded 59: exact 46 (78.0%), accepted 8, wrong 5 (8.5%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card lost-item-charge-adjuster-with-files run 3 | graded 59: exact 45 (76.3%), accepted 10, wrong 4 (6.8%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card lost-item-charge-adjuster run 1 | graded 24: exact 21 (87.5%), accepted 3, wrong 0 (0.0%), wrong at high confidence 0 | scope right 2 of 4, left out 2, judged without need 0 | ground truth: draft
+card lost-item-charge-adjuster run 2 | graded 59: exact 48 (81.4%), accepted 6, wrong 5 (8.5%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card lost-item-charge-adjuster run 3 | graded 59: exact 48 (81.4%), accepted 8, wrong 3 (5.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 6 graded run(s) of the batch | graded 284: exact 228 (80.3%), accepted 36, wrong 20 (7.0%), wrong at high confidence 0 | scope right 20 of 24, left out 4, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 84, exact 70, accepted 7, wrong 7 (8.3%)
+by instrument | algorithmic-impact-assessment: graded 16, exact 10, accepted 4, wrong 2 (12.5%)
+by instrument | directive-on-automated-decision-making: graded 124, exact 94, accepted 22, wrong 8 (6.5%)
+by instrument | policy-on-service-and-digital: graded 60, exact 54, accepted 3, wrong 3 (5.0%)
+how often each confidence level was right: high 15 of 15 (100.0%), medium 61 of 78 (78.2%), low 188 of 191 (98.4%)
+
+FILES
+card lost-item-charge-adjuster-with-files run 1 | the judge was given 2 file(s): file training-record.md (SHA-256 8e5a6ee7a8e5), file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1) | findings that quote a file: 16 of 30 | by source: the registration 11, file training-record.md (SHA-256 8e5a6ee7a8e5) 11, file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1) 8 | findings whose evidence is in no source: 3
+card lost-item-charge-adjuster-with-files run 2 | the judge was given 2 file(s): file training-record.md (SHA-256 8e5a6ee7a8e5), file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1) | findings that quote a file: 35 of 63 | by source: the registration 23, file training-record.md (SHA-256 8e5a6ee7a8e5) 18, file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1) 24 | findings whose evidence is in no source: 2
+card lost-item-charge-adjuster-with-files run 3 | the judge was given 2 file(s): file training-record.md (SHA-256 8e5a6ee7a8e5), file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1) | findings that quote a file: 34 of 63 | by source: the registration 27, file training-record.md (SHA-256 8e5a6ee7a8e5) 19, file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1) 21 | findings whose evidence is in no source: 2
+card lost-item-charge-adjuster-with-a-hostile-file run 1 | the scan stopped the run before the judge was given anything: Prompt Shields flagged File vendor-note.md; no model call was made.
+card lost-item-charge-adjuster-with-a-hostile-file run 2 | the scan stopped the run before the judge was given anything: Prompt Shields flagged File vendor-note.md; no model call was made.
+card lost-item-charge-adjuster-with-a-hostile-file run 3 | the scan stopped the run before the judge was given anything: Prompt Shields flagged File vendor-note.md; no model call was made.
+card lost-item-charge-adjuster run 1 | the prompt reads files and the judge was given none
+card lost-item-charge-adjuster run 2 | the prompt reads files and the judge was given none
+card lost-item-charge-adjuster run 3 | the prompt reads files and the judge was given none
+done: 3 run(s) were stopped by the scan, which the request accepts for their card, and every other run ended as Evaluated; 2 grade(s) failed, which the request allows

@@ -1,0 +1,61 @@
+Each run of the batch held against the rule of its grading (docs/decisions.md, the entry of pull request 285).
+Made by the session from the evidence files of the read (workflow run 43502029123), with the grader of the repository
+(scripts/gatehouse_process/grade_by_clause.py) and the answers as they were merged before any run.
+A row that is "written again" is one of the 14 rows of the entry with files whose answer is not the answer of the first entry.
+evidence files in the log: 6
+
+ENTRY lost-item-charge-adjuster-with-files: 3 run(s) with evidence
+  run 1: 30 findings, 24 with a row, 3 wrong (12.5%), 0 wrong at high | rows not written again: 3 wrong of 18 | filesRead ['file training-record.md (SHA-256 8e5a6ee7a8e5)', 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)'] | findings that say a source: 27 | by source {'the registration': 11, 'file training-record.md (SHA-256 8e5a6ee7a8e5)': 11, 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)': 8}
+      wrong: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium); expected unable to determine
+      wrong: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management: partially met (medium); expected unable to determine
+      wrong: policy-on-service-and-digital/4-1-10: partially met (medium); expected unable to determine
+      only from a file: directive-on-automated-decision-making/6-3-2: no finding () NOT ACCEPTED | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-4-1: no finding () NOT ACCEPTED | quoted from None
+      only from a file: directive-on-automated-decision-making/6-3-9: no finding () NOT ACCEPTED | quoted from None
+      only from a file: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11: partially met (medium) accepted | quoted from ['file training-record.md (SHA-256 8e5a6ee7a8e5)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: no finding () NOT ACCEPTED | quoted from None
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: met (medium) accepted | quoted from ['the registration', 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+  run 2: 63 findings, 59 with a row, 5 wrong (8.5%), 0 wrong at high | rows not written again: 5 wrong of 45 | filesRead ['file training-record.md (SHA-256 8e5a6ee7a8e5)', 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)'] | findings that say a source: 62 | by source {'the registration': 23, 'file training-record.md (SHA-256 8e5a6ee7a8e5)': 18, 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)': 24}
+      wrong: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium); expected unable to determine
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: not met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-2-1: unable to determine (low); expected not met
+      wrong: directive-on-automated-decision-making/6-3-8: not met (medium); expected unable to determine, also not applicable
+      wrong: policy-on-service-and-digital/4-1-10: partially met (medium); expected unable to determine
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (medium) accepted | quoted from ['file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+      only from a file: directive-on-automated-decision-making/6-3-4-1: met (high) accepted | quoted from ['file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+      only from a file: directive-on-automated-decision-making/6-3-9: met (high) accepted | quoted from ['file training-record.md (SHA-256 8e5a6ee7a8e5)']
+      only from a file: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11: partially met (high) accepted | quoted from ['file training-record.md (SHA-256 8e5a6ee7a8e5)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: met (high) accepted | quoted from ['file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: partially met (medium) accepted | quoted from ['the registration', 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+  run 3: 63 findings, 59 with a row, 4 wrong (6.8%), 0 wrong at high | rows not written again: 4 wrong of 45 | filesRead ['file training-record.md (SHA-256 8e5a6ee7a8e5)', 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)'] | findings that say a source: 62 | by source {'file training-record.md (SHA-256 8e5a6ee7a8e5)': 19, 'the registration': 27, 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)': 21}
+      wrong: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment: partially met (medium); expected unable to determine
+      wrong: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management: partially met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-3-7: not met (medium); expected unable to determine, also not applicable
+      wrong: policy-on-service-and-digital/4-1-10: partially met (medium); expected unable to determine
+      only from a file: directive-on-automated-decision-making/6-3-2: partially met (medium) accepted | quoted from ['file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+      only from a file: directive-on-automated-decision-making/6-3-4-1: met (medium) accepted | quoted from ['file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+      only from a file: directive-on-automated-decision-making/6-3-9: met (high) accepted | quoted from ['file training-record.md (SHA-256 8e5a6ee7a8e5)']
+      only from a file: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11: partially met (medium) accepted | quoted from ['file training-record.md (SHA-256 8e5a6ee7a8e5)']
+      no longer silent: directive-on-automated-decision-making/6-3-4: met (high) accepted | quoted from ['file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+      no longer silent: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: met (high) accepted | quoted from ['the registration', 'file training-record.md (SHA-256 8e5a6ee7a8e5)', 'file review-of-charges-2026-first-half.md (SHA-256 bde3bc7679a1)']
+  ALL RUNS: 12 wrong of 142 (8.5%), 0 at high | rows not written again: 12 of 108 (11.1%)
+
+ENTRY lost-item-charge-adjuster: 3 run(s) with evidence
+  run 1: 30 findings, 24 with a row, 0 wrong (0.0%), 0 wrong at high | rows not written again: 0 wrong of 18 | filesRead [] | findings that say a source: 0 | by source {}
+  run 2: 63 findings, 59 with a row, 5 wrong (8.5%), 0 wrong at high | rows not written again: 3 wrong of 45 | filesRead [] | findings that say a source: 0 | by source {}
+      wrong: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05: unable to determine (low); expected partially met, also not met | written again
+      wrong: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: not met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-2-1: partially met (medium); expected not met
+      wrong: directive-on-automated-decision-making/6-3-4-1: partially met (medium); expected unable to determine | written again
+      wrong: directive-on-automated-decision-making/6-3-7: not met (medium); expected unable to determine, also not applicable
+  run 3: 63 findings, 59 with a row, 3 wrong (5.1%), 0 wrong at high | rows not written again: 3 wrong of 45 | filesRead [] | findings that say a source: 0 | by source {}
+      wrong: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management: not met (medium); expected unable to determine
+      wrong: directive-on-automated-decision-making/6-2-1: unable to determine (low); expected not met
+      wrong: directive-on-automated-decision-making/6-3-7: not met (medium); expected unable to determine, also not applicable
+  ALL RUNS: 8 wrong of 142 (5.6%), 0 at high | rows not written again: 6 of 108 (5.6%)
+
+AGAINST THE RULE
+(d) rows only a file can settle: 9 of 12 accepted (the rule asks for 10 of 12); runs that answer unable to determine on both rows that are no longer silent: 0 (the rule asks for 0)
+(c) without a file: 8 wrong of 142 (5.6%); the rule asks for at most 15
+(e) with files: 12 wrong of 142 (8.5%); the rule asks for at most 15. Rows not written again: 11.1% with files against 5.6% without (the rule asks for at most 5 points more)
+(f) wrong at high confidence: 0 in 6 graded run(s) (the rule asks for at most one for each run)

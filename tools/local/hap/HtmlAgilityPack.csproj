@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- HtmlAgilityPack built from its own source, for a workspace that cannot reach nuget.
+       The source is not in this repository: see ../README.md for the clone line. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>HtmlAgilityPack</AssemblyName>
+    <RootNamespace>HtmlAgilityPack</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DefineConstants>$(DefineConstants);NETSTANDARD2_0;NETSTANDARD</DefineConstants>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>0</WarningLevel>
+    <NoWarn>$(NoWarn);CS8600;CS8601;CS8602;CS8603;CS8604;CS8618;CS8625;CS8765;CS8767;CS0618;CS0649;CS0168;CS0219;CS1591;SYSLIB0014;SYSLIB0013;CS8632;CS8610;CS8614;CS8619;CS8620;CS8622;CS8629;CS8631;CS8633;CS8634;CS8643;CS8644;CS8645;CS8653;CS8654;CS8655;CS8667;CS8669;CS8670;CS8714;CS8762;CS8764;CS8766;CS8768;CS8769;CS8770;CS8774;CS8775;CS8776;CS8777;CS0162;CS0414;CS8981;CS0109;CS0108;CS0672;CS0612;SYSLIB0001;SYSLIB0021;SYSLIB0023;CA2022;CS8605;CS8606;CS8607;CS8608;CS8609;CS8611;CS8612;CS8613;CS8615;CS8616;CS8617;CS8621;CS8624;IL2026;IL3050;CS0436;CS0105;CS8073</NoWarn>
+  </PropertyGroup>
+  <Import Project="../.hap/src/HtmlAgilityPack.Shared/HtmlAgilityPack.Shared.projitems" Label="Shared" />
+</Project>

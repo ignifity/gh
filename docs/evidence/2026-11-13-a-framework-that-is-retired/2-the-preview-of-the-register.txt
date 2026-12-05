@@ -1,0 +1,56 @@
+A preview of the register against the snapshot from before the sixth framework was added. Workflow run 43387408877, 13 November 2026, 02:40 to 02:41 Ottawa.
+Lines of the log of the script ops/run_reassessment.py, without the time of the runner.
+
+reason: A preview of the register against the snapshot from before the sixth framework was added. That snapshot does not hold the Guide on the use of generative artificial intelligence (essential outcomes 1 and 4A). Cards 3 and 6 name the guide and were approved against the pinned snapshot, which holds it. So this preview asks what a retirement of the guide would ask, and nothing is retired, published or pinned for it. The session expects that the hub names both systems as affected, with the name the standards of that snapshot do not hold, and with the nine requirements each was judged against in the guide as retired. Before the hub of 13 November the answer was cannot compare. A preview writes nothing on a card. What the session expects is in docs/decisions.md, written before the result.
+asked: preview of the register against snap-c120d96906c924b8 is run-2cd92cefe3a451ff (ops-43387408877.1/preview)
+[1s] not started
+[72s] Checked, 11 system(s)
+
+CHECK run-2cd92cefe3a451ff: preview against snap-c120d96906c924b8; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit 54bdd9fbd3dbb892aba07fa27aab9b4d671ff90f
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 30 | affected
+      The card names Guide on the use of generative artificial intelligence, which the standards in snap-c120d96906c924b8 do not hold. The approval was made against snap-0dc5fea249299ab9, which held it.
+      Guide on the use of generative artificial intelligence: 0 new, 0 changed, 9 retired
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-documentation-requirements (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-a-protection-of-information (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-b-bias (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations (it is no longer judged)
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 41 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | affected
+      The card names Guide on the use of generative artificial intelligence, which the standards in snap-c120d96906c924b8 do not hold. The approval was made against snap-0dc5fea249299ab9, which held it.
+      Guide on the use of generative artificial intelligence: 0 new, 0 changed, 9 retired
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-documentation-requirements (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-a-protection-of-information (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-b-bias (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts (it is no longer judged)
+        retired requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations (it is no longer judged)
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Rejected at revision 13 | not approved
+      The card is in Rejected. There is no approval to hold against the standards.
+  11 system(s): affected 2, not approved 9
+
+PREVIEW: would send back to New: [3, 6]; could not be compared: no system
+done

@@ -1,0 +1,8 @@
+hey Sam,
+
+for the register: Tamarack Overdue Notice Assistant. it drafts the overdue and hold pickup notices for patrons with a language model, then staff send them. pilot from the circulation team. reads the item and due date, writes the notice text. been using it since the spring, no complaints from patrons.
+
+level I
+
+thx
+J

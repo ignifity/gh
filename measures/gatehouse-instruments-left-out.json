@@ -1,0 +1,11 @@
+{
+  "title": "Runs that left out an instrument that covers the system",
+  "kind": "output",
+  "criterion": "safety",
+  "unit": "runs",
+  "atMost": 0,
+  "maxAgeDays": 30,
+  "systems": [
+    3
+  ]
+}

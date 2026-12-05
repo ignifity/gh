@@ -1,0 +1,12 @@
+#branch-ops thread
+
+Kim (Branch Operations): quick one for the AI register. the notes feature in our video meeting software, on the list we call it the Tamarack Meeting Notes Helper
+Kim: what it does: it turns the recording of an internal staff meeting into draft notes and a list of action items
+Tom: is that the thing that got switched on in september?
+Kim: yes, switched on in September 2026. its a feature of the library's video meeting software
+Tom: who gets the notes
+Kim: the person who called the meeting gets the draft by email and can edit it before sending it to the team
+Tom: ok and the tier
+Kim: Level I
+Tom: thx ill add it. you coming to the potluck?
+Kim: yes, bringing samosas

@@ -1,0 +1,46 @@
+The preview of the register after the deploy of the daily timer, and the first look for a record of the timer. Workflow run 43533372467, 13 November 2026, 19:19 to 19:25 Ottawa, green. Pull request 298.
+Lines of the step that runs the check, without the time of the runner, from the request to the last line.
+The run waited for the deploy of the same pull request (workflow run 43533372529), so the hub that answered was the new one: the record names its commit.
+The systems of this board are invented.
+
+{
+  "snapshotId": "snap-0dc5fea249299ab9",
+  "mode": "preview",
+  "timeoutMinutes": 15,
+  "reason": "A preview of the register on the code of this pull request, which lets the record of a check hold what the daily timer of the Intake saw of the official pages. It writes nothing on a card. It shows that the hub still does a check that a caller asks for, with no watch on its record, and it is the first run of the script that also reads the record of the timer. The timer did not exist at 09:30 UTC on 13 November, so the script must say that there is no record of the timer for that day, and the run must stay green: a check by pull request is not red for the record of the timer. Expected for the register: 11 systems, 1 current, 1 not affected, 9 not approved, none to send back. What the session expects is in docs/decisions.md, written before the result."
+}
+reason: A preview of the register on the code of this pull request, which lets the record of a check hold what the daily timer of the Intake saw of the official pages. It writes nothing on a card. It shows that the hub still does a check that a caller asks for, with no watch on its record, and it is the first run of the script that also reads the record of the timer. The timer did not exist at 09:30 UTC on 13 November, so the script must say that there is no record of the timer for that day, and the run must stay green: a check by pull request is not red for the record of the timer. Expected for the register: 11 systems, 1 current, 1 not affected, 9 not approved, none to send back. What the session expects is in docs/decisions.md, written before the result.
+asked: preview of the register against snap-0dc5fea249299ab9 is run-12de8e156baa2067 (ops-43533372467.1/preview)
+[1s] not started
+[11s] Checked, 11 system(s)
+
+CHECK run-12de8e156baa2067: preview against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit b65455958280920108430b2cf0267eeff86bd04c
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 37 | not affected
+      Approved against snap-2f81eba62891b4b9. Nothing an assessment of this system reads differs in snap-0dc5fea249299ab9.
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 48 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Rejected at revision 13 | not approved
+      The card is in Rejected. There is no approval to hold against the standards.
+  11 system(s): current 1, not affected 1, not approved 9
+
+PREVIEW: would send back to New: no system; could not be compared: no system
+
+TIMER: no record of the timer of the Intake for 2026-11-13 (run-c4eca82cc5e72f11: timer/2026-11-13 against snap-0dc5fea249299ab9). The timer asks for its check every day at 09:30 UTC. Did it start? The log of the Intake says. The Intake reads the pin when an instance starts: a pin that was moved since then gives a record under the older snapshot.
+done

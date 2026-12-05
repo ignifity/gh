@@ -1,0 +1,350 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cloudagile-inc/gatehouse/interfaces/events/gatehouse-event.schema.json",
+  "title": "Gatehouse event",
+  "description": "One event of Gatehouse as it is published on the Event Grid topic: a CloudEvents 1.0 envelope. An event says that something happened to a work item and carries no content of it: the hub reads the card itself. Another system can subscribe to the topic to follow the life of every governed work item. The envelope may hold other CloudEvents attributes: read the ones named here and pass over the rest.",
+  "type": "object",
+  "properties": {
+    "specversion": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "description": "The id of the event. The same delivery published again keeps its id."
+    },
+    "type": {
+      "type": "string",
+      "description": "What happened.",
+      "enum": [
+        "AssessmentRequested",
+        "ReassessmentRequired",
+        "RequirementRequested",
+        "GateApproved",
+        "DraftRejected",
+        "DraftReady",
+        "RunFailed",
+        "GateReminder",
+        "WorkItemCreated",
+        "StateChanged",
+        "RecordsDeletionRequested",
+        "RecordRead",
+        "ResultsProvided"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "description": "Where the event comes from: /azuredevops/{organization}/{project} for a service hook, /gatehouse/intake/... for a door, /gatehouse/intake/timer for the daily timer of the Intake, which asks through no door."
+    },
+    "subject": {
+      "type": "string",
+      "description": "The work item and its revision.",
+      "pattern": "^workitems/[0-9]+/revisions/[0-9]+$"
+    },
+    "time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "workItemId": {
+          "type": "integer",
+          "description": "The work item. A JSON number. 0 for the register."
+        },
+        "revision": {
+          "type": "integer",
+          "description": "The revision of the work item. 0 for the card as it stands."
+        },
+        "phase": {
+          "type": "integer",
+          "description": "The phase of the governed object."
+        },
+        "requested_by": {
+          "type": "object",
+          "description": "Who moved the card, or who asked at a door. Never an email. On an event of a card, the id and the name Azure DevOps gives the person. On an event of a door, the name is the note the caller gave of itself, and the id is null or, at a door that asks for a sign in, who signed in: the word principal and twelve signs that stand for the object id of the identity and cannot be turned back into it.",
+          "properties": {
+            "id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        "workItemType": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The type the board gives the work item, on an event that reports a change of one: AISystem for the card of a system, Finding for a finding of an assessment. A listener that follows systems passes over the events of another type. Absent on an event that comes from a door and not from the board."
+        },
+        "fromState": {
+          "type": "string",
+          "description": "The state the work item came from."
+        },
+        "toState": {
+          "type": "string",
+          "description": "The state the work item is in."
+        },
+        "commentSha256": {
+          "type": "string",
+          "description": "The fingerprint of a comment a person wrote at that moment. Never its text."
+        },
+        "commentLength": {
+          "type": "integer"
+        },
+        "evaluation": {
+          "type": "object",
+          "description": "Set on a request for an evaluation run.",
+          "properties": {
+            "promptVersion": {
+              "type": "string"
+            },
+            "snapshotId": {
+              "type": "string",
+              "pattern": "^snap-[0-9a-f]{16}$"
+            },
+            "label": {
+              "type": "string"
+            },
+            "entry": {
+              "type": "string"
+            },
+            "judge": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,31}$",
+              "description": "The judge the run is asked of, by the name the configuration of the hub gives it. Left out for the judge the hub serves with."
+            }
+          },
+          "required": [
+            "promptVersion",
+            "snapshotId",
+            "label"
+          ],
+          "additionalProperties": false
+        },
+        "reassessment": {
+          "type": "object",
+          "description": "Set on a request for a check of the register.",
+          "properties": {
+            "snapshotId": {
+              "type": "string",
+              "pattern": "^snap-[0-9a-f]{16}$"
+            },
+            "mode": {
+              "type": "string",
+              "enum": [
+                "preview",
+                "flag"
+              ]
+            },
+            "label": {
+              "type": "string"
+            },
+            "watch": {
+              "type": "object",
+              "description": "Only on the preview the daily timer of the Intake asks for: what the timer saw when it held the official pages against what is published. Names and counts, and no text of a page. Either notDone with the reason, or the three other parts.",
+              "properties": {
+                "predictedSnapshotId": {
+                  "type": "string",
+                  "pattern": "^snap-[0-9a-f]{16}$"
+                },
+                "chunks": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "documents": {
+                  "type": "array",
+                  "maxItems": 50,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                      },
+                      "new": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "retire": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "changed": {
+                        "type": "integer",
+                        "minimum": 0
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "new",
+                      "retire",
+                      "changed"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "notDone": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 400
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "snapshotId",
+            "mode",
+            "label"
+          ],
+          "additionalProperties": false
+        },
+        "deletion": {
+          "type": "object",
+          "description": "Set on a request to name the run records of one system, or to delete them. The event is about the work item of that system.",
+          "properties": {
+            "mode": {
+              "type": "string",
+              "enum": [
+                "preview",
+                "delete"
+              ]
+            },
+            "label": {
+              "type": "string"
+            },
+            "expect": {
+              "type": "string",
+              "pattern": "^del-[0-9a-f]{16}$",
+              "description": "On a delete: the fingerprint of the preview it follows."
+            }
+          },
+          "required": [
+            "mode",
+            "label"
+          ],
+          "additionalProperties": false
+        },
+        "read": {
+          "type": "object",
+          "description": "Set on a RecordRead event: a run record, or its evidence file, was read through a door of the Intake. Nothing of the record rides in the event. Who read is the note in requested_by.",
+          "properties": {
+            "runId": {
+              "type": "string",
+              "pattern": "^run-[0-9a-f]{16}$"
+            },
+            "door": {
+              "type": "string",
+              "enum": [
+                "ReadRun",
+                "ReadLatestAssessment"
+              ],
+              "description": "The door the read came through."
+            },
+            "evidence": {
+              "type": "boolean",
+              "description": "True when the evidence file of the run was answered, false when its record was."
+            }
+          },
+          "required": [
+            "runId",
+            "door",
+            "evidence"
+          ],
+          "additionalProperties": false
+        },
+        "results": {
+          "type": "object",
+          "description": "Set on a ResultsProvided event: the name of one results file a system sent through the results door, for the work item the event is about. The event names the file and never carries it: the door keeps the file in its own store, and the hub fetches it there and holds it against the hash before it uses it.",
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1,
+              "description": "What the sender calls this delivery. The record of the delivery is named by the work item, the hash of the file and this label."
+            },
+            "name": {
+              "type": "string",
+              "pattern": "^door-[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9a-f]{12}\\.measures\\.json$",
+              "description": "The name the file gets on the card: door-, the day the numbers were measured, the first twelve signs of the hash, and .measures.json."
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$",
+              "description": "The SHA-256 of the content, in UTF-8."
+            },
+            "bytes": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "The size of the file in bytes."
+            }
+          },
+          "required": [
+            "label",
+            "name",
+            "sha256",
+            "bytes"
+          ],
+          "additionalProperties": false
+        },
+        "draftEvaluation": {
+          "type": "object",
+          "description": "Set on a RequirementRequested event that asks for a draft registration of the intake as an evaluation run: one source of the test set that ships with the hub, on a named prompt version. The event is about no work item, so its work item id and its revision are 0 and its phase is 1. It names the source and never carries it: the hub reads the source from its own files, and writes on no card of the board. Until version 0.21.0 of the interface this part named a card of a test set, for another kind of draft, which is gone.",
+          "properties": {
+            "promptVersion": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+              "description": "The name of a prompt file of the intake, without the ending."
+            },
+            "label": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._/:#-]{0,79}$",
+              "description": "What keeps two runs of one source on one prompt version apart."
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,63}$",
+              "description": "The name of a source of the test set: the name of its file, without the ending."
+            },
+            "judge": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,31}$",
+              "description": "The deployment that drafts, by the name the configuration of the hub gives it. Left out for the one the hub serves with."
+            }
+          },
+          "required": [
+            "promptVersion",
+            "label",
+            "source"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "workItemId",
+        "revision"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "specversion",
+    "id",
+    "type",
+    "source",
+    "subject",
+    "time",
+    "data"
+  ]
+}

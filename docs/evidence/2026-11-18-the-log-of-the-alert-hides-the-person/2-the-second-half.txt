@@ -1,0 +1,20 @@
+What the step of the rehearsal printed (workflow run 44401845211, 18 November 2026, 16:28 Ottawa; started by the merge of pull request 368, at commit 2f43dce): the second half.
+Expected, in the entry of pull request 368: the same two lines as the first half, and one issue closed.
+The step as GitHub lists it, then what it printed. Left out: six lines in which GitHub says where Python is on the runner. They say nothing of the person.
+
+##[group]Run cat ops/tell.json
+cat ops/tell.json
+python3 ops/tell_a_person.py --rehearsal ops/tell.json
+shell: /usr/bin/bash -e {0}
+env:
+  GH_TOKEN: ***
+  TELL_A_PERSON: on
+  TELL_A_PERSON_WHO: ***
+  TELL_A_PERSON_WHO_VARIABLE: 
+##[endgroup]
+{
+  "outcome": "success",
+  "reason": "At 16:21 on 18 November 2026 Qussai sent his capture of Gmail: the two messages of GitHub about issue 365, the issue that was created and its assignment to him, reached his inbox at 16:07, each saying that he receives it because he was assigned. This second half of the rehearsal says on the issue that the check is green again, and closes it. Its log must show the same two lines as the first half: three stars for TELL_A_PERSON_WHO, and nothing for TELL_A_PERSON_WHO_VARIABLE."
+}
+REHEARSAL of the alert for a red daily check. Why: At 16:21 on 18 November 2026 Qussai sent his capture of Gmail: the two messages of GitHub about issue 365, the issue that was created and its assignment to him, reached his inbox at 16:07, each saying that he receives it because he was assigned. This second half of the rehearsal says on the issue that the check is green again, and closes it. Its log must show the same two lines as the first half: three stars for TELL_A_PERSON_WHO, and nothing for TELL_A_PERSON_WHO_VARIABLE.
+TELL: the rehearsal says that a check is green again. 1 issue(s) closed.

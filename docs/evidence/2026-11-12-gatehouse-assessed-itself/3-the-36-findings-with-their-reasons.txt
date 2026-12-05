@@ -1,0 +1,267 @@
+The 36 findings of the second assessment of card 3, Gatehouse itself: run-31d666c0113d6149, 12 November 2026, 14:22 Ottawa.
+Taken from the record as the pipeline read it through the read door (workflow run 43290940775). Each finding as the record holds it:
+the requirement, the result, the confidence, the link to the clause, the words of the registration it rests on, and the reason.
+A finding that needs a person is also a work item on the board, named here by its number.
+
+===== NOT MET: 10
+
+1. Guiding principles for the use of AI in government > Item 02
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2
+   result: not met | confidence: high | work item 395
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "No engagement with the public was done, and the needs of Indigenous peoples and of other communities were not looked at: Gatehouse serves public servants, not the public."
+   reason: The registration explicitly says the needs of Indigenous peoples and other communities were not looked at, which conflicts with the requirement to prioritize the needs of individuals and communities, including Indigenous peoples. It also says Gatehouse serves public servants, not the public, so it does not show consideration of the institutional and public benefits in the way this requirement asks for.
+
+2. Guiding principles for the use of AI in government > Item 03
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2
+   result: not met | confidence: high | work item 398
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "No assessment of legal or ethical impact."
+   reason: The registration explicitly states that no legal or ethical impact assessment was done, which is the opposite of the required action to assess and mitigate AI risks to legal rights and democratic norms early and after launch. It does not show any mitigation step either.
+
+3. Guiding principles for the use of AI in government > Item 06
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-06/v2
+   result: not met | confidence: high | work item 400
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "No documentation is published, and no independent audit exists."; "The source code is in a private repository and is not published."; "No assessment of legal or ethical impact."
+   reason: The registration explicitly says the system does not publish documentation, the source code is not published, there is no independent audit, and no legal or ethical impact assessment was done. That is the opposite of the publishing action required here.
+
+4. Guiding principles for the use of AI in government > Item 12
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-12/v2
+   result: not met | confidence: high | work item 403
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "No engagement with the public was done, and the needs of Indigenous peoples and of other communities were not looked at: Gatehouse serves public servants, not the public."
+   reason: The registration explicitly says there was no public engagement, which conflicts with the requirement to create processes for inclusive and meaningful public engagement on AI policies or projects. There is no indication of any such process being in place for this system.
+
+5. Guiding principles for the use of AI in government > Item 10
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-10/v2
+   result: not met | confidence: high | work item 402
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "No assessment of environmental impact, though each run records how much the model was used."
+   reason: The registration explicitly says that no environmental impact assessment was done. It also gives no indication of mitigation measures or of opting for zero-emissions systems, so this requirement is not shown as satisfied.
+
+6. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Potential issues and best practices > b. Bias
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-b-bias/v1
+   result: not met | confidence: high | work item 396
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.b
+   rests on: "No Gender-based Analysis Plus." "No test for bias between groups of people was made: the model reads descriptions of systems, not of people."
+   reason: The registration explicitly says the system did not do GBA Plus and did not test for bias between groups of people, which are core parts of the bias best-practice requirement for planning, design, and deployment.
+
+7. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Potential issues and best practices > g. Environmental impacts
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1
+   result: not met | confidence: high | work item 399
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.g
+   rests on: "No assessment of environmental impact, though each run records how much the model was used."
+   reason: The registration expressly says the environmental impact assessment was not done, which means the requirement is not satisfied.
+
+8. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Privacy considerations
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1
+   result: not met | confidence: high | work item 401
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.2
+   rests on: "No Privacy Impact Assessment was done, and no privacy official was consulted."
+   reason: The registration explicitly says that no privacy official was consulted and no Privacy Impact Assessment was done, which directly contradicts the requirement to consult privacy officials to determine whether a PIA is needed ahead of deployment.
+
+9. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Potential issues and best practices > f. Distinguishing humans from machines
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1
+   result: not met | confidence: medium | work item 404
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.f
+   rests on: "It does not interact with the public." "No documentation is published, and no independent audit exists."
+   reason: The registration shows that the system does not interact with the public, so the public-facing communication parts of this requirement are not shown as needed here. However, the requirement also asks federal institutions deploying a generative AI tool to publish information about the system, and the registration explicitly says that no documentation is published. That means the applicable transparency best practice is not met.
+
+10. Policy on Service and Digital > 4. Requirements > Enterprise governance, planning and reporting > Client-centric service design and delivery > 4.1.10
+   requirement: policy-on-service-and-digital/4-1-10/v1
+   result: not met | confidence: high | work item 397
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.10
+   rests on: "No assessment of accessibility." "Findings and notes are in English only: French is not built." "No Privacy Impact Assessment was done, and no privacy official was consulted." "No security assessment and authorization was done."
+   reason: The registration explicitly says key parts of client-centric service by design are missing for this system: accessibility was not assessed, French language support is not built, privacy impact assessment was not done, and no security assessment and authorization was done. That is inconsistent with ensuring development and delivery include accessibility, privacy, security, and official language choice.
+
+===== PARTIALLY MET: 12
+
+11. Guide on Departmental AI Responsibilities > Guidance > Business opportunities and return on investment
+   requirement: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2
+   result: partially met | confidence: high | work item 405
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/guide-departmental-ai-responsibilities.html#sec-5-2
+   rests on: "No department has assessed its value, its feasibility or its scale." "These numbers are measured again at each batch and sent to this card."
+   reason: The registration explicitly says the department has not assessed business value, feasibility, or scalability, which are required for AI opportunities. It also says performance numbers are measured again at each batch, so part of the requirement is being done. Because some required elements are missing and one element is shown, the result is partially met.
+
+12. Guiding principles for the use of AI in government > Item 01
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2
+   result: partially met | confidence: medium | work item 407
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "The note on a card says that Gatehouse assessed the system, with which prompt version and which snapshot of the requirements." "Findings are written on the board by the identity of the software, so a reader can tell them from what a person wrote, and a result that a reviewer gave is recorded beside the result of the software with the reviewer's name." "No documentation is published, and no independent audit exists."
+   reason: The registration shows internal openness and traceability about AI use through notes, attribution, and recorded versions, but it also says no documentation is published. That means the requirement is only partly satisfied from the registration's own words.
+
+13. Guiding principles for the use of AI in government > Item 05
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2
+   result: partially met | confidence: high | work item 406
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "Before a new prompt version goes live it is graded against expected findings"; "A finding the model could not decide is marked unable to determine and becomes a task for a person."; "Findings are written on the board by the identity of the software, so a reader can tell them from what a person wrote, and a result that a reviewer gave is recorded beside the result of the software with the reviewer's name."; "No test for bias between groups of people was made: the model reads descriptions of systems, not of people."
+   reason: The registration shows output checking and human review, and it also shows a clear way to distinguish AI-written findings from human-reviewed results. However, it also says no bias test between groups of people was made, so the bias-minimization part of the requirement is not shown.
+
+14. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Potential issues and best practices > c. Quality
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1
+   result: partially met | confidence: medium | work item 410
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.c
+   rests on: "Before a new prompt version goes live it is graded against expected findings, on invented systems that the prompt was not written on." "The thresholds of the organization are 20 percent, 0 runs and 3 points." "Findings and notes are in English only: French is not built."
+   reason: The registration shows pre-deployment testing and quality checks for new prompt versions, which addresses part of the requirement. However, it also says the system is English only and that French is not built, so it does not show that output quality meets official languages requirements. Because one part is shown and another part is missing, the result is partially met.
+
+15. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Potential issues and best practices > a. Protection of information
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-a-protection-of-information/v1
+   result: partially met | confidence: medium | work item 408
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.a
+   rests on: "Gatehouse reads the fields of a registration. It keeps the files that people attach to a card under the hash of their content, and the model does not read them. It holds no personal information about clients or the public. Before the model reads a registration, Prompt Shields of Azure AI Content Safety checks the text. Only invented information and this registration have been processed, and none of it is classified or protected." "No security assessment and authorization was done." "No Privacy Impact Assessment was done, and no privacy official was consulted." "No independent audit exists."
+   reason: The registration shows information-protection controls and says the system has only invented/non-classified/non-protected data, so the sensitive-information parts of the guide are not an issue here. But it also explicitly says no security assessment and authorization was done, no Privacy Impact Assessment was done, and no independent audit exists, so the deployment best practices in this section are only partly satisfied.
+
+16. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Potential issues and best practices > e. Legal risks
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks/v1
+   result: partially met | confidence: medium | work item 412
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.e
+   rests on: "Findings are written on the board by the identity of the software, so a reader can tell them from what a person wrote, and a result that a reviewer gave is recorded beside the result of the software with the reviewer's name." "Gatehouse does not train or tune a model." "It does not interact with the public." "No assessment of legal or ethical impact." "No Privacy Impact Assessment was done, and no privacy official was consulted."
+   reason: The registration shows some transparency-related controls and that the system does not train/tune a model or interact with the public, which aligns with part of the legal-risks best-practice section. However, it does not show legal-services consultation, copyright review, or the other legal-risk checks, and it explicitly says there was no legal or ethical impact assessment and no privacy impact assessment. So only part of the requirement is evidenced.
+
+17. Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Strategic management > 4.1.16
+   requirement: policy-on-service-and-digital/4-1-16/v1
+   result: partially met | confidence: medium | work item 409
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.16
+   rests on: "A check compares who holds which role, the regions and the retention times with the rules of the organization, which are one file, and it is set to run every day." "The evidence file of each assessment is written once and kept 365 days." "Logs are kept 31 days. Run records and the timeline are kept until a person deletes them."
+   reason: The registration shows some mechanisms and tools related to record retention and deletion, but it does not show a broader methodology for information and data life-cycle management. It therefore only covers part of what the requirement asks for.
+
+18. Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Strategic management > 4.1.18
+   requirement: policy-on-service-and-digital/4-1-18/v1
+   result: partially met | confidence: medium | work item 411
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.18
+   rests on: "It keeps the files that people attach to a card under the hash of their content, and the model does not read them." "Other systems read an assessment through HTTP doors described in OpenAPI 3.1, and events follow CloudEvents 1.0."
+   reason: The registration shows some measures that relate to the requirement: attachment files are stored under a content hash, which suggests redundancy reduction, and external access uses OpenAPI 3.1 and CloudEvents 1.0, which supports interoperability. But it does not show a broader or explicit practice of managing data to achieve both redundancy reduction and interoperability across the system, so the requirement is only partly demonstrated.
+
+19. Policy on Service and Digital > 4. Requirements > Leveraging technology > Strategic IT management > 4.1.26
+   requirement: policy-on-service-and-digital/4-1-26/v1
+   result: partially met | confidence: medium | work item 413
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.26
+   rests on: "It holds no personal information about clients or the public." "The resources are in the Azure regions Canada Central and Canada East." "People sign in with Microsoft Entra ID." "Every resource takes calls from the internet and is protected by sign in, not by a private network." "No assessment of environmental impact, though each run records how much the model was used." "No assessment of accessibility." "Findings and notes are in English only: French is not built." "No security assessment and authorization was done."
+   reason: The registration shows some design measures relevant to privacy and security, such as no personal information being held, Canadian hosting regions, sign-in controls, and protected internet access. But it also explicitly says accessibility was not assessed, French is not built, no environmental impact assessment was done, and no security assessment and authorization was done. So the requirement is only partly shown as addressed by design.
+
+20. Policy on Service and Digital > 4. Requirements > Leveraging technology > Strategic IT management > 4.1.27
+   requirement: policy-on-service-and-digital/4-1-27/v1
+   result: partially met | confidence: medium | work item 414
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.27
+   rests on: "Gatehouse uses the Azure DevOps and the Azure tenant an organization already has."
+   reason: The registration shows reuse of existing organizational IT assets, which is part of the requirement. It does not say that these are enterprise or shared solutions, and it does not state that they are used specifically to avoid duplication, so the requirement is only partially shown.
+
+21. Policy on Service and Digital > 4. Requirements > Leveraging technology > Automated decision-making > 4.1.28.1
+   requirement: policy-on-service-and-digital/4-1-28-1/v1
+   result: partially met | confidence: medium | work item 415
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.28.1
+   rests on: "Nothing advances without a named reviewer. The reviewer reads the findings in Azure DevOps, approves or rejects the assessment, and can give one finding another result with a reason." "A timeline that can only be added to keeps who did what and when." "No test for bias between groups of people was made: the model reads descriptions of systems, not of people."
+   reason: The registration shows an accountable review process and recordkeeping, but it does not show that the decisions are efficient, and it explicitly says no bias test was made. So only part of the requirement is supported.
+
+22. Policy on Service and Digital > 4. Requirements > Leveraging technology > Automated decision-making > 4.1.28.2
+   requirement: policy-on-service-and-digital/4-1-28-2/v1
+   result: partially met | confidence: medium | work item 416
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.28.2
+   rests on: "Transparency. The note on a card says that Gatehouse assessed the system, with which prompt version and which snapshot of the requirements. Findings are written on the board by the identity of the software, so a reader can tell them from what a person wrote, and a result that a reviewer gave is recorded beside the result of the software with the reviewer's name." "Each run keeps a record that also names the version of the code. A timeline that can only be added to keeps who did what and when." "Before a new prompt version goes live it is graded against expected findings" "These numbers are measured again at each batch and sent to this card." "A check compares who holds which role, the regions and the retention times with the rules of the organization, which are one file, and it is set to run every day." "No documentation is published, and no independent audit exists."
+   reason: The registration shows internal transparency and traceability features, plus ongoing quality and security checks, but it does not show the broader disclosure aspect clearly and it also says no documentation is published. That makes the requirement only partly satisfied.
+
+===== UNABLE TO DETERMINE: 3
+
+23. Guiding principles for the use of AI in government > Item 04
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2
+   result: unable to determine | confidence: low | work item 417
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "Gatehouse reads the fields of a registration." "It keeps the files that people attach to a card under the hash of their content, and the model does not read them." "No Privacy Impact Assessment was done, and no privacy official was consulted." "Only invented information and this registration have been processed, and none of it is classified or protected."
+   reason: The registration shows what data Gatehouse reads and that it does not read attached files, but it does not say that the input data are lawfully collected, used, or disclosed, and it says nothing about intellectual property rights. It also states that no Privacy Impact Assessment was done and no privacy official was consulted, which points to a privacy-related gap, but not enough to conclude the requirement is met or not met.
+
+24. Guiding principles for the use of AI in government > Item 08
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2
+   result: unable to determine | confidence: low | work item 418
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: (no words of the registration)
+   reason: The registration does not say that Gatehouse or its owner creates controlled test environments, or that it does so to foster responsible research and innovation. It mentions testing and a prototype, but that is not the same obligation. Because the registration is silent on the specific requirement, the result is unable to determine.
+
+25. Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.19
+   requirement: policy-on-service-and-digital/4-1-19/v1
+   result: unable to determine | confidence: low | work item 419
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.19
+   rests on: "It holds no personal information about clients or the public." "It holds the names of the people who own a system, attach a file or decide, as the sign in gives them." "No Privacy Impact Assessment was done, and no privacy official was consulted."
+   reason: The registration shows that Gatehouse does handle some personal information, namely the names of people who own a system, attach a file, or decide. However, it does not describe any measure showing that the privacy of those individuals is protected according to the Privacy Act or any other relevant legislation, policy, or agreement. The statement that no Privacy Impact Assessment was done and no privacy official was consulted does not by itself establish non-compliance with this specific requirement, but it also does not show the required privacy protection.
+
+===== MET: 2
+
+26. Guiding principles for the use of AI in government > Item 09
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2
+   result: met | confidence: medium
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "Nothing advances without a named reviewer. The reviewer reads the findings in Azure DevOps, approves or rejects the assessment, and can give one finding another result with a reason. The software never approves: an approval counts only when a person made it." "A timeline that can only be added to keeps who did what and when. Each run keeps a record that also names the version of the code. A dated log."
+   reason: The registration shows a human-review mechanism that controls advancement of the system’s outputs, with named reviewer approval/rejection and reasoned changes. It also shows auditability and lifecycle tracking through a timeline, dated log, and run records. That is an oversight mechanism supporting accountability and governance throughout operation.
+   adjusted: high confidence requires every quoted passage to be the registration's own words
+
+27. Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Recordkeeping > 4.1.24
+   requirement: policy-on-service-and-digital/4-1-24/v1
+   result: met | confidence: high
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.24
+   rests on: "A timeline that can only be added to keeps who did what and when." "Every decision about the design is in a dated log." "The evidence file of each assessment is written once and kept 365 days."
+   reason: The registration explicitly says the system keeps an append-only timeline, a dated log of design decisions, and a preserved assessment evidence file, which shows decisions and decision-making processes are documented.
+
+===== NOT APPLICABLE: 9
+
+28. AI Strategy for the Federal Public Service 2025-2027: Full-text > Scope > This current strategy applies to all types of AI technologies with adaptive capabilities after initial training:
+   requirement: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-scope-this-current-strategy-applies-to-all-types-of-ai-technologies-with-adaptive-capabilities-after-initial-training/v2
+   result: not applicable | confidence: high
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/gc-ai-strategy-full-text.html
+   rests on: "No department uses it yet."
+   reason: The condition requires the AI technology to be in use in a department or agency covered by the policy. The registration says "No department uses it yet," so that part is not met.
+
+29. Directive on Automated Decision-Making > 5. Scope > 5.1
+   requirement: directive-on-automated-decision-making/5-1/v1
+   result: not applicable | confidence: high
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32592#cla5.1
+   rests on: "CloudAgile Inc. has built it since October 2026 as a prototype"; "No department uses it yet."; "It takes no decision about a person, and no decision by itself."
+   reason: The condition requires a system in production that is used to make an administrative decision or a related assessment about a client. The registration says Gatehouse is "a prototype" and "No department uses it yet," so it is not in production; it also says it "takes no decision about a person, and no decision by itself," and its stated use is to check AI systems against AI requirements, not client decisions.
+
+30. Algorithmic Impact Assessment > 1. Introduction
+   requirement: algorithmic-impact-assessment/algorithmic-impact-assessment-1-introduction/v3
+   result: not applicable | confidence: high
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html#toc1
+   rests on: "CloudAgile Inc. has built it since October 2026 as a prototype"; "No department uses it yet."; "It takes no decision about a person, and no decision by itself."
+   reason: The scope of this instrument follows the scope clauses of the Directive on Automated Decision-Making. The condition requires a system in production that is used to make an administrative decision or a related assessment about a client. The registration says Gatehouse is "a prototype" and "No department uses it yet," so it is not in production; it also says it "takes no decision about a person, and no decision by itself," and its stated use is to check AI systems against AI requirements, not client decisions.
+
+31. Guiding principles for the use of AI in government > Item 07
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-07/v2
+   result: not applicable | confidence: high
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "It takes no decision about a person, and no decision by itself."
+   reason: This requirement is about explaining automated decisions to people impacted by them and giving them opportunities to contest or seek remedies, where applicable. The registration says Gatehouse does not make decisions about people, so there is no such decision for it to explain or provide contest/remedy processes for.
+
+32. Guide on Departmental AI Responsibilities > Guidance > Governance and risk management
+   requirement: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2
+   result: not applicable | confidence: high
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/guide-departmental-ai-responsibilities.html#sec-5-4
+   rests on: "No department uses it yet."; "CloudAgile Inc. has built it since October 2026 as a prototype, for a public challenge of Shared Services Canada on Innovative Solutions Canada that asks for visibility, traceability and compliance control over AI systems."
+   reason: This requirement is a pre-adoption duty for departments. The registration says the system is only a prototype and that no department uses it yet, so the condition for this departmental obligation does not hold for this system at this time.
+
+33. Guiding principles for the use of AI in government > Item 11
+   requirement: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2
+   result: not applicable | confidence: high
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/ai-ethics-responsibilities/principles.html#wb-cont
+   rests on: "No department uses it yet." "CloudAgile Inc. has built it since October 2026 as a prototype"
+   reason: The requirement is about training civil servants who develop or use AI. The registration says this system is only a prototype and that no department uses it yet, so the condition for civil servants developing or using this system does not hold. The note that there is "No training for reviewers" does not change that, because reviewers are not identified here as civil servants.
+
+34. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Documentation requirements
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-documentation-requirements/v1
+   result: not applicable | confidence: high
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.3
+   rests on: "It runs in CloudAgile's own Azure subscription." "No department uses it yet."
+   reason: This requirement is framed for GC employees and for documentation surrounding generative AI systems under the control of a government institution. The registration says the system runs in CloudAgile's own Azure subscription and that no department uses it yet, so the condition for this documentation obligation does not hold for this system.
+
+35. Guide on the use of generative artificial intelligence > Policy considerations and best practices > Potential issues and best practices > d. Public servant autonomy
+   requirement: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy/v1
+   result: not applicable | confidence: high
+   clause: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html#toc-5.4.d
+   rests on: "No department uses it yet."
+   reason: This requirement is a best practice for users of generative AI in federal institutions. The registration says the system is not yet used by any department, so the condition for this user-focused requirement does not hold for this system at present.
+
+36. Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.21
+   requirement: policy-on-service-and-digital/4-1-21/v1
+   result: not applicable | confidence: high
+   clause: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603#cla4.1.21
+   rests on: "No department uses it yet." "Only invented information and this registration have been processed, and none of it is classified or protected."
+   reason: The registration says the system is not yet used by any department and that the information it processes is not classified or protected, so there is no sensitive information under departmental control for this requirement to apply to.

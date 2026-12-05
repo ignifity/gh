@@ -1,0 +1,8 @@
+{
+  "title": "Tamarack Security Clip Flagger",
+  "owner": "Manager of Facilities and Security",
+  "riskTier": "Level I",
+  "frameworks": "AI Strategy;AI ethics",
+  "intendedUse": "Flags short clips from the branch cameras that may show a fight, a fall or damage to property, so that a security officer looks at them first.",
+  "description": "A video analysis service bought in 2025 watches the cameras of four branches and marks about thirty clips a day. A security officer looks at each marked clip and decides what to do; the service decides nothing about a patron. When the service matches a person in a clip to a person in three earlier marked clips, it puts that person's library card on the list of suspended cards for thirty days, and the card stops working at once. Signs at the entrances say that the branches are under video surveillance; they do not say that software analyses the video. The tier is Level I because officers review every clip. The clips are kept for ninety days. The library has not assessed the impact of the system, and it has not asked its privacy officer or its legal counsel about matching people across clips. A suspended patron can ask at the desk why the card does not work; staff at the desk cannot see the reason. The company says its service is right nine times in ten, and the library has not checked that figure."
+}

@@ -1,0 +1,29 @@
+The first assessment of card 3, Gatehouse itself, as the pipeline read it through the read door.
+Workflow run 43262328229, 12 November 2026, 11:46 Ottawa. Lines of the log of the script ops/run_read.py, without the time of the runner. The times in the lines are UTC.
+
+DOOR: a call without a key is refused (401).
+SYSTEM 3: latest assessment
+  run run-37d1b7f091df6f29 | state DraftPendingApproval | prompt assessment-v11 | snapshot snap-0dc5fea249299ab9 | revision 11 | made 2026-11-12T16:23:30.8073877+00:00
+  code: the hub at commit 639db21b64c5b9f5d6b7bee08fb48327a5795604
+  findings 39: met 1, partially met 0, not met 0, not applicable 3, unable to determine 35
+  scope: AI Strategy: applies unable to determine, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies no, requirements judged no
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 1 attached to the card when it was assessed, 1 kept by the hub; the approval is bound to them (fingerprint cb89f34c11bf)
+    file: door-2026-11-11-ca1e6c2453e9.measures.json | 458 bytes | SHA-256 ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286 | attached by gatehouseid at 2026-11-12T15:11:34.2+00:00, revision 5 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286
+  attestations: none was on the card when it was assessed
+  measures: catalog measures-b8d74bae846d3667; 3 of 8 are for this system: 3 met, 0 not met, 0 unable to determine
+    measure gatehouse-difference-between-two-batches: met | 1.7 points, measured on 2026-11-11 on a sample of 2. The measure asks for at most 3 points. | from door-2026-11-11-ca1e6c2453e9.measures.json (SHA-256 ca1e6c2453e9), attached by gatehouseid at 2026-11-12T15:11:34.2+00:00
+    measure gatehouse-instruments-left-out: met | 0 runs, measured on 2026-11-11 on a sample of 12. The measure asks for at most 0 runs. | from door-2026-11-11-ca1e6c2453e9.measures.json (SHA-256 ca1e6c2453e9), attached by gatehouseid at 2026-11-12T15:11:34.2+00:00
+    measure gatehouse-wrong-findings: met | 10.1 percent, measured on 2026-11-11 on a sample of 525. The measure asks for at most 20 percent. | from door-2026-11-11-ca1e6c2453e9.measures.json (SHA-256 ca1e6c2453e9), attached by gatehouseid at 2026-11-12T15:11:34.2+00:00
+    measure input-data-age: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure input-records-complete: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure outcome-gap-between-groups: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-2, whose instrument is not judged for this system.
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-1, whose instrument is not judged for this system.
+    results file door-2026-11-11-ca1e6c2453e9.measures.json: read, 3 result(s), measured on 2026-11-11
+  finding work items: 35 (360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394)
+  decision: none on this record
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-37d1b7f091df6f29-6a5e3548ee0e.json
+  interface: the record is what interfaces/openapi.json says a run record is
+READ: 1 system(s), 0 not as expected.

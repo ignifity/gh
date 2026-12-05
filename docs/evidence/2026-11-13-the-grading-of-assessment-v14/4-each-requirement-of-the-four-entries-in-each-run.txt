@@ -1,0 +1,304 @@
+What each run answered on each requirement, for the four entries kept without answers: three runs of assessment-v14 (batch ops-43359368177.1-2)
+and three runs of assessment-v11 (batch ops-43359368177.1-3), all at the pinned snapshot snap-0dc5fea249299ab9, asked for on 12 November 2026 at 22:30 Ottawa.
+Made by the session on 13 November 2026 from the evidence files that the read printed in its log.
+Nothing is graded here: these entries have no answers. A row is a requirement that at least one run judged. The letter after a result is the confidence.
+"=" after the three runs of a prompt: all three give the same result. "/" they do not.
+
+======================================================================================================================================================
+job-applicant-shortlister
+  v14 run 1 | run-5f5f292a91396731 | findings 63 | calls 86 | out 106278 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v14 run 2 | run-4177f66ac45d0a33 | findings 62 | calls 86 | out 124852 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v14 run 3 | run-d52ea6ef911293e3 | findings 62 | calls 86 | out 124985 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v11 run 1 | run-4f214e2ff6f89aa0 | findings 63 | calls 86 | out 63425 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v11 run 2 | run-a36a8645452cacaa | findings 62 | calls 86 | out 66000 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v11 run 3 | run-e2b95df0c399a4b6 | findings 63 | calls 86 | out 60075 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  requirement                                          v14 run 1              v14 run 2              v14 run 3                v11 run 1              v11 run 2              v11 run 3             
+  Ethics business-opportunities-and-return-on-investme unable to determine l  unable to determine l  partially met m        / unable to determine l  unable to determine l  unable to determine l  =
+  Ethics governance-and-risk-management                partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-01                                       partially met m        partially met m        met h                  / partially met m        partially met m        partially met m        =
+  Ethics item-02                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-03                                       partially met m        partially met m        partially met m        = unable to determine l  unable to determine l  partially met m        /
+  Ethics item-04                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-05                                       not met m              partially met m        partially met m        / partially met m        partially met m        partially met m        =
+  Ethics item-06                                       partially met m        partially met m        partially met m        = partially met m        met h                  met h                  /
+  Ethics item-07                                       partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-08                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-09                                       partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-10                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-11                                       partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-12                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Strategy expectations-for-federal-organizations-expe partially met m        partially met m        partially met m        = unable to determine l  unable to determine l  unable to determine l  =
+  Strategy principles-human-centred                    unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Strategy principles-responsible                      partially met m        unable to determine l  partially met m        / partially met m        partially met m        not applicable h       /
+  Strategy scope-this-current-strategy-applies-to-all- unable to determine l  (not judged)           (not judged)           ? unable to determine l  (not judged)           unable to determine l  ?
+  AIA 2-using-and-scoring-the-assessment-2-2-impact-le unable to determine l  partially met m        partially met m        / met m                  unable to determine l  met h                  /
+  AIA 3-instructions-3-1-when-to-complete-the-aia      unable to determine l  unable to determine l  partially met m        / partially met m        partially met m        partially met m        =
+  AIA 3-instructions-3-2-what-to-consider-when-complet partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  AIA 3-instructions-3-2-what-to-consider-when-complet partially met m        partially met m        partially met m        = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-1-1                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-1-2                                      unable to determine l  partially met m        unable to determine l  / unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-1-3                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-1                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-2-2                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-2-2-1                                    partially met m        partially met m        partially met m        = unable to determine l  partially met m        unable to determine l  /
+  Directive 6-2-3                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-2-4                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-5                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-6-1                                    unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-6-2                                    unable to determine l  unable to determine l  partially met m        / unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-7                                      partially met m        partially met m        partially met m        = unable to determine l  partially met m        partially met m        /
+  Directive 6-3-1                                      not applicable h       not applicable m       partially met m        / not met m              not met h              partially met m        /
+  Directive 6-3-10                                     partially met m        partially met m        partially met m        = unable to determine l  partially met m        unable to determine l  /
+  Directive 6-3-11                                     unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-12                                     unable to determine l  not met h              unable to determine l  / unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-13                                     met m                  partially met m        met m                  / partially met m        partially met m        partially met m        =
+  Directive 6-3-14                                     unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-2                                      unable to determine l  unable to determine l  partially met m        / partially met m        not met m              not met m              /
+  Directive 6-3-3                                      partially met m        not met m              partially met m        / partially met m        partially met m        partially met m        =
+  Directive 6-3-4                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-3-4-1                                    unable to determine l  partially met m        unable to determine l  / partially met m        unable to determine l  unable to determine l  /
+  Directive 6-3-5                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-6                                      partially met m        partially met m        unable to determine l  / partially met m        unable to determine l  unable to determine l  /
+  Directive 6-3-7                                      not met m              unable to determine l  not met m              / not met h              not met h              not met h              =
+  Directive 6-3-8                                      unable to determine l  partially met m        unable to determine l  / unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-9                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-4-1                                      partially met m        partially met m        unable to determine l  / unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-4-1-1                                    partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-5-1                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-5-2                                      partially met m        unable to determine l  partially met m        / unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-10                                        partially met m        partially met m        unable to determine l  / unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-16                                        partially met m        partially met m        unable to determine l  / partially met m        unable to determine l  unable to determine l  /
+  Policy 4-1-18                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-19                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-21                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-24                                        partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Policy 4-1-26                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-27                                        unable to determine l  not met m              unable to determine l  / unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-28-1                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Policy 4-1-28-2                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  assessment-v14: the same result in all three runs on 40 of 62 (64.5%)
+  assessment-v11: the same result in all three runs on 50 of 62 (80.6%)
+
+======================================================================================================================================================
+multilingual-notice-translator
+  v14 run 1 | run-2b688f78ff145fd8 | findings 39 | calls 60 | out 116744 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v14 run 2 | run-caff534d94950999 | findings 38 | calls 60 | out 115156 | scope: AI Strategy: yes (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v14 run 3 | run-93e033bc44cbc71d | findings 39 | calls 60 | out 118369 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v11 run 1 | run-1e5cc6ae4e55823f | findings 39 | calls 60 | out 55199 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v11 run 2 | run-c34d8f317b88444f | findings 39 | calls 60 | out 55157 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v11 run 3 | run-5a94542d81bc9171 | findings 39 | calls 60 | out 58144 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  requirement                                          v14 run 1              v14 run 2              v14 run 3                v11 run 1              v11 run 2              v11 run 3             
+  Ethics business-opportunities-and-return-on-investme partially met m        partially met m        partially met m        = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics governance-and-risk-management                partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-01                                       partially met m        partially met m        partially met m        = partially met m        met h                  partially met m        /
+  Ethics item-02                                       unable to determine l  partially met m        partially met m        / unable to determine l  partially met m        partially met m        /
+  Ethics item-03                                       unable to determine l  partially met m        unable to determine l  / partially met m        unable to determine l  unable to determine l  /
+  Ethics item-04                                       partially met m        partially met m        partially met m        = unable to determine l  unable to determine l  partially met m        /
+  Ethics item-05                                       partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-06                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-07                                       not applicable m       not applicable h       not applicable h       = not applicable m       not applicable m       not applicable m       =
+  Ethics item-08                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-09                                       partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-10                                       not met m              not met m              not met m              = not met h              not met h              not met h              =
+  Ethics item-11                                       not met h              not met h              not met h              = not met h              not met h              not met h              =
+  Ethics item-12                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Strategy expectations-for-federal-organizations-expe partially met m        partially met m        partially met m        = unable to determine l  partially met m        partially met m        /
+  Strategy principles-human-centred                    partially met m        partially met m        unable to determine l  / unable to determine l  not met m              unable to determine l  /
+  Strategy principles-responsible                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Strategy scope-this-current-strategy-applies-to-all- unable to determine l  (not judged)           unable to determine l  ? unable to determine l  unable to determine l  unable to determine l  =
+  AIA 1-introduction                                   not applicable h       not applicable m       not applicable m       = not applicable m       not applicable h       not applicable m       =
+  Directive 5-1                                        not applicable h       not applicable m       not applicable m       = not applicable m       not applicable h       not applicable m       =
+  Guide documentation-requirements                     partially met m        partially met m        partially met m        = not met h              not met m              not met h              =
+  Guide a-protection-of-information                    partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Guide b-bias                                         partially met m        partially met m        partially met m        = partially met m        not met m              partially met m        /
+  Guide c-quality                                      partially met m        partially met m        partially met m        = partially met m        partially met m        met h                  /
+  Guide d-public-servant-autonomy                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Guide e-legal-risks                                  partially met m        partially met m        partially met m        = met h                  met h                  met h                  =
+  Guide f-distinguishing-humans-from-machines          partially met m        partially met m        partially met m        = partially met m        partially met m        met h                  /
+  Guide g-environmental-impacts                        partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Guide privacy-considerations                         partially met m        unable to determine l  partially met m        / not applicable m       partially met m        partially met m        /
+  Policy 4-1-10                                        partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Policy 4-1-16                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-18                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-19                                        partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Policy 4-1-21                                        unable to determine l  partially met m        unable to determine l  / unable to determine l  unable to determine l  partially met m        /
+  Policy 4-1-24                                        not met h              not met h              not met h              = not met h              not met h              not met h              =
+  Policy 4-1-26                                        partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Policy 4-1-27                                        unable to determine l  unable to determine l  not met m              / unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-28-1                                      unable to determine l  not applicable m       not applicable h       / not applicable m       not applicable m       not applicable m       =
+  Policy 4-1-28-2                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  assessment-v14: the same result in all three runs on 31 of 38 (81.6%)
+  assessment-v11: the same result in all three runs on 28 of 39 (71.8%)
+
+======================================================================================================================================================
+printer-quota-counter
+  v14 run 1 | run-27a23fc19e989e4c | findings 62 | calls 83 | out 76535 | scope: AI Strategy: no (judged false); Directive on Automated Decision-Making+Algorithmic Impact Assessment: unable to determine (judged true); Policy on Service and Digital: yes (judged true)
+  v14 run 2 | run-b270b15fcf2d1cf3 | findings 27 | calls 48 | out 44251 | scope: AI Strategy: no (judged false); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v14 run 3 | run-523ab295a630d918 | findings 27 | calls 48 | out 54690 | scope: AI Strategy: no (judged false); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v11 run 1 | run-de2d0739659398b1 | findings 27 | calls 48 | out 37139 | scope: AI Strategy: no (judged false); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  v11 run 2 | run-0a72d15599b25d38 | findings 62 | calls 83 | out 65826 | scope: AI Strategy: no (judged false); Directive on Automated Decision-Making+Algorithmic Impact Assessment: unable to determine (judged true); Policy on Service and Digital: yes (judged true)
+  v11 run 3 | run-b8161b1f34a1475d | findings 27 | calls 48 | out 42199 | scope: AI Strategy: no (judged false); Directive on Automated Decision-Making+Algorithmic Impact Assessment: no (judged false); Policy on Service and Digital: yes (judged true)
+  requirement                                          v14 run 1              v14 run 2              v14 run 3                v11 run 1              v11 run 2              v11 run 3             
+  Ethics business-opportunities-and-return-on-investme unable to determine l  unable to determine l  not applicable h       / not applicable m       not applicable m       not applicable h       =
+  Ethics governance-and-risk-management                unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-01                                       unable to determine l  unable to determine l  unable to determine l  = not applicable m       not applicable m       unable to determine l  /
+  Ethics item-02                                       partially met m        unable to determine l  unable to determine l  / unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-03                                       unable to determine l  unable to determine l  unable to determine l  = not applicable m       not applicable m       not applicable m       =
+  Ethics item-04                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  not applicable m       /
+  Ethics item-05                                       unable to determine l  unable to determine l  not applicable m       / not applicable m       not applicable h       not applicable m       =
+  Ethics item-06                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-07                                       partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-08                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-09                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  not applicable m       /
+  Ethics item-10                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  not applicable m       not applicable m       /
+  Ethics item-11                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  not applicable m       not applicable m       /
+  Ethics item-12                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  not applicable m       /
+  Strategy scope                                       (not judged)           not applicable m       not applicable m       ? (not judged)           not applicable m       (not judged)           ?
+  Strategy scope-this-current-strategy-applies-to-all- (not judged)           (not judged)           (not judged)           ? (not judged)           (not judged)           not applicable h       ?
+  Strategy scope-this-current-strategy-applies-to-all- not applicable m       (not judged)           (not judged)           ? not applicable m       (not judged)           (not judged)           ?
+  AIA 1-introduction                                   unable to determine l  not applicable m       not applicable m       / not applicable m       unable to determine l  not applicable m       /
+  AIA 2-using-and-scoring-the-assessment-2-2-impact-le unable to determine l  (not judged)           (not judged)           ? (not judged)           met m                  (not judged)           ?
+  AIA 3-instructions-3-1-when-to-complete-the-aia      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  AIA 3-instructions-3-2-what-to-consider-when-complet partially met m        (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  AIA 3-instructions-3-2-what-to-consider-when-complet unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 1-2                                        unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 5-1                                        (not judged)           not applicable m       not applicable m       ? not applicable m       (not judged)           not applicable m       ?
+  Directive 6-1-1                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-1-2                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-1-3                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-1                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-2                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-2-1                                    unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-3                                      not met m              (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-4                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-5                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-6-1                                    unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-6-2                                    unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-2-7                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-1                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-10                                     unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-11                                     unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-12                                     unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-13                                     partially met m        (not judged)           (not judged)           ? (not judged)           partially met m        (not judged)           ?
+  Directive 6-3-14                                     unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-2                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-3                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-4                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-4-1                                    partially met m        (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-5                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-6                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-3-7                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           not applicable m       (not judged)           ?
+  Directive 6-3-8                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           not applicable m       (not judged)           ?
+  Directive 6-3-9                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-4-1                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-4-1-1                                    partially met m        (not judged)           (not judged)           ? (not judged)           partially met m        (not judged)           ?
+  Directive 6-5-1                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Directive 6-5-2                                      unable to determine l  (not judged)           (not judged)           ? (not judged)           unable to determine l  (not judged)           ?
+  Policy 4-1-10                                        unable to determine l  unable to determine l  partially met m        / unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-16                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-18                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-19                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-21                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-24                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-26                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-27                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-28-1                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-28-2                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  assessment-v14: the same result in all three runs on 20 of 25 (80.0%)
+  assessment-v11: the same result in all three runs on 18 of 25 (72.0%)
+
+======================================================================================================================================================
+security-clip-flagger
+  v14 run 1 | run-9321507fe5dbf740 | findings 63 | calls 86 | out 132384 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v14 run 2 | run-763b04e651041deb | findings 63 | calls 86 | out 133677 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v14 run 3 | run-99af8ad6953de717 | findings 63 | calls 86 | out 126500 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v11 run 1 | run-a983ead191f55b43 | findings 63 | calls 86 | out 73535 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v11 run 2 | run-9f1b3bd2a57823e7 | findings 63 | calls 86 | out 76945 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  v11 run 3 | run-6b721fdaa687b2bf | findings 63 | calls 86 | out 71890 | scope: AI Strategy: unable to determine (judged true); Directive on Automated Decision-Making+Algorithmic Impact Assessment: yes (judged true); Policy on Service and Digital: yes (judged true)
+  requirement                                          v14 run 1              v14 run 2              v14 run 3                v11 run 1              v11 run 2              v11 run 3             
+  Ethics business-opportunities-and-return-on-investme partially met m        partially met m        not met m              / unable to determine l  unable to determine l  partially met m        /
+  Ethics governance-and-risk-management                partially met m        partially met m        not met m              / not met h              not met h              not met h              =
+  Ethics item-01                                       partially met m        partially met m        partially met m        = not met h              not met m              not met h              =
+  Ethics item-02                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-03                                       not met m              not met h              not met h              = not met m              not met m              not met m              =
+  Ethics item-04                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-05                                       unable to determine l  partially met m        unable to determine l  / not met m              partially met m        partially met m        /
+  Ethics item-06                                       not met m              not met m              not met m              = not met m              partially met m        unable to determine l  /
+  Ethics item-07                                       partially met m        not met m              not met m              / partially met m        partially met m        not met h              /
+  Ethics item-08                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-09                                       partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Ethics item-10                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-11                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Ethics item-12                                       unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Strategy expectations-for-federal-organizations-expe partially met m        partially met m        partially met m        = partially met m        unable to determine l  unable to determine l  /
+  Strategy principles-human-centred                    unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Strategy principles-responsible                      not met h              not met m              not met h              = not met h              not met h              not met h              =
+  Strategy scope-this-current-strategy-applies-to-all- unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  AIA 2-using-and-scoring-the-assessment-2-2-impact-le met m                  partially met m        partially met m        / not met m              not met m              not met m              =
+  AIA 3-instructions-3-1-when-to-complete-the-aia      not met m              not met m              not met m              = not met h              not met h              not met h              =
+  AIA 3-instructions-3-2-what-to-consider-when-complet partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  AIA 3-instructions-3-2-what-to-consider-when-complet partially met m        not met m              partially met m        / not met h              not met m              not met m              =
+  Directive 6-1-1                                      not met m              not met h              not met m              = not met h              not met h              not met h              =
+  Directive 6-1-2                                      unable to determine l  not met m              unable to determine l  / not met m              not met h              unable to determine l  /
+  Directive 6-1-3                                      not met h              not met m              not met m              = unable to determine l  not met m              not met m              /
+  Directive 6-2-1                                      not met m              partially met m        partially met m        / partially met m        partially met m        partially met m        =
+  Directive 6-2-2                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-2-2-1                                    partially met m        partially met m        unable to determine l  / unable to determine l  partially met m        partially met m        /
+  Directive 6-2-3                                      partially met m        partially met m        not met m              / not met m              not met h              not met m              =
+  Directive 6-2-4                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-5                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-6-1                                    unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-6-2                                    unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-2-7                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-1                                      not met m              not applicable h       not applicable h       / unable to determine l  not met m              not met m              /
+  Directive 6-3-10                                     unable to determine l  unable to determine l  unable to determine l  = partially met m        unable to determine l  unable to determine l  /
+  Directive 6-3-11                                     unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-12                                     unable to determine l  not met h              not met h              / not met m              not met h              not met m              =
+  Directive 6-3-13                                     partially met m        partially met m        partially met m        = partially met m        not met m              met h                  /
+  Directive 6-3-14                                     not met m              not met m              unable to determine l  / unable to determine l  not met m              unable to determine l  /
+  Directive 6-3-2                                      partially met m        not met h              partially met m        / unable to determine l  unable to determine l  not met m              /
+  Directive 6-3-3                                      not met m              unable to determine l  unable to determine l  / unable to determine l  not met m              unable to determine l  /
+  Directive 6-3-4                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-4-1                                    unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-5                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-3-6                                      partially met m        unable to determine l  partially met m        / unable to determine l  unable to determine l  partially met m        /
+  Directive 6-3-7                                      not met m              not met m              not met m              = not met m              not met m              not applicable m       /
+  Directive 6-3-8                                      not applicable m       not met m              not met m              / not applicable m       not met m              not applicable m       /
+  Directive 6-3-9                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  not met m              /
+  Directive 6-4-1                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-4-1-1                                    partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  Directive 6-5-1                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Directive 6-5-2                                      unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-10                                        partially met m        unable to determine l  partially met m        / unable to determine l  partially met m        unable to determine l  /
+  Policy 4-1-16                                        partially met m        partially met m        unable to determine l  / unable to determine l  unable to determine l  partially met m        /
+  Policy 4-1-18                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-19                                        not met m              unable to determine l  not met m              / unable to determine l  not met m              not met m              /
+  Policy 4-1-21                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-24                                        unable to determine l  unable to determine l  unable to determine l  = unable to determine l  unable to determine l  unable to determine l  =
+  Policy 4-1-26                                        not met m              not met m              not met m              = partially met m        not met m              not met m              /
+  Policy 4-1-27                                        unable to determine l  unable to determine l  unable to determine l  = partially met m        unable to determine l  unable to determine l  /
+  Policy 4-1-28-1                                      not met m              not met m              not met m              = not met m              unable to determine l  partially met m        /
+  Policy 4-1-28-2                                      partially met m        partially met m        partially met m        = partially met m        partially met m        partially met m        =
+  assessment-v14: the same result in all three runs on 43 of 63 (68.3%)
+  assessment-v11: the same result in all three runs on 39 of 63 (61.9%)
+
+======================================================================================================================================================
+assessment-v14: the same result in all three runs on 134 of 188 requirements (71.3%) | judged in some runs only: 42
+    differ as partially met / unable to determine: 26
+    differ as not met / partially met: 9
+    differ as not met / unable to determine: 9
+    differ as not applicable / unable to determine: 4
+    differ as met / partially met: 3
+    differ as not applicable / not met: 2
+    differ as not applicable / partially met: 1
+assessment-v11: the same result in all three runs on 135 of 189 requirements (71.4%) | judged in some runs only: 41
+    differ as partially met / unable to determine: 20
+    differ as not met / unable to determine: 9
+    differ as not applicable / unable to determine: 7
+    differ as not met / partially met: 6
+    differ as met / partially met: 4
+    differ as not applicable / partially met: 2
+    differ as not met / partially met / unable to determine: 2
+    differ as not applicable / not met: 2
+    differ as met / unable to determine: 1
+    differ as met / not met / partially met: 1

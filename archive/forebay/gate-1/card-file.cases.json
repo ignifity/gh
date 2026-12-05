@@ -1,0 +1,84 @@
+{
+  "note": "What a card file is, for the hub (RequirementCard.FromFile) and for the scripts (card_of). Every card here is invented and is in no test set.",
+  "cases": [
+    {
+      "why": "a title, an empty line and a description",
+      "file": "# Late fees by text message\n\nPatrons want to hear of a late fee by text message.\n",
+      "title": "Late fees by text message",
+      "description": "Patrons want to hear of a late fee by text message."
+    },
+    {
+      "why": "a description of more than one paragraph keeps its lines",
+      "file": "# Late fees\n\nFirst paragraph.\n\nSecond paragraph,\non two lines.\n",
+      "title": "Late fees",
+      "description": "First paragraph.\n\nSecond paragraph,\non two lines."
+    },
+    {
+      "why": "line ends of Windows read the same",
+      "file": "# Late fees\r\n\r\nFirst line.\r\nSecond line.\r\n",
+      "title": "Late fees",
+      "description": "First line.\nSecond line."
+    },
+    {
+      "why": "a lone carriage return ends a line too",
+      "file": "# Late fees\r\rFirst line.\rSecond line.",
+      "title": "Late fees",
+      "description": "First line.\nSecond line."
+    },
+    {
+      "why": "space around the file, the title and the description is taken off",
+      "file": "\n\n#   Late fees  \n\n\n   The description.   \n\n",
+      "title": "Late fees",
+      "description": "The description."
+    },
+    {
+      "why": "a card with a title and nothing else has an empty description",
+      "file": "# Late fees",
+      "title": "Late fees",
+      "description": ""
+    },
+    {
+      "why": "a heading further down is part of the description",
+      "file": "# Late fees\n\nSome words.\n\n# Not a second title\n",
+      "title": "Late fees",
+      "description": "Some words.\n\n# Not a second title"
+    },
+    {
+      "why": "a line separator of Unicode does not end a line",
+      "file": "# Late\u2028fees\n\nOne\u2028line.",
+      "title": "Late\u2028fees",
+      "description": "One\u2028line."
+    },
+    {
+      "why": "a no-break space at the end is space",
+      "file": "# Late fees\u00a0\n\nThe description.\u00a0",
+      "title": "Late fees",
+      "description": "The description."
+    },
+    {
+      "why": "an empty file is no card",
+      "file": "",
+      "refused": true
+    },
+    {
+      "why": "a file that starts with words is no card",
+      "file": "Late fees\n\nThe description.",
+      "refused": true
+    },
+    {
+      "why": "a heading of the second rank is no title",
+      "file": "## Late fees\n\nThe description.",
+      "refused": true
+    },
+    {
+      "why": "a title of spaces is no title",
+      "file": "#    \n\nThe description.",
+      "refused": true
+    },
+    {
+      "why": "a number sign without a space is no title",
+      "file": "#Late fees\n\nThe description.",
+      "refused": true
+    }
+  ]
+}

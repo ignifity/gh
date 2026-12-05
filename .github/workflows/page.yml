@@ -1,0 +1,40 @@
+name: page
+
+# A look at the markup of a page of the standards by pull request. A merge to main that changes
+# ops/page.json fetches the page that file names, which must be a page of the manifest, and
+# prints the markup around the words the file asks for, with a count of the elements inside the
+# main part of the page. The parser reads a page by its elements, so a rule of the parser is
+# written from the markup and not from a description of the page (decision of 11 November:
+# two sections of a guide were published without the labels of their lists).
+#
+# No sign in: the pages are public, and nothing is written anywhere. The request, its reason
+# and its result are then in the repository and in this log.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/page.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ops-page
+  cancel-in-progress: false
+
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Look at what ops/page.json asks for
+        run: |
+          cat ops/page.json
+          python3 ops/show_page.py ops/page.json

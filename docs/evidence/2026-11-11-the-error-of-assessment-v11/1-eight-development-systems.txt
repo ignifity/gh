@@ -1,0 +1,39 @@
+The error of assessment-v11 on eight development systems, three runs each. Workflow run 43036528656, 11 November 2026.
+Lines of the log of the script ops/run_evaluation.py, without the time of the runner: for each of the two batches, one line a run and the line of the whole batch.
+Both batches together: 1,059 findings graded, 111 wrong (10.5 percent), 11 of them at high confidence.
+
+batch ops-43036528656.1-1 | prompt assessment-v11 | snapshot snap-c120d96906c924b8
+BY CLAUSE
+card 4 run 1 | graded 62: exact 42 (67.7%), accepted 11, wrong 9 (14.5%), wrong at high confidence 0 | scope right 1 of 4, left out 0, judged without need 0, left open and judged 3 | ground truth: draft
+card 4 run 2 | graded 62: exact 42 (67.7%), accepted 11, wrong 9 (14.5%), wrong at high confidence 0 | scope right 1 of 4, left out 0, judged without need 0, left open and judged 3 | ground truth: draft
+card 4 run 3 | graded 62: exact 41 (66.1%), accepted 13, wrong 8 (12.9%), wrong at high confidence 1 | scope right 1 of 4, left out 0, judged without need 0, left open and judged 3 | ground truth: draft
+card 6 run 1 | graded 27: exact 25 (92.6%), accepted 2, wrong 0 (0.0%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 6 run 2 | graded 27: exact 25 (92.6%), accepted 2, wrong 0 (0.0%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 6 run 3 | graded 27: exact 25 (92.6%), accepted 2, wrong 0 (0.0%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 9 run 1 | graded 24: exact 17 (70.8%), accepted 3, wrong 4 (16.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 9 run 2 | graded 24: exact 18 (75.0%), accepted 3, wrong 3 (12.5%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 9 run 3 | graded 24: exact 15 (62.5%), accepted 5, wrong 4 (16.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 10 run 1 | graded 27: exact 16 (59.3%), accepted 8, wrong 3 (11.1%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 10 run 2 | graded 27: exact 18 (66.7%), accepted 6, wrong 3 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 10 run 3 | graded 27: exact 19 (70.4%), accepted 5, wrong 3 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 12 graded run(s) of the batch | graded 420: exact 303 (72.1%), accepted 71, wrong 46 (11.0%), wrong at high confidence 5 | scope right 39 of 48, left out 0, judged without need 0, left open and judged 9 | ground truth: draft
+how often each confidence level was right: high 10 of 15 (66.7%), medium 76 of 111 (68.5%), low 288 of 294 (98.0%)
+done: every run ended as Evaluated; 8 grade(s) failed, which the request allows
+
+batch ops-43036528656.1-2 | prompt assessment-v11 | snapshot snap-c120d96906c924b8
+BY CLAUSE
+card 5 run 1 | graded 62: exact 46 (74.2%), accepted 10, wrong 6 (9.7%), wrong at high confidence 0 | scope right 2 of 4, left out 0, judged without need 0, left open and judged 2 | ground truth: draft
+card 5 run 2 | graded 62: exact 47 (75.8%), accepted 8, wrong 7 (11.3%), wrong at high confidence 1 | scope right 2 of 4, left out 0, judged without need 0, left open and judged 2 | ground truth: draft
+card 5 run 3 | graded 62: exact 48 (77.4%), accepted 8, wrong 6 (9.7%), wrong at high confidence 0 | scope right 2 of 4, left out 0, judged without need 0, left open and judged 2 | ground truth: draft
+card 11 run 1 | graded 62: exact 51 (82.3%), accepted 5, wrong 6 (9.7%), wrong at high confidence 2 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 11 run 2 | graded 62: exact 50 (80.6%), accepted 6, wrong 6 (9.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 11 run 3 | graded 62: exact 51 (82.3%), accepted 4, wrong 7 (11.3%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 12 run 1 | graded 27: exact 21 (77.8%), accepted 3, wrong 3 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 12 run 2 | graded 27: exact 21 (77.8%), accepted 4, wrong 2 (7.4%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 12 run 3 | graded 27: exact 19 (70.4%), accepted 5, wrong 3 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 13 run 1 | graded 62: exact 42 (67.7%), accepted 12, wrong 8 (12.9%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 13 run 2 | graded 62: exact 44 (71.0%), accepted 12, wrong 6 (9.7%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card 13 run 3 | graded 62: exact 44 (71.0%), accepted 13, wrong 5 (8.1%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 12 graded run(s) of the batch | graded 639: exact 484 (75.7%), accepted 90, wrong 65 (10.2%), wrong at high confidence 6 | scope right 42 of 48, left out 0, judged without need 0, left open and judged 6 | ground truth: draft
+how often each confidence level was right: high 64 of 70 (91.4%), medium 185 of 221 (83.7%), low 325 of 348 (93.4%)
+done: every run ended as Evaluated; 6 grade(s) failed, which the request allows

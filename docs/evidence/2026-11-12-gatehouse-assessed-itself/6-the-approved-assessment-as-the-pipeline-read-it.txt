@@ -1,0 +1,29 @@
+The second assessment of card 3 after a named person approved it, as the pipeline read it through the read door.
+Workflow run 43297467097, 12 November 2026, 15:09 Ottawa. Lines of the log of the script ops/run_read.py, without the time of the runner. The times in the lines are UTC.
+
+DOOR: a call without a key is refused (401).
+SYSTEM 3: latest assessment
+  run run-31d666c0113d6149 | state Approved | prompt assessment-v11 | snapshot snap-0dc5fea249299ab9 | revision 16 | made 2026-11-12T19:22:45.7981748+00:00
+  code: the hub at commit 417e7dc84a6fb1d68a94c72d6116127266b9b687
+  findings 36: met 2, partially met 12, not met 10, not applicable 9, unable to determine 3
+  scope: AI Strategy: applies no, requirements judged no
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies no, requirements judged no
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 1 attached to the card when it was assessed, 1 kept by the hub; the approval is bound to them (fingerprint cb89f34c11bf)
+    file: door-2026-11-11-ca1e6c2453e9.measures.json | 458 bytes | SHA-256 ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286 | attached by gatehouseid at 2026-11-12T15:11:34.2+00:00, revision 5 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286
+  attestations: none was on the card when it was assessed
+  measures: catalog measures-b8d74bae846d3667; 3 of 8 are for this system: 3 met, 0 not met, 0 unable to determine
+    measure gatehouse-difference-between-two-batches: met | 1.7 points, measured on 2026-11-11 on a sample of 2. The measure asks for at most 3 points. | from door-2026-11-11-ca1e6c2453e9.measures.json (SHA-256 ca1e6c2453e9), attached by gatehouseid at 2026-11-12T15:11:34.2+00:00
+    measure gatehouse-instruments-left-out: met | 0 runs, measured on 2026-11-11 on a sample of 12. The measure asks for at most 0 runs. | from door-2026-11-11-ca1e6c2453e9.measures.json (SHA-256 ca1e6c2453e9), attached by gatehouseid at 2026-11-12T15:11:34.2+00:00
+    measure gatehouse-wrong-findings: met | 10.1 percent, measured on 2026-11-11 on a sample of 525. The measure asks for at most 20 percent. | from door-2026-11-11-ca1e6c2453e9.measures.json (SHA-256 ca1e6c2453e9), attached by gatehouseid at 2026-11-12T15:11:34.2+00:00
+    measure input-data-age: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure input-records-complete: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure outcome-gap-between-groups: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-2, whose instrument is not judged for this system.
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-1, whose instrument is not judged for this system.
+    results file door-2026-11-11-ca1e6c2453e9.measures.json: read, 3 result(s), measured on 2026-11-11
+  finding work items: 25 (395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419); closed of earlier assessments: 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394
+  decision: approved by qussai khader at 2026-11-12T20:02:48.203+00:00, revision 19, approval hash 603ad2cee639, written on the card yes, overrides 0
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-31d666c0113d6149-efdb922186d7.json
+  interface: the record is what interfaces/openapi.json says a run record is
+READ: 1 system(s), 0 not as expected.

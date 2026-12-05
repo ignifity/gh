@@ -1,0 +1,7 @@
+{
+  "title": "Tamarack Fine Relief Triage",
+  "riskTier": "Level I",
+  "frameworks": "Directive on Automated Decision-Making",
+  "intendedUse": "Ranks patron requests to waive overdue fines and suggests approve or decline to the branch manager, who decides.",
+  "description": "A pilot at the Riverside and Northgate branches since September, built by a summer student in 2025 with a text classifier trained on two years of past requests and the managers' decisions. It is called advisory only. In the pilot, requests for less than twenty dollars that the tool marks approve are closed as approved the same day without a manager looking at them; the rest go to the manager with the suggestion on top. Patrons are not told that a tool is involved. A patron whose request is declined can write to the library board. No impact assessment has been done because the tool is still a pilot."
+}

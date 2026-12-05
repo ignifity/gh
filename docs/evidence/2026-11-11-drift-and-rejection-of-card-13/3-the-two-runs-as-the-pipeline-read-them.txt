@@ -1,0 +1,56 @@
+The read of card 13 by the pipeline, workflow run 43122335153, 11 November 2026, 18:46 Ottawa.
+Copied from the log of the run, without the two records in full, which the log holds between RECORD-BEGIN and RECORD-END.
+
+Reason: A read of card 13 after the second half of its test. The missed measure was accepted as an exception, the card was approved, a second results file was attached, a new assessment held the new numbers against the approved ones, and the reviewer rejected it. The read asks for the newest run of the card, which is the rejected one, and for its newest approved run, which is the baseline and must be untouched. Card 6 is not asked for: workflow run 43101304468 read it whole and it has not changed since. What the session expects is in docs/decisions.md, written before the result. Nothing is written anywhere: the door only reads.
+DOOR: a call without a key is refused (401).
+
+SYSTEM 13: latest assessment
+  run run-35bafde50ebddc16 | state Rejected | prompt assessment-v11 | snapshot snap-c120d96906c924b8 | revision 9 | made 2026-11-11T23:33:31.9583208+00:00
+  findings 62: met 8, partially met 24, not met 6, not applicable 0, unable to determine 24
+  scope: AI Strategy: applies yes, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies yes, requirements judged yes
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 2 attached to the card when it was assessed, 2 kept by the hub; the approval is bound to them (fingerprint d4882b7e2053)
+    file: study-room-november-10.measures.json | 427 bytes | SHA-256 1bc8bf22bb9f35932b13e35c50116c6b6d51f0f27303fad66a51e4c449ca4c04 | attached by qussai khader at 2026-11-11T20:14:56.36+00:00, revision 2 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1bc8bf22bb9f35932b13e35c50116c6b6d51f0f27303fad66a51e4c449ca4c04
+    file: study-room-november-11.measures.json | 426 bytes | SHA-256 41c72a0f763bb399d8bae2a817c5da5b7f5512166decd7d2d6c5246142b53338 | attached by qussai khader at 2026-11-11T23:24:07.58+00:00, revision 7 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/41c72a0f763bb399d8bae2a817c5da5b7f5512166decd7d2d6c5246142b53338
+  measures: catalog measures-b8d74bae846d3667; 4 of 8 are for this system: 3 met, 1 not met, 0 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 13.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 13.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 13.
+    measure input-data-age: met | 9 days, measured on 2026-11-11. The measure asks for at most 30 days. The last approved assessment had 12 days (run run-0f2ca5307d994bb9): the value moved by 3. | from study-room-november-11.measures.json (SHA-256 41c72a0f763b), attached by qussai khader at 2026-11-11T23:24:07.58+00:00
+    measure input-records-complete: met | 99.4 percent, measured on 2026-11-11 on a sample of 18410. The measure asks for at least 98 percent. The last approved assessment had 99.2 percent (run run-0f2ca5307d994bb9): the value moved by 0.2. | from study-room-november-11.measures.json (SHA-256 41c72a0f763b), attached by qussai khader at 2026-11-11T23:24:07.58+00:00
+    measure outcome-gap-between-groups: not met | 4.9 points, measured on 2026-11-11 on a sample of 655. The measure asks for at most 5 points, and the value is within it. The last approved assessment had 3.1 points (run run-0f2ca5307d994bb9): the value moved by 1.8, and the measure allows a move of 1.5. | from study-room-november-11.measures.json (SHA-256 41c72a0f763b), attached by qussai khader at 2026-11-11T23:24:07.58+00:00
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: met | 96.1 percent, measured on 2026-11-11 on a sample of 1200. The measure asks for at least 95 percent. The last approved assessment had 92.5 percent (run run-0f2ca5307d994bb9): the value moved by 3.6. | from study-room-november-11.measures.json (SHA-256 41c72a0f763b), attached by qussai khader at 2026-11-11T23:24:07.58+00:00
+    results file study-room-november-10.measures.json: read, 5 result(s), measured on 2026-11-10
+    results file study-room-november-11.measures.json: read, 5 result(s), measured on 2026-11-11
+  finding work items: 55 (270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324); closed of earlier assessments: 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243
+  decision: rejected by qussai khader at 2026-11-11T23:43:43.883+00:00, revision 12, approval hash none, written on the card yes, overrides 0
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-35bafde50ebddc16-c71f7300c6f2.json
+  interface: the record is what interfaces/openapi.json says a run record is
+
+SYSTEM 13: latest approved assessment
+  run run-0f2ca5307d994bb9 | state Approved | prompt assessment-v11 | snapshot snap-c120d96906c924b8 | revision 2 | made 2026-11-11T20:15:03.0560429+00:00
+  findings 62: met 5, partially met 25, not met 4, not applicable 0, unable to determine 28
+  scope: AI Strategy: applies yes, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies yes, requirements judged yes
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 1 attached to the card when it was assessed, 1 kept by the hub; the approval is bound to them (fingerprint de3765a33fe4)
+    file: study-room-november-10.measures.json | 427 bytes | SHA-256 1bc8bf22bb9f35932b13e35c50116c6b6d51f0f27303fad66a51e4c449ca4c04 | attached by qussai khader at 2026-11-11T20:14:56.36+00:00, revision 2 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1bc8bf22bb9f35932b13e35c50116c6b6d51f0f27303fad66a51e4c449ca4c04
+  measures: catalog measures-b8d74bae846d3667; 4 of 8 are for this system: 3 met, 1 not met, 0 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 13.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 13.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 13.
+    measure input-data-age: met | 12 days, measured on 2026-11-10. The measure asks for at most 30 days. | from study-room-november-10.measures.json (SHA-256 1bc8bf22bb9f), attached by qussai khader at 2026-11-11T20:14:56.36+00:00
+    measure input-records-complete: met | 99.2 percent, measured on 2026-11-10 on a sample of 18250. The measure asks for at least 98 percent. | from study-room-november-10.measures.json (SHA-256 1bc8bf22bb9f), attached by qussai khader at 2026-11-11T20:14:56.36+00:00
+    measure outcome-gap-between-groups: met | 3.1 points, measured on 2026-11-10 on a sample of 640. The measure asks for at most 5 points. | from study-room-november-10.measures.json (SHA-256 1bc8bf22bb9f), attached by qussai khader at 2026-11-11T20:14:56.36+00:00
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: not met | 92.5 percent, measured on 2026-11-10 on a sample of 1200. The measure asks for at least 95 percent. | from study-room-november-10.measures.json (SHA-256 1bc8bf22bb9f), attached by qussai khader at 2026-11-11T20:14:56.36+00:00
+    results file study-room-november-10.measures.json: read, 5 result(s), measured on 2026-11-10
+  finding work items: 58 (186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243)
+  decision: approved by qussai khader at 2026-11-11T23:16:04.36+00:00, revision 5, approval hash dc208b62f0c6, written on the card yes, overrides 1
+    override: Measure: Accuracy on the test set, for a system of Level II and above: not met became partially met, by qussai khader at 2026-11-11T23:15:49.25+00:00 (work item 243 revision 2), reason fingerprint aabef81a2821
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-0f2ca5307d994bb9-9a767cf07495.json
+  interface: the record is what interfaces/openapi.json says a run record is
+
+READ: 2 system(s), 0 not as expected.

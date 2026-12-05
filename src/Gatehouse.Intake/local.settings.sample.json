@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "APPCONFIG_ENDPOINT": "https://gatehouseappcfg.azconfig.io",
+    "EVENTGRID_TOPIC_ENDPOINT": "https://gatehouseeg.canadacentral-1.eventgrid.azure.net/api/events",
+    "COSMOS_ENDPOINT": "https://gatehousecosmos.documents.azure.com:443/",
+    "SERVICEHOOK_HEADER_VALUE": "set-locally-and-never-commit",
+    "AZURE_CLIENT_ID": "client-id-of-gatehouseid"
+  }
+}

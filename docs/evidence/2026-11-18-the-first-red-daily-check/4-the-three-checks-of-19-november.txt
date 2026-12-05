@@ -1,0 +1,75 @@
+What the three daily checks of 19 November 2026 printed. Each was started by the schedule of the pipeline, at commit 9d0a9fa, and nobody asked for it, so nothing was expected of it in the log. The lines of the step that runs the check, and the one line of the step that tells a person. Left out: the report in JSON of the watch, the rules file the data check prints before it reads, and its line by line table, which says the same as its last line.
+
+1. The watch of the official pages, workflow run 44595453455. Its time is 10:47 UTC; it started at 19:09:56 UTC (14:09 Ottawa), 8 hours and 23 minutes later.
+   reason: The daily watch of the official pages, started by the schedule of the pipeline. Nobody asked for it by pull request: it asks whether the pages of the standards still give what is published. It publishes nothing.
+   SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+   dry run:
+     PredictedSnapshotId snap-0dc5fea249299ab9 | SnapshotId None | total 381
+     Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+     Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+     Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+     AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+     AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 15, judge 14
+     Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+     Digital Standards | RETIRED on 2026-11-13 | nothing of it is published | why: It was added on this day to show on the prototype how a framework is retired (outcome 4A), on the owner's yes, and it is taken out now that the proof is made. One card named it and was assessed against it and approved. Its requirements stay in the snapshot they were published in.
+   TEXTS-BEGIN: what a publish would add, 0 chunk(s)
+   TEXTS-END
+   DAILY: the official pages give what is published: 381 chunks, snapshot snap-0dc5fea249299ab9. No requirement changed at its source.
+   TELL: the check of the official pages against what is published is green again. 1 issue(s) closed.
+
+2. The data check, workflow run 44599157486. Its time is 11:17 UTC; it started at 19:31:15 UTC (14:31 Ottawa), 8 hours and 14 minutes later.
+   WHAT A FUNCTION APP ASKS OF A CALLER BESIDE A KEY: a sign in, read from the settings of its built-in authentication.
+   gatehousefn | asks of a caller: a sign in with Microsoft Entra ID, in this tenant, for one application: a call without a token is refused by the platform with 401, except to /api/servicehook. Callers: gatehouse-deploy (4090a99295c5). | the rules say why: The operator turned the sign in on on 18 November 2026 (infra/deploy.md, step 19; docs/data-control-design.md, decision 19). A call to a door needs the key of that door and a token of an identity on the list. The door of the service hook is outside: Azure DevOps sends no token, and that door holds every call to the secret value of one header. 
+   DATA CHECK: 127 line(s) as the rules say, 0 differ, 0 not read.
+   TELL: the check of the live resources against the data rules is green, and no issue of it is open. Nothing to say.
+
+3. The check of the register, workflow run 44600331003. Its time is 11:47 UTC; it started at 19:37:57 UTC (14:37 Ottawa), 7 hours and 51 minutes later. It reads the record the timer of the Intake made at 09:30 UTC.
+   reason: The daily check of the register, started by the schedule of the pipeline. Nobody asked for it by pull request: it holds every approved system against the standards the hub assesses against today.
+   SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+   asked: preview of the register against snap-0dc5fea249299ab9 is run-94aa0d285de314a5 (ops-44600331003.1/preview)
+   [1s] not started
+   [41s] Drafting, 3 system(s)
+   [51s] Checked, 14 system(s)
+   CHECK run-94aa0d285de314a5: preview against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+     code: the hub at commit 769ca2192917dbcd462b0512f9f87e882e1b9c8a
+     asked by: reassessment workflow, run 44600331003 (signed in as principal 4090a99295c5)
+     work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 37 | not affected
+         Approved against snap-2f81eba62891b4b9. Nothing an assessment of this system reads differs in snap-0dc5fea249299ab9.
+     work item 4 | Tamarack Branch Staffing Forecaster | New at revision 48 | not approved
+         The card is in New. There is no approval to hold against the standards.
+     work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+         The card is in Awaiting approval. There is no approval to hold against the standards.
+     work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+         Approved against snap-0dc5fea249299ab9.
+     work item 7 | Audit test, do not assess | New at revision 1 | not approved
+         The card is in New. There is no approval to hold against the standards.
+     work item 8 | test guardrail | Drafting at revision 3 | not approved
+         The card is in Drafting. There is no approval to hold against the standards.
+     work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+         The card is in New. There is no approval to hold against the standards.
+     work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+         The card is in New. There is no approval to hold against the standards.
+     work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+         The card is in New. There is no approval to hold against the standards.
+     work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+         The card is in New. There is no approval to hold against the standards.
+     work item 13 | Tamarack Study Room Booking Suspender | Approved at revision 23 | current
+         Approved against snap-0dc5fea249299ab9.
+     work item 634 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+         The card is in Awaiting approval. There is no approval to hold against the standards.
+     work item 686 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+         The card is in Awaiting approval. There is no approval to hold against the standards.
+     work item 738 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+         The card is in Awaiting approval. There is no approval to hold against the standards.
+     14 system(s): current 2, not affected 1, not approved 11
+     interface: the record is what interfaces/openapi.json says a run record is
+   PREVIEW: would send back to New: no system; could not be compared: no system
+   TIMER run-07f2cd7dbed986ed: the check of 2026-11-19 (timer/2026-11-19) against snap-0dc5fea249299ab9; Checked
+     made at 2026-11-19T09:30:54.5221011+00:00, 0 minute(s) after 09:30 UTC; asked by the timer of the Intake
+     interface: the record is what interfaces/openapi.json says a run record is
+     pages: the official pages give what is published: 381 chunks, snapshot snap-0dc5fea249299ab9
+     register: 14 system(s): current 2, not affected 1, not approved 11; would send back to New: no system; could not be compared: no system
+   TIMER: the pages give what is published, and every approved system stands as it was approved.
+   DAILY: every approved system stands as it was approved. No reassessment is required.
+   done
+   TELL: the check of the register against the standards is green, and no issue of it is open. Nothing to say.

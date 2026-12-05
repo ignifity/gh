@@ -1,0 +1,3 @@
+{
+  "reason": "The check of the live resources after the check itself was mended (issue 373). On 23 November 2026 the Azure CLI took 2026-12-01, the newest stable version of the API of a storage account, which Canada Central did not offer yet, and the three lines of gatehousest were not read. The check now reads a storage account with 2026-09-01 (ops/run_data_check.py, API_VERSIONS). No rule changed, and nothing in Azure. Expected: green, 127 lines as the rules say, none that differs and none that was not read, and the five lines of gatehousest as on 22 November. The check asks for no key and calls no door. What the session expects is in docs/decisions.md, in the entry of this pull request, written before the run."
+}

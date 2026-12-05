@@ -1,0 +1,100 @@
+name: ops
+
+# Operations by pull request. A merge to main that changes ops/indexer.json runs the standards
+# indexer as that file asks: a dry run, or a publish that is locked to the snapshot id of the
+# dry run it follows. The request, its reason and its result are then in the repository and in
+# this log, like every other change (decision of 10 November: the session runs operations
+# through the pipeline, and never holds a key).
+#
+# Sign in is the same workload identity as the deploy (gatehouse-deploy, Contributor on the
+# resource group). It reads the Function key at run time; the key is masked and never printed.
+# The run waits for a running deploy to end first, so the indexer runs on the code just
+# deployed: a request may be merged with the change of the parser or of the role files it is for.
+#
+# The indexer also starts by itself once a day, as a watch of the official pages (essential
+# outcome 1, the word continuous): a dry run that asks whether the pages still give what is
+# published. It is red when a document has a text to add, to retire or to change: a red run is
+# how a person learns, on that day, that a requirement changed at its source. It publishes
+# nothing. A publish stays a request by pull request. Qussai approves the schedule by merging
+# the pull request that adds it. The time is in UTC: 10:47 is 05:47 in Ottawa in winter and
+# 06:47 in summer, half an hour before the daily data check and an hour before the daily
+# check of the register.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/indexer.json'
+  schedule:
+    - cron: '47 10 * * *'
+
+permissions:
+  contents: read
+  id-token: write # the OIDC token GitHub exchanges for gatehouse-deploy
+  issues: write   # a red daily check opens an issue, and a green one closes it (ops/tell_a_person.py)
+  actions: read   # to see whether a deploy is still running
+
+concurrency:
+  group: ops
+  cancel-in-progress: false
+
+env:
+  RESOURCE_GROUP: gatehousedev
+  FUNCTION_APP: gatehousefn
+
+jobs:
+  indexer:
+    if: vars.AZURE_CLIENT_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Wait until no deploy is running
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 90); do
+            busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?per_page=20" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+            if [ "$busy" = "0" ]; then
+              echo "No deploy is running."
+              exit 0
+            fi
+            echo "A deploy is running or waiting ($busy). The indexer waits, so it runs on the code just deployed."
+            sleep 20
+          done
+          echo "A deploy was still running after 30 minutes."
+          exit 1
+
+      - uses: azure/login@7184910d9eb2b1c5e48f7073824a90609bb9b6d6 # v2.3.1
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Run the indexer as ops/indexer.json asks, or the daily watch
+        run: |
+          INDEXER_HOST=$(az resource show -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --resource-type Microsoft.Web/sites --query properties.defaultHostName -o tsv)
+          INDEXER_KEY=$(az functionapp function keys list -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --function-name IndexStandards --query default -o tsv)
+          echo "::add-mask::$INDEXER_KEY"
+          export INDEXER_HOST INDEXER_KEY
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            python3 ops/run_indexer.py --daily
+          else
+            cat ops/indexer.json
+            python3 ops/run_indexer.py ops/indexer.json
+          fi
+
+      # A red daily check tells a person, and a green one after it says so (ops/tell_a_person.py;
+      # docs/data-control-design.md, decision 20). Only for a run the schedule started, and only
+      # when the owner turned the alert on in the variable TELL_A_PERSON of the repository. The
+      # person is named in the secret TELL_A_PERSON_WHO of the repository, and in no file: GitHub
+      # hides the value of a secret in this log, and it does not hide the value of a variable.
+      # The name reaches this step from the secret alone: a variable of that name is given to no step.
+      - name: Tell a person when the daily check is red, and say so when it is green again
+        if: always() && github.event_name == 'schedule' && vars.TELL_A_PERSON == 'on'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUTCOME: ${{ job.status }}
+          TELL_A_PERSON_WHO: ${{ secrets.TELL_A_PERSON_WHO }}
+        run: python3 ops/tell_a_person.py watch "$OUTCOME"

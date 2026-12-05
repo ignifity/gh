@@ -1,0 +1,7 @@
+{
+  "title": "Tamarack Entrance People Counter",
+  "riskTier": "Level I",
+  "frameworks": "AI Strategy;AI ethics",
+  "intendedUse": "Counts people entering and leaving each branch from the entrance security cameras, to report hourly occupancy for fire code limits and for planning opening hours.",
+  "description": "A computer vision model bought from a vendor in 2023 runs on a small computer beside each entrance camera. It counts heads crossing a line and sends only the hourly totals to the facilities dashboard. No image leaves the device and none is stored; faces are not recognized and nobody is identified. Branch managers use the totals to plan opening hours and to report occupancy to the fire marshal once a year. A sign at each entrance says that cameras are in use for security and for counting visitors. The vendor updates the model twice a year. When it was installed the facilities team compared the counts against a manual door count for one week at two branches and found them within five percent. Nothing has been checked since."
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Tamarack Reading Habits Study Model",
+  "owner": "Research Librarian",
+  "riskTier": "Level I",
+  "frameworks": "Directive on Automated Decision-Making;AI ethics",
+  "intendedUse": "Groups anonymized borrowing histories into reading patterns for a two year study with a university.",
+  "description": "Used only by the library's research librarian and two university researchers, for a study that ends next December. A clustering model is fitted once a term to five years of borrowing histories. Before the data leaves the circulation system, card numbers are replaced with random codes and birth dates with age bands; the university's research ethics board approved the study in 2025 and the data sharing agreement names the fields. The results are tables and charts in the study's reports. No patron's account, service or record is changed by anything the model produces, and branch staff do not see its output. The study's first report was published on the library's website with a plain language summary of the method. The code is kept in the university's repository, which the library can read."
+}

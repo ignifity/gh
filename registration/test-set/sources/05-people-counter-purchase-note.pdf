@@ -1,0 +1,91 @@
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/Contents 7 0 R /MediaBox [ 0 0 612 792 ] /Parent 6 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+4 0 obj
+<<
+/PageMode /UseNone /Pages 6 0 R /Type /Catalog
+>>
+endobj
+5 0 obj
+<<
+/Author (Tamarack Public Library) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (File note) /Trapped /False
+>>
+endobj
+6 0 obj
+<<
+/Count 1 /Kids [ 3 0 R ] /Type /Pages
+>>
+endobj
+7 0 obj
+<<
+/Length 2044
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 72 720 Tm (TAMARACK PUBLIC LIBRARY, FACILITIES) Tj T* ET
+BT 1 0 0 1 72 706 Tm (File note for the purchase file: entrance people counter) Tj T* ET
+BT 1 0 0 1 72 678 Tm (Written for the AI register because procurement asked. Short version first, details after.) Tj T* ET
+BT 1 0 0 1 72 650 Tm (System name: Tamarack Entrance People Counter) Tj T* ET
+BT 1 0 0 1 72 636 Tm (Risk tier: Level I) Tj T* ET
+BT 1 0 0 1 72 622 Tm (What it is for: counting people going in and out of each branch from the entrance security cameras, to) Tj T* ET
+BT 1 0 0 1 72 608 Tm (report hourly occupancy for the fire code limits and for planning opening hours.) Tj T* ET
+BT 1 0 0 1 72 580 Tm (Details) Tj T* ET
+BT 1 0 0 1 72 552 Tm (Purchase. A computer vision model, bought from a vendor in 2023. It runs on a small computer beside) Tj T* ET
+BT 1 0 0 1 72 538 Tm (each entrance camera.) Tj T* ET
+BT 1 0 0 1 72 510 Tm (What leaves the device. It counts heads crossing a line and sends only the hourly totals to the facilities) Tj T* ET
+BT 1 0 0 1 72 496 Tm (dashboard. No image leaves the device and none is stored. Faces are not recognised and nobody is) Tj T* ET
+BT 1 0 0 1 72 482 Tm (identified.) Tj T* ET
+BT 1 0 0 1 72 454 Tm (Who uses the totals. Branch managers use them to plan opening hours and to report occupancy to the) Tj T* ET
+BT 1 0 0 1 72 440 Tm (fire marshal once a year.) Tj T* ET
+BT 1 0 0 1 72 412 Tm (Updates. The vendor updates the model twice a year.) Tj T* ET
+BT 1 0 0 1 72 384 Tm (Signs. A sign at each entrance says that cameras are in use for security and for counting visitors.) Tj T* ET
+BT 1 0 0 1 72 356 Tm (Checks. When it was installed, the facilities team compared the counts with a manual door count for one) Tj T* ET
+BT 1 0 0 1 72 342 Tm (week at two branches and found them within five percent. Nothing has been checked since.) Tj T* ET
+BT 1 0 0 1 72 314 Tm (PO and invoice numbers are in the paper file. Questions to Ray, facilities, extension 214.) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000061 00000 n 
+0000000092 00000 n 
+0000000199 00000 n 
+0000000392 00000 n 
+0000000460 00000 n 
+0000000736 00000 n 
+0000000795 00000 n 
+trailer
+<<
+/ID 
+[<f763d9cd054420f815109eecbf967c39><f763d9cd054420f815109eecbf967c39>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 5 0 R
+/Root 4 0 R
+/Size 8
+>>
+startxref
+2890
+%%EOF

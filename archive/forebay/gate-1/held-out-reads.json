@@ -1,0 +1,10 @@
+[
+  {
+    "promptVersion": "forebay-gate-1-v6",
+    "date": "2026-11-28",
+    "why": "Version 6 met every threshold on the development cards but gap (6 of 9 in both runs), and Qussai chose on 28 November 2026 to read the held out cards with it.",
+    "batch": "ops-46197115449.1",
+    "question": "forebay/gate-1/grader/question-v2.md",
+    "graded": "46198873276"
+  }
+]

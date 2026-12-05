@@ -1,0 +1,117 @@
+name: reassessment
+
+# A check of the register by pull request. A merge to main that changes ops/reassessment.json
+# asks the hub to hold every AISystem card against the snapshot of the standards that file
+# names (essential outcome 1; docs/spoke-design.md, decision 22). A preview writes nothing on a
+# card: the log names each system and what an assessment of it would read differently. A flag
+# sends those systems back to New, and it is locked to a preview: the script runs one first and
+# asks for the flag only when the preview names exactly the work items the request expects.
+# The request, its reason and its result are then in the repository and in this log.
+#
+# The check also starts by itself once a day (essential outcome 1, the word continuous): a
+# preview against the snapshot the repository seeds as the pin. It writes nothing on a card.
+# It is red when a system must be assessed again, because its standards, its registration, its
+# files or its measures changed, or its approval is not on record: a red run is how a person
+# learns of it, and the log says how to ask for the flag. Sending a system back stays a flag
+# that a person asks for by pull request. Qussai approves the schedule by merging the pull
+# request that adds it. The time is in UTC: 11:47 is 06:47 in Ottawa in winter and 07:47 in
+# summer, half an hour after the daily data check.
+#
+# Every run also reads the record of the check that the Intake starts by itself, by a timer in
+# Azure at 09:30 UTC (docs/spoke-design.md, decision 47), and prints it. A schedule of GitHub
+# can start hours late, and that timer does not. The daily run is red when that record is not
+# there or says that a person must look. A run by pull request prints it and is not red for it.
+#
+# Sign in is the same workload identity as the deploy (gatehouse-deploy, Contributor on the
+# resource group). It reads the two Function keys at run time; they are masked and never
+# printed. The check waits for a running deploy to end first, so it runs on the code just
+# deployed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/reassessment.json'
+  schedule:
+    - cron: '47 11 * * *'
+
+permissions:
+  contents: read
+  id-token: write # the OIDC token GitHub exchanges for gatehouse-deploy
+  issues: write   # a red daily check opens an issue, and a green one closes it (ops/tell_a_person.py)
+  actions: read   # to see whether a deploy is still running
+
+concurrency:
+  group: ops-reassessment
+  cancel-in-progress: false
+
+env:
+  RESOURCE_GROUP: gatehousedev
+  FUNCTION_APP: gatehousefn
+
+jobs:
+  reassessment:
+    if: vars.AZURE_CLIENT_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Wait until no deploy is running
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 90); do
+            busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?per_page=20" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+            if [ "$busy" = "0" ]; then
+              echo "No deploy is running."
+              exit 0
+            fi
+            echo "A deploy is running or waiting ($busy). The check waits, so it runs on the code just deployed."
+            sleep 20
+          done
+          echo "A deploy was still running after 30 minutes."
+          exit 1
+
+      - uses: azure/login@7184910d9eb2b1c5e48f7073824a90609bb9b6d6 # v2.3.1
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Run the check ops/reassessment.json asks for, or the daily one
+        run: |
+          REASSESSMENT_HOST=$(az resource show -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --resource-type Microsoft.Web/sites --query properties.defaultHostName -o tsv)
+          REASSESSMENT_ASK_KEY=$(az functionapp function keys list -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --function-name RequestReassessment --query default -o tsv)
+          REASSESSMENT_READ_KEY=$(az functionapp function keys list -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --function-name ReadRun --query default -o tsv)
+          if [ -z "$REASSESSMENT_ASK_KEY" ] || [ -z "$REASSESSMENT_READ_KEY" ]; then
+            echo "A Function key is missing. Are RequestReassessment and ReadRun deployed on $FUNCTION_APP?"
+            exit 1
+          fi
+          echo "::add-mask::$REASSESSMENT_ASK_KEY"
+          echo "::add-mask::$REASSESSMENT_READ_KEY"
+          export REASSESSMENT_HOST REASSESSMENT_ASK_KEY REASSESSMENT_READ_KEY
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            python3 ops/run_reassessment.py --daily infra/05-appconfig.bicep
+          else
+            cat ops/reassessment.json
+            python3 ops/run_reassessment.py ops/reassessment.json
+          fi
+
+      # A red daily check tells a person, and a green one after it says so (ops/tell_a_person.py;
+      # docs/data-control-design.md, decision 20). Only for a run the schedule started, and only
+      # when the owner turned the alert on in the variable TELL_A_PERSON of the repository. The
+      # person is named in the secret TELL_A_PERSON_WHO of the repository, and in no file: GitHub
+      # hides the value of a secret in this log, and it does not hide the value of a variable.
+      # The name reaches this step from the secret alone: a variable of that name is given to no step.
+      - name: Tell a person when the daily check is red, and say so when it is green again
+        if: always() && github.event_name == 'schedule' && vars.TELL_A_PERSON == 'on'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUTCOME: ${{ job.status }}
+          TELL_A_PERSON_WHO: ${{ secrets.TELL_A_PERSON_WHO }}
+        run: python3 ops/tell_a_person.py reassessment "$OUTCOME"

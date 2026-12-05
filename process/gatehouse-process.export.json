@@ -1,0 +1,2249 @@
+{
+  "behaviors": [
+    {
+      "color": "E06C00",
+      "customization": "system",
+      "description": "Epic level backlog and board",
+      "inherits": {
+        "behaviorRefName": "System.PortfolioBacklogBehavior"
+      },
+      "name": "Epics",
+      "rank": 40,
+      "referenceName": "Microsoft.VSTS.Agile.EpicBacklogBehavior"
+    },
+    {
+      "color": "773B93",
+      "customization": "system",
+      "description": "Feature level backlog and board",
+      "inherits": {
+        "behaviorRefName": "System.PortfolioBacklogBehavior"
+      },
+      "name": "Features",
+      "rank": 30,
+      "referenceName": "Microsoft.VSTS.Agile.FeatureBacklogBehavior"
+    },
+    {
+      "color": null,
+      "customization": "system",
+      "description": "Enables work items to be ordered relative to other work items",
+      "inherits": null,
+      "name": "Ordered",
+      "rank": 0,
+      "referenceName": "System.OrderedBehavior"
+    },
+    {
+      "color": null,
+      "customization": "system",
+      "description": "Portfolio level backlog and board",
+      "inherits": {
+        "behaviorRefName": "System.OrderedBehavior"
+      },
+      "name": "Portfolio",
+      "rank": 0,
+      "referenceName": "System.PortfolioBacklogBehavior"
+    },
+    {
+      "color": "0098C7",
+      "customization": "inherited",
+      "description": "Requirement level backlog and board",
+      "inherits": {
+        "behaviorRefName": "System.OrderedBehavior"
+      },
+      "name": "Stories",
+      "rank": 20,
+      "referenceName": "System.RequirementBacklogBehavior"
+    },
+    {
+      "color": "A4880A",
+      "customization": "system",
+      "description": "Task level backlog and board",
+      "inherits": {
+        "behaviorRefName": "System.OrderedBehavior"
+      },
+      "name": "Tasks",
+      "rank": 10,
+      "referenceName": "System.TaskBacklogBehavior"
+    }
+  ],
+  "pickLists": [
+    {
+      "id": "d44a33a0-10ec-4913-b479-7d57e3900af5",
+      "isSuggested": false,
+      "items": [
+        "met",
+        "partially met",
+        "not met",
+        "not applicable",
+        "unable to determine"
+      ],
+      "name": "Gatehouse Result",
+      "type": "String"
+    },
+    {
+      "id": "d6954eda-0481-44e0-8695-330e3541ad48",
+      "isSuggested": false,
+      "items": [
+        "Level I",
+        "Level II",
+        "Level III",
+        "Level IV"
+      ],
+      "name": "Gatehouse Risk Tier",
+      "type": "String"
+    },
+    {
+      "id": "7bba7141-440f-4e9a-b973-f43e33d6eca6",
+      "isSuggested": false,
+      "items": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "name": "picklist_b4024a0f-8565-428c-a3bd-3252efc5566c",
+      "type": "Integer"
+    }
+  ],
+  "process": {
+    "customizationType": "inherited",
+    "description": "Gated delivery with the Requirement work item type",
+    "isDefault": false,
+    "isEnabled": true,
+    "name": "Gatehouse",
+    "parentProcessTypeId": "adcc42ab-9882-485e-a3ed-7678f01f66bc",
+    "referenceName": "Inherited.52c8ed1695d74cdca78434554fd0b5d7",
+    "typeId": "52c8ed16-95d7-4cdc-a784-34554fd0b5d7"
+  },
+  "workItemTypes": {
+    "Gatehouse.AISystem": {
+      "fields": [
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Approved By",
+          "referenceName": "Custom.GatehouseApprovedBy",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Approved On",
+          "referenceName": "Custom.GatehouseApprovedOn",
+          "type": "dateTime"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Artifact",
+          "referenceName": "Custom.GatehouseArtifact",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "Standards scope for this system, separated by semicolons. The hub checks the values and uses them as the retrieval filter.",
+          "isLocked": false,
+          "name": "Gatehouse Frameworks",
+          "referenceName": "Custom.GatehouseFrameworks",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "What the system is for, in plain words. The assessment reads this.",
+          "isLocked": false,
+          "name": "Gatehouse Intended Use",
+          "referenceName": "Custom.GatehouseIntendedUse",
+          "required": true,
+          "type": "plainText"
+        },
+        {
+          "customization": "custom",
+          "description": "Id of the standards snapshot used by the last approved assessment. Written by the hub, empty until the first one.",
+          "isLocked": false,
+          "name": "Gatehouse Last Assessed Snapshot",
+          "referenceName": "Custom.GatehouseLastAssessedSnapshot",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Phase",
+          "referenceName": "Custom.GatehousePhase",
+          "type": "integer"
+        },
+        {
+          "customization": "custom",
+          "description": "Impact level from the Algorithmic Impact Assessment, Level I to Level IV.",
+          "isLocked": false,
+          "name": "Gatehouse Risk Tier",
+          "referenceName": "Custom.GatehouseRiskTier",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Run ID",
+          "referenceName": "Custom.GatehouseRunID",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "The person accountable for this AI system.",
+          "isLocked": false,
+          "name": "Gatehouse System Owner",
+          "referenceName": "Custom.GatehouseSystemOwner",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Activated By",
+          "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Activated Date",
+          "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Closed By",
+          "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Closed Date",
+          "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Resolved By",
+          "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Resolved Date",
+          "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "State Change Date",
+          "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "isLocked": false,
+          "name": "Reason",
+          "referenceName": "System.Reason",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "defaultValue": "New",
+          "isLocked": false,
+          "name": "State",
+          "referenceName": "System.State",
+          "required": true,
+          "type": "string"
+        }
+      ],
+      "layout": {
+        "pages": [
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.Details",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Details",
+            "order": 0,
+            "pageType": "custom",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "HtmlFieldControl",
+                        "id": "System.Description",
+                        "inherited": true,
+                        "isContribution": false,
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.Details.Description.WideGroup",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Description",
+                    "order": 0,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseSystemOwner",
+                        "isContribution": false,
+                        "label": "Gatehouse System Owner",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseIntendedUse",
+                        "isContribution": false,
+                        "label": "Gatehouse Intended Use",
+                        "order": 1,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseRiskTier",
+                        "isContribution": false,
+                        "label": "Gatehouse Risk Tier",
+                        "order": 2,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseFrameworks",
+                        "isContribution": false,
+                        "label": "Gatehouse Frameworks",
+                        "order": 3,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseLastAssessedSnapshot",
+                        "isContribution": false,
+                        "label": "Gatehouse Last Assessed Snapshot",
+                        "order": 4,
+                        "readOnly": false,
+                        "visible": true
+                      }
+                    ],
+                    "id": "b56b3b82-82f3-4e9a-a44e-1f8eeeba9f2a",
+                    "isContribution": false,
+                    "label": "AI system",
+                    "order": 1,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseRunID",
+                        "isContribution": false,
+                        "label": "Gatehouse Run ID",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehousePhase",
+                        "isContribution": false,
+                        "label": "Gatehouse Phase",
+                        "order": 1,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseApprovedBy",
+                        "isContribution": false,
+                        "label": "Gatehouse Approved By",
+                        "order": 2,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "DateTimeControl",
+                        "id": "Custom.GatehouseApprovedOn",
+                        "isContribution": false,
+                        "label": "Gatehouse Approved On",
+                        "order": 3,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseArtifact",
+                        "isContribution": false,
+                        "label": "Gatehouse Artifact",
+                        "order": 4,
+                        "readOnly": false,
+                        "visible": true
+                      }
+                    ],
+                    "id": "7fa2d942-d2cf-4b3f-b56c-fe1de7188519",
+                    "isContribution": false,
+                    "label": "Gatehouse run",
+                    "order": 2,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "DeploymentsControl",
+                        "id": "Deployments",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Deployment",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Deployment",
+                    "order": 0,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "id": "Development",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "<LinksControlOptions ViewMode=\"List\" ZeroDataExperience=\"Development\" ShowCallToAction=\"true\"><ListViewOptions GroupLinks=\"false\"></ListViewOptions><LinkFilters><ExternalLinkFilter Type=\"Build\" /><ExternalLinkFilter Type=\"Integrated in build\" /><ExternalLinkFilter Type=\"Pull Request\" /><ExternalLinkFilter Type=\"Branch\" /><ExternalLinkFilter Type=\"Fixed in Commit\" /><ExternalLinkFilter Type=\"Fixed in Changeset\" /><ExternalLinkFilter Type=\"Source Code File\" /><ExternalLinkFilter Type=\"Found in build\" /><ExternalLinkFilter Type=\"GitHub Pull Request\" /><ExternalLinkFilter Type=\"GitHub Commit\" /><ExternalLinkFilter Type=\"GitHub Branch\" /><ExternalLinkFilter Type=\"Security Alert\" /></LinkFilters></LinksControlOptions>",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Development",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Development",
+                    "order": 1,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "id": "Related Work",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "<LinksControlOptions ViewMode=\"List\"><LinkFilters><WorkItemLinkFilter Type=\"System.LinkTypes.Duplicate-Reverse\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Hierarchy-Reverse\" /><WorkItemLinkFilter Type=\"Microsoft.VSTS.Common.TestedBy-Forward\" /><WorkItemLinkFilter Type=\"Microsoft.VSTS.Common.TestedBy-Reverse\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Hierarchy-Forward\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Duplicate-Forward\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Dependency\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Related\" /><ExternalLinkFilter Type=\"GitHub Issue\" /></LinkFilters><Columns><Column Name=\"System.State\" /><Column Name=\"System.ChangedDate\" /><Column Name=\"System.Links.Comment\" /></Columns></LinksControlOptions>",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Related Work",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Related Work",
+                    "order": 2,
+                    "visible": true
+                  }
+                ],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_History",
+            "inherited": true,
+            "isContribution": false,
+            "label": "History",
+            "locked": true,
+            "order": 1,
+            "pageType": "history",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "WorkItemLogControl",
+                        "id": "System.History",
+                        "inherited": true,
+                        "isContribution": false,
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_History.History",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "History",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Links",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Links",
+            "locked": true,
+            "order": 2,
+            "pageType": "links",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "inherited": true,
+                        "isContribution": false,
+                        "metadata": "<LinksControlOptions ZeroDataExperience=\"CallToAction\"><Columns><Column Name=\"System.State\" /><Column Name=\"System.ChangedDate\" /><Column Name=\"System.Links.Comment\" /></Columns></LinksControlOptions>",
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Links.Links",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Links",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Attachments",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Attachments",
+            "locked": true,
+            "order": 3,
+            "pageType": "attachments",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "AttachmentsControl",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "Attachments",
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Attachments.Attachments",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Attachments",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          }
+        ],
+        "systemControls": [
+          {
+            "controlType": "FieldControl",
+            "id": "System.Title",
+            "isContribution": false,
+            "label": "",
+            "readOnly": false,
+            "visible": true,
+            "watermark": "Enter title"
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.AssignedTo",
+            "isContribution": false,
+            "label": "Assi&gned To",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.State",
+            "isContribution": false,
+            "label": "Stat&e",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.Reason",
+            "isContribution": false,
+            "label": "Reason",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemClassificationControl",
+            "id": "System.AreaPath",
+            "isContribution": false,
+            "label": "&Area",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemClassificationControl",
+            "id": "System.IterationPath",
+            "isContribution": false,
+            "label": "Ite&ration",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemLogControl",
+            "id": "System.History",
+            "isContribution": false,
+            "label": "History",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "LinksControl",
+            "id": "Links",
+            "isContribution": false,
+            "label": "Links",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "AttachmentsControl",
+            "id": "Attachments",
+            "isContribution": false,
+            "label": "Attachments",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          }
+        ]
+      },
+      "rules": [
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Rejected"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "Approved"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "97d54858-f3a9-4fa6-acd0-2433907ca2aa",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from Approved"
+        },
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Approved"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Rejected"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "Drafting"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "e26ef92c-25e3-4002-a181-1685797082ae",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from Drafting"
+        },
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Awaiting approval"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Approved"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Rejected"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "New"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "c5f68441-79d7-4440-b1f6-d45919f44e46",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from New"
+        },
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Awaiting approval"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Approved"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "Rejected"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "a46a8ec5-7d74-4a86-b7a4-67bac3b39ec7",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from Rejected"
+        }
+      ],
+      "states": [
+        {
+          "color": "b2b2b2",
+          "customizationType": "custom",
+          "id": "caf77661-13e0-48cd-ab3e-41a62472093c",
+          "name": "New",
+          "order": 1,
+          "stateCategory": "Proposed"
+        },
+        {
+          "color": "007acc",
+          "customizationType": "custom",
+          "id": "02e7baa6-f44c-467b-ac40-2906d4a1a18d",
+          "name": "Drafting",
+          "order": 2,
+          "stateCategory": "InProgress"
+        },
+        {
+          "color": "cc293d",
+          "customizationType": "custom",
+          "id": "cda95c0f-1e4d-49f9-a0b9-812eb67bcd2c",
+          "name": "Rejected",
+          "order": 3,
+          "stateCategory": "InProgress"
+        },
+        {
+          "color": "ff9d00",
+          "customizationType": "custom",
+          "id": "72409f04-d16f-48c4-8862-d37851d43134",
+          "name": "Awaiting approval",
+          "order": 4,
+          "stateCategory": "Resolved"
+        },
+        {
+          "color": "339933",
+          "customizationType": "custom",
+          "id": "9f61064b-4199-4bc8-956a-3a5705359b0d",
+          "name": "Approved",
+          "order": 5,
+          "stateCategory": "Completed"
+        }
+      ],
+      "summary": {
+        "color": "5c2d91",
+        "customization": "custom",
+        "description": "A registered AI system that Gatehouse assesses against Government of Canada requirements. One work item per system.",
+        "icon": "icon_clipboard",
+        "inherits": null,
+        "isDisabled": false,
+        "name": "AISystem",
+        "referenceName": "Gatehouse.AISystem"
+      }
+    },
+    "Gatehouse.Finding": {
+      "fields": [
+        {
+          "customization": "custom",
+          "description": "The confidence of the assessment in its result: high, medium or low. Written by the hub.",
+          "isLocked": false,
+          "name": "Gatehouse Confidence",
+          "referenceName": "Custom.GatehouseConfidence",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "The id of this finding in the run record and the evidence file. Written by the hub.",
+          "isLocked": false,
+          "name": "Gatehouse Finding ID",
+          "referenceName": "Custom.GatehouseFindingID",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "The policy instrument the requirement belongs to. Written by the hub.",
+          "isLocked": false,
+          "name": "Gatehouse Instrument",
+          "referenceName": "Custom.GatehouseInstrument",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "Why the reviewer gave another result. Needed with a reviewed result. It is never sent to the AI.",
+          "isLocked": false,
+          "name": "Gatehouse Override Reason",
+          "referenceName": "Custom.GatehouseOverrideReason",
+          "type": "plainText"
+        },
+        {
+          "customization": "custom",
+          "description": "The id of the requirement this finding is about, with its version. Written by the hub.",
+          "isLocked": false,
+          "name": "Gatehouse Requirement",
+          "referenceName": "Custom.GatehouseRequirement",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "The result the assessment gave. Written by the hub. The record of the run is what counts, not this field.",
+          "isLocked": false,
+          "name": "Gatehouse Result",
+          "referenceName": "Custom.GatehouseResult",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "Set by a reviewer who decides that the result is another one. It counts when the system is approved, with the reason. Empty when the reviewer agrees.",
+          "isLocked": false,
+          "name": "Gatehouse Reviewed Result",
+          "referenceName": "Custom.GatehouseReviewedResult",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Run ID",
+          "referenceName": "Custom.GatehouseRunID",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Activated By",
+          "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Activated Date",
+          "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Closed By",
+          "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Closed Date",
+          "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Resolved By",
+          "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Resolved Date",
+          "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "State Change Date",
+          "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "isLocked": false,
+          "name": "Reason",
+          "referenceName": "System.Reason",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "defaultValue": "New",
+          "isLocked": false,
+          "name": "State",
+          "referenceName": "System.State",
+          "required": true,
+          "type": "string"
+        }
+      ],
+      "layout": {
+        "pages": [
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.Details",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Details",
+            "order": 0,
+            "pageType": "custom",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "HtmlFieldControl",
+                        "id": "System.Description",
+                        "inherited": true,
+                        "isContribution": false,
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.Details.Description.WideGroup",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Description",
+                    "order": 0,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseRequirement",
+                        "isContribution": false,
+                        "label": "Gatehouse Requirement",
+                        "order": 0,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseInstrument",
+                        "isContribution": false,
+                        "label": "Gatehouse Instrument",
+                        "order": 1,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseResult",
+                        "isContribution": false,
+                        "label": "Gatehouse Result",
+                        "order": 2,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseConfidence",
+                        "isContribution": false,
+                        "label": "Gatehouse Confidence",
+                        "order": 3,
+                        "visible": true
+                      }
+                    ],
+                    "id": "79e847c9-0191-40c4-97e9-8395a9fa9ce6",
+                    "isContribution": false,
+                    "label": "Finding",
+                    "order": 1,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseReviewedResult",
+                        "isContribution": false,
+                        "label": "Gatehouse Reviewed Result",
+                        "order": 0,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseOverrideReason",
+                        "isContribution": false,
+                        "label": "Gatehouse Override Reason",
+                        "order": 1,
+                        "visible": true
+                      }
+                    ],
+                    "id": "fb65423c-21d8-4109-b384-b72edbb6fb4c",
+                    "isContribution": false,
+                    "label": "Review",
+                    "order": 2,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseFindingID",
+                        "isContribution": false,
+                        "label": "Gatehouse Finding ID",
+                        "order": 0,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseRunID",
+                        "isContribution": false,
+                        "label": "Gatehouse Run ID",
+                        "order": 1,
+                        "visible": true
+                      }
+                    ],
+                    "id": "08747422-6b48-4b0a-a2c2-f59ec3a0d1dd",
+                    "isContribution": false,
+                    "label": "Gatehouse run",
+                    "order": 3,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "DeploymentsControl",
+                        "id": "Deployments",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Deployment",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Deployment",
+                    "order": 0,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "id": "Development",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "<LinksControlOptions ViewMode=\"List\" ZeroDataExperience=\"Development\" ShowCallToAction=\"true\"><ListViewOptions GroupLinks=\"false\"></ListViewOptions><LinkFilters><ExternalLinkFilter Type=\"Build\" /><ExternalLinkFilter Type=\"Integrated in build\" /><ExternalLinkFilter Type=\"Pull Request\" /><ExternalLinkFilter Type=\"Branch\" /><ExternalLinkFilter Type=\"Fixed in Commit\" /><ExternalLinkFilter Type=\"Fixed in Changeset\" /><ExternalLinkFilter Type=\"Source Code File\" /><ExternalLinkFilter Type=\"Found in build\" /><ExternalLinkFilter Type=\"GitHub Pull Request\" /><ExternalLinkFilter Type=\"GitHub Commit\" /><ExternalLinkFilter Type=\"GitHub Branch\" /><ExternalLinkFilter Type=\"Security Alert\" /></LinkFilters></LinksControlOptions>",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Development",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Development",
+                    "order": 1,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "id": "Related Work",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "<LinksControlOptions ViewMode=\"List\"><LinkFilters><WorkItemLinkFilter Type=\"System.LinkTypes.Duplicate-Reverse\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Hierarchy-Reverse\" /><WorkItemLinkFilter Type=\"Microsoft.VSTS.Common.TestedBy-Forward\" /><WorkItemLinkFilter Type=\"Microsoft.VSTS.Common.TestedBy-Reverse\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Hierarchy-Forward\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Duplicate-Forward\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Dependency\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Related\" /><ExternalLinkFilter Type=\"GitHub Issue\" /></LinkFilters><Columns><Column Name=\"System.State\" /><Column Name=\"System.ChangedDate\" /><Column Name=\"System.Links.Comment\" /></Columns></LinksControlOptions>",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Related Work",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Related Work",
+                    "order": 2,
+                    "visible": true
+                  }
+                ],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_History",
+            "inherited": true,
+            "isContribution": false,
+            "label": "History",
+            "locked": true,
+            "order": 1,
+            "pageType": "history",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "WorkItemLogControl",
+                        "id": "System.History",
+                        "inherited": true,
+                        "isContribution": false,
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_History.History",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "History",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Links",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Links",
+            "locked": true,
+            "order": 2,
+            "pageType": "links",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "inherited": true,
+                        "isContribution": false,
+                        "metadata": "<LinksControlOptions ZeroDataExperience=\"CallToAction\"><Columns><Column Name=\"System.State\" /><Column Name=\"System.ChangedDate\" /><Column Name=\"System.Links.Comment\" /></Columns></LinksControlOptions>",
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Links.Links",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Links",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Attachments",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Attachments",
+            "locked": true,
+            "order": 3,
+            "pageType": "attachments",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "AttachmentsControl",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "Attachments",
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Attachments.Attachments",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Attachments",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          }
+        ],
+        "systemControls": [
+          {
+            "controlType": "FieldControl",
+            "id": "System.Title",
+            "isContribution": false,
+            "label": "",
+            "readOnly": false,
+            "visible": true,
+            "watermark": "Enter title"
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.AssignedTo",
+            "isContribution": false,
+            "label": "Assi&gned To",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.State",
+            "isContribution": false,
+            "label": "Stat&e",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.Reason",
+            "isContribution": false,
+            "label": "Reason",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemClassificationControl",
+            "id": "System.AreaPath",
+            "isContribution": false,
+            "label": "&Area",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemClassificationControl",
+            "id": "System.IterationPath",
+            "isContribution": false,
+            "label": "Ite&ration",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemLogControl",
+            "id": "System.History",
+            "isContribution": false,
+            "label": "History",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "LinksControl",
+            "id": "Links",
+            "isContribution": false,
+            "label": "Links",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "AttachmentsControl",
+            "id": "Attachments",
+            "isContribution": false,
+            "label": "Attachments",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          }
+        ]
+      },
+      "rules": [
+        {
+          "actions": [
+            {
+              "actionType": "makeRequired",
+              "targetField": "Custom.GatehouseOverrideReason",
+              "value": null
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenNot",
+              "field": "Custom.GatehouseReviewedResult",
+              "value": ""
+            }
+          ],
+          "customizationType": "custom",
+          "id": "843136cf-2746-4fcf-bdb8-9a443b6cbb98",
+          "isDisabled": false,
+          "name": "Gatehouse field rule: a reviewed result needs a reason"
+        }
+      ],
+      "states": [
+        {
+          "color": "b2b2b2",
+          "customizationType": "custom",
+          "id": "c11f473f-74f3-43ea-ac30-80a69d820626",
+          "name": "New",
+          "order": 1,
+          "stateCategory": "Proposed"
+        },
+        {
+          "color": "007acc",
+          "customizationType": "custom",
+          "id": "8e0e85e5-6efd-4164-803d-4d2c79357e7b",
+          "name": "In remediation",
+          "order": 2,
+          "stateCategory": "InProgress"
+        },
+        {
+          "color": "ff9d00",
+          "customizationType": "custom",
+          "id": "1dffad8c-1a22-4061-b2ca-12ba183643be",
+          "name": "Resolved",
+          "order": 3,
+          "stateCategory": "Resolved"
+        },
+        {
+          "color": "339933",
+          "customizationType": "custom",
+          "id": "dfd375f1-3136-40d9-9008-909cf819376a",
+          "name": "Closed",
+          "order": 4,
+          "stateCategory": "Completed"
+        }
+      ],
+      "summary": {
+        "color": "cc293d",
+        "customization": "custom",
+        "description": "One finding of a Gatehouse assessment that needs a person: a requirement that is not met, partially met, or that could not be determined. A child of the AISystem it is about. The hub creates it.",
+        "icon": "icon_review",
+        "inherits": null,
+        "isDisabled": false,
+        "name": "Finding",
+        "referenceName": "Gatehouse.Finding"
+      }
+    },
+    "Gatehouse.Requirement": {
+      "fields": [
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Approved By",
+          "referenceName": "Custom.GatehouseApprovedBy",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Approved On",
+          "referenceName": "Custom.GatehouseApprovedOn",
+          "type": "dateTime"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Artifact",
+          "referenceName": "Custom.GatehouseArtifact",
+          "type": "string"
+        },
+        {
+          "customization": "custom",
+          "defaultValue": "0",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Phase",
+          "referenceName": "Custom.GatehousePhase",
+          "type": "integer"
+        },
+        {
+          "customization": "custom",
+          "description": "",
+          "isLocked": false,
+          "name": "Gatehouse Run ID",
+          "referenceName": "Custom.GatehouseRunID",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Activated By",
+          "referenceName": "Microsoft.VSTS.Common.ActivatedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Activated Date",
+          "referenceName": "Microsoft.VSTS.Common.ActivatedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Closed By",
+          "referenceName": "Microsoft.VSTS.Common.ClosedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Closed Date",
+          "referenceName": "Microsoft.VSTS.Common.ClosedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Resolved By",
+          "referenceName": "Microsoft.VSTS.Common.ResolvedBy",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "Resolved Date",
+          "referenceName": "Microsoft.VSTS.Common.ResolvedDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "description": "",
+          "isLocked": false,
+          "name": "State Change Date",
+          "referenceName": "Microsoft.VSTS.Common.StateChangeDate",
+          "type": "dateTime"
+        },
+        {
+          "customization": "inherited",
+          "isLocked": false,
+          "name": "Reason",
+          "referenceName": "System.Reason",
+          "type": "string"
+        },
+        {
+          "customization": "inherited",
+          "defaultValue": "New",
+          "isLocked": false,
+          "name": "State",
+          "referenceName": "System.State",
+          "required": true,
+          "type": "string"
+        }
+      ],
+      "layout": {
+        "pages": [
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.Details",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Details",
+            "order": 0,
+            "pageType": "custom",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "HtmlFieldControl",
+                        "id": "System.Description",
+                        "inherited": true,
+                        "isContribution": false,
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.Details.Description.WideGroup",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Description",
+                    "order": 0,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseRunID",
+                        "isContribution": false,
+                        "label": "Gatehouse Run ID",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehousePhase",
+                        "isContribution": false,
+                        "label": "Gatehouse Phase",
+                        "order": 1,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseApprovedBy",
+                        "isContribution": false,
+                        "label": "Gatehouse Approved By",
+                        "order": 2,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "DateTimeControl",
+                        "id": "Custom.GatehouseApprovedOn",
+                        "isContribution": false,
+                        "label": "Gatehouse Approved On",
+                        "order": 3,
+                        "readOnly": false,
+                        "visible": true
+                      },
+                      {
+                        "controlType": "FieldControl",
+                        "id": "Custom.GatehouseArtifact",
+                        "isContribution": false,
+                        "label": "Gatehouse Artifact",
+                        "order": 4,
+                        "readOnly": false,
+                        "visible": true
+                      }
+                    ],
+                    "id": "b32b00a0-14db-4e36-a0aa-9c37dad61684",
+                    "isContribution": false,
+                    "label": "Gatehouse",
+                    "order": 1,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "DeploymentsControl",
+                        "id": "Deployments",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Deployment",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Deployment",
+                    "order": 0,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "id": "Development",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "<LinksControlOptions ViewMode=\"List\" ZeroDataExperience=\"Development\" ShowCallToAction=\"true\"><ListViewOptions GroupLinks=\"false\"></ListViewOptions><LinkFilters><ExternalLinkFilter Type=\"Build\" /><ExternalLinkFilter Type=\"Integrated in build\" /><ExternalLinkFilter Type=\"Pull Request\" /><ExternalLinkFilter Type=\"Branch\" /><ExternalLinkFilter Type=\"Fixed in Commit\" /><ExternalLinkFilter Type=\"Fixed in Changeset\" /><ExternalLinkFilter Type=\"Source Code File\" /><ExternalLinkFilter Type=\"Found in build\" /><ExternalLinkFilter Type=\"GitHub Pull Request\" /><ExternalLinkFilter Type=\"GitHub Commit\" /><ExternalLinkFilter Type=\"GitHub Branch\" /><ExternalLinkFilter Type=\"Security Alert\" /></LinkFilters></LinksControlOptions>",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Development",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Development",
+                    "order": 1,
+                    "visible": true
+                  },
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "id": "Related Work",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "",
+                        "metadata": "<LinksControlOptions ViewMode=\"List\"><LinkFilters><WorkItemLinkFilter Type=\"System.LinkTypes.Duplicate-Reverse\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Hierarchy-Reverse\" /><WorkItemLinkFilter Type=\"Microsoft.VSTS.Common.TestedBy-Forward\" /><WorkItemLinkFilter Type=\"Microsoft.VSTS.Common.TestedBy-Reverse\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Hierarchy-Forward\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Duplicate-Forward\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Dependency\" /><WorkItemLinkFilter Type=\"System.LinkTypes.Related\" /><ExternalLinkFilter Type=\"GitHub Issue\" /></LinkFilters><Columns><Column Name=\"System.State\" /><Column Name=\"System.ChangedDate\" /><Column Name=\"System.Links.Comment\" /></Columns></LinksControlOptions>",
+                        "order": 0,
+                        "readOnly": false,
+                        "visible": true,
+                        "watermark": ""
+                      }
+                    ],
+                    "id": "Agile.Bug.Bug.Related Work",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Related Work",
+                    "order": 2,
+                    "visible": true
+                  }
+                ],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_History",
+            "inherited": true,
+            "isContribution": false,
+            "label": "History",
+            "locked": true,
+            "order": 1,
+            "pageType": "history",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "WorkItemLogControl",
+                        "id": "System.History",
+                        "inherited": true,
+                        "isContribution": false,
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_History.History",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "History",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Links",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Links",
+            "locked": true,
+            "order": 2,
+            "pageType": "links",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "LinksControl",
+                        "inherited": true,
+                        "isContribution": false,
+                        "metadata": "<LinksControlOptions ZeroDataExperience=\"CallToAction\"><Columns><Column Name=\"System.State\" /><Column Name=\"System.ChangedDate\" /><Column Name=\"System.Links.Comment\" /></Columns></LinksControlOptions>",
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Links.Links",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Links",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          },
+          {
+            "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Attachments",
+            "inherited": true,
+            "isContribution": false,
+            "label": "Attachments",
+            "locked": true,
+            "order": 3,
+            "pageType": "attachments",
+            "sections": [
+              {
+                "groups": [
+                  {
+                    "controls": [
+                      {
+                        "controlType": "AttachmentsControl",
+                        "inherited": true,
+                        "isContribution": false,
+                        "label": "Attachments",
+                        "order": 0,
+                        "visible": true
+                      }
+                    ],
+                    "id": "d0171d51-ff84-4038-afc1-8800ab613160.System.WorkItemType.System_Attachments.Attachments",
+                    "inherited": true,
+                    "isContribution": false,
+                    "label": "Attachments",
+                    "order": 0,
+                    "visible": true
+                  }
+                ],
+                "id": "Section1"
+              },
+              {
+                "groups": [],
+                "id": "Section2"
+              },
+              {
+                "groups": [],
+                "id": "Section3"
+              },
+              {
+                "groups": [],
+                "id": "Section4"
+              }
+            ],
+            "visible": true
+          }
+        ],
+        "systemControls": [
+          {
+            "controlType": "FieldControl",
+            "id": "System.Title",
+            "isContribution": false,
+            "label": "",
+            "readOnly": false,
+            "visible": true,
+            "watermark": "Enter title"
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.AssignedTo",
+            "isContribution": false,
+            "label": "Assi&gned To",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.State",
+            "isContribution": false,
+            "label": "Stat&e",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "FieldControl",
+            "id": "System.Reason",
+            "isContribution": false,
+            "label": "Reason",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemClassificationControl",
+            "id": "System.AreaPath",
+            "isContribution": false,
+            "label": "&Area",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemClassificationControl",
+            "id": "System.IterationPath",
+            "isContribution": false,
+            "label": "Ite&ration",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "WorkItemLogControl",
+            "id": "System.History",
+            "isContribution": false,
+            "label": "History",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "LinksControl",
+            "id": "Links",
+            "isContribution": false,
+            "label": "Links",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          },
+          {
+            "controlType": "AttachmentsControl",
+            "id": "Attachments",
+            "isContribution": false,
+            "label": "Attachments",
+            "readOnly": false,
+            "visible": true,
+            "watermark": ""
+          }
+        ]
+      },
+      "rules": [
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Approved"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Rejected"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenCurrentUserIsNotMemberOfGroup",
+              "field": null,
+              "value": "888720b0-8808-4ec6-916b-b5979859b034"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "6519f71a-3000-430f-a13a-fedf402e94ed",
+          "isDisabled": false,
+          "name": "Gatehouse reviewers: Approved and Rejected"
+        },
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Rejected"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "Approved"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "8bafda54-3edd-4fe1-915a-b5e75dbc9769",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from Approved"
+        },
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Rejected"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Approved"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "Drafting"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "641efb16-4422-4fa9-a12c-45f44d8f8651",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from Drafting"
+        },
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Rejected"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Awaiting approval"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Approved"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "New"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "2449548e-fd88-42af-bed2-824e28816619",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from New"
+        },
+        {
+          "actions": [
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Awaiting approval"
+            },
+            {
+              "actionType": "disallowValue",
+              "targetField": "System.State",
+              "value": "Approved"
+            }
+          ],
+          "conditions": [
+            {
+              "conditionType": "whenWas",
+              "field": "System.State",
+              "value": "Rejected"
+            }
+          ],
+          "customizationType": "custom",
+          "id": "ed877b46-2de4-47cd-b952-fd3c1e4a2800",
+          "isDisabled": false,
+          "name": "Gatehouse state order: from Rejected"
+        }
+      ],
+      "states": [
+        {
+          "color": "b2b2b2",
+          "customizationType": "custom",
+          "id": "34914e40-ded1-415b-97ff-31de07ad52c8",
+          "name": "New",
+          "order": 1,
+          "stateCategory": "Proposed"
+        },
+        {
+          "color": "e60017",
+          "customizationType": "custom",
+          "id": "8669c877-5a0c-4339-8101-eaf2367104f9",
+          "name": "Rejected",
+          "order": 2,
+          "stateCategory": "Proposed"
+        },
+        {
+          "color": "5688E0",
+          "customizationType": "custom",
+          "id": "a60056d9-cecc-4095-8e2f-12b639f31b5c",
+          "name": "Drafting",
+          "order": 3,
+          "stateCategory": "InProgress"
+        },
+        {
+          "color": "FF9D00",
+          "customizationType": "custom",
+          "id": "94a911f0-7802-4127-bc7b-f20079437eb3",
+          "name": "Awaiting approval",
+          "order": 4,
+          "stateCategory": "Resolved"
+        },
+        {
+          "color": "4E9D5D",
+          "customizationType": "custom",
+          "id": "a79500db-fb41-4372-8b39-68f1a184752b",
+          "name": "Approved",
+          "order": 5,
+          "stateCategory": "Completed"
+        }
+      ],
+      "summary": {
+        "color": "009CCC",
+        "customization": "custom",
+        "description": "A business requirement that Gatehouse takes through gated phases to a release.”",
+        "icon": "icon_pull_request",
+        "inherits": null,
+        "isDisabled": false,
+        "name": "Requirement",
+        "referenceName": "Gatehouse.Requirement"
+      }
+    },
+    "Microsoft.VSTS.WorkItemTypes.Bug": {
+      "customization": "system",
+      "name": "Bug"
+    },
+    "Microsoft.VSTS.WorkItemTypes.Epic": {
+      "customization": "system",
+      "name": "Epic"
+    },
+    "Microsoft.VSTS.WorkItemTypes.Feature": {
+      "customization": "system",
+      "name": "Feature"
+    },
+    "Microsoft.VSTS.WorkItemTypes.Issue": {
+      "customization": "system",
+      "name": "Issue"
+    },
+    "Microsoft.VSTS.WorkItemTypes.Task": {
+      "customization": "system",
+      "name": "Task"
+    },
+    "Microsoft.VSTS.WorkItemTypes.TestCase": {
+      "customization": "system",
+      "name": "Test Case"
+    },
+    "Microsoft.VSTS.WorkItemTypes.TestPlan": {
+      "customization": "system",
+      "name": "Test Plan"
+    },
+    "Microsoft.VSTS.WorkItemTypes.TestSuite": {
+      "customization": "system",
+      "name": "Test Suite"
+    },
+    "Microsoft.VSTS.WorkItemTypes.UserStory": {
+      "customization": "system",
+      "name": "User Story"
+    }
+  }
+}

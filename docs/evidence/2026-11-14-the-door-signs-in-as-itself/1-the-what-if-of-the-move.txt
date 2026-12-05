@@ -1,0 +1,68 @@
+What the operator pasted at 14:52 Ottawa on 14 November 2026: the names of the settings of the live Intake, and the what-if of its template with the name of the new identity.
+He ran the two lines in Cloud Shell, with the template compiled from main at d197710. Nothing was changed by them. The second line takes every id out of what it prints.
+As pasted, but for the prompt of his shell, which is a dollar sign here, and runs of spaces inside a line, which are two spaces here.
+
+$ az functionapp config appsettings list -g gatehousedev -n gatehousefn --query "[].name" -o tsv | sort | tr '\n' ' '; echo
+az deployment group what-if -g gatehousedev -f gatehouse-09-intake-d197710.json -p identityName=gatehouseintakeid | sed -E 's/[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}/(an id)/g'
+APPCONFIG_ENDPOINT APPLICATIONINSIGHTS_AUTHENTICATION_STRING APPLICATIONINSIGHTS_CONNECTION_STRING AZURE_CLIENT_ID AzureWebJobsStorage__accountName AzureWebJobsStorage__clientId AzureWebJobsStorage__credential COSMOS_ENDPOINT EVENTGRID_TOPIC_ENDPOINT INDEXER_BLOB_ENDPOINT INDEXER_EMBED_DEPLOYMENT INDEXER_OPENAI_ENDPOINT INDEXER_PG_HOST INDEXER_PG_USER SERVICEHOOK_HEADER_VALUE
+Note: The result may contain false positive predictions (noise).
+You can help us improve the accuracy of the result by opening an issue here: https://aka.ms/WhatIfIssues
+NOTICE! - Want to get What-if without noise? Move to Deployment Stacks What-If https://aka.ms/stackswhatifGA
+
+Resource and property changes are indicated with these symbols:
+  - Delete
+  + Create
+  ~ Modify
+  = Nochange
+  * Ignore
+  x Noeffect
+
+The deployment will update the following scope:
+
+Scope: /subscriptions/(an id)/resourceGroups/gatehousedev
+
+  ~ Microsoft.Storage/storageAccounts/gatehousest/blobServices/default/containers/function-releases [2023-05-01]
+    - properties.defaultEncryptionScope:      "$account-encryption-key"
+    - properties.denyEncryptionScopeOverride: false
+
+  ~ Microsoft.Storage/storageAccounts/gatehousest/providers/Microsoft.Authorization/roleAssignments/(an id) [2022-04-01]
+    ~ properties.principalId:   "(an id)" => "[reference('/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseintakeid', '2023-01-31').principalId]"
+    x properties.principalType: "ServicePrincipal"
+
+  ~ Microsoft.Web/sites/gatehousefn [2024-04-01]
+    - tags:
+
+        hidden-link: /app-insights-resource-id: "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/microsoft.insights/components/gatehouseinsights"
+
+    + identity.userAssignedIdentities./subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseintakeid: {}
+    + properties.siteConfig.localMySqlEnabled:  false
+    + properties.siteConfig.netFrameworkVersion:  "v4.6"
+    ~ properties.functionAppConfig.deployment.storage.authentication.userAssignedIdentityResourceId:  "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseid" => "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseintakeid"
+    ~ properties.functionAppConfig.deployment.storage.value:  "https://gatehousest.blob.core.windows.net/function-releases" => "[format('{0}{1}', reference('/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.Storage/storageAccounts/gatehousest', '2023-05-01').primaryEndpoints.blob, 'function-releases')]"
+    ~ properties.keyVaultReferenceIdentity:  "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseid" => "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseintakeid"
+
+  = Microsoft.Web/serverfarms/gatehousefnplan [2024-04-01]
+    x sku.tier: "FlexConsumption"
+
+  * Microsoft.App/containerApps/gatehouse-hub
+  * Microsoft.App/managedEnvironments/gatehouseenv
+  * Microsoft.AppConfiguration/configurationStores/gatehouseappcfg
+  * Microsoft.CognitiveServices/accounts/gatehouseai
+  * Microsoft.CognitiveServices/accounts/gatehouseai/projects/gatehouse
+  * Microsoft.CognitiveServices/accounts/gatehouseaieast
+  * Microsoft.CognitiveServices/accounts/gatehousecs
+  * Microsoft.ContainerRegistry/registries/gatehouseacr
+  * Microsoft.DBforPostgreSQL/flexibleServers/gatehousepg
+  * Microsoft.DocumentDB/databaseAccounts/gatehousecosmos
+  * Microsoft.EventGrid/topics/gatehouseeg
+  * Microsoft.Insights/components/gatehouseinsights
+  * Microsoft.KeyVault/vaults/gatehousekv
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouse-deploy
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseid
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseintakeid
+  * Microsoft.OperationalInsights/workspaces/gatehouselogs
+  * Microsoft.ServiceBus/namespaces/gatehousesb
+  * Microsoft.Storage/storageAccounts/gatehousest
+  * microsoft.insights/actiongroups/Application Insights Smart Detection
+
+Resource changes: 3 to modify, 1 no change, 20 to ignore.

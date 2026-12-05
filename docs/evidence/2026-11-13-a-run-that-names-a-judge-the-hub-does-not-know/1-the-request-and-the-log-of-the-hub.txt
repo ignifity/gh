@@ -1,0 +1,23 @@
+What the request printed (workflow run 43516851027, 13 November 2026, 17:09 to 17:11 Ottawa). Pull request 293.
+The lines of the step "Run the batch ops/evaluation.json asks for", from the first line of the batch to the last. The job was red, as expected.
+
+batch ops-43516851027.1: prompt assessment-v11 at snapshot snap-0dc5fea249299ab9, 1 card(s), 1 run(s) each, asked of the judge canada-east-gpt-4o
+asked: card meeting-notes-helper run 1 is run-414a77d25b7c0f7b (ops-43516851027.1/meeting-notes-helper/1)
+[1s] meeting-notes-helper/1 not started 0
+[61s] meeting-notes-helper/1 Failed 0
+
+SUMMARY
+batch ops-43516851027.1 | prompt assessment-v11 | snapshot snap-0dc5fea249299ab9
+asked of the judge canada-east-gpt-4o | judged by the deployment: no run was read
+card meeting-notes-helper run 1 | run-414a77d25b7c0f7b | Failed | the judge canada-east-gpt-4o is not a judge of this hub: its configuration names no judge beside the one it serves with.
+STOP: ops-43516851027.1/meeting-notes-helper/1 ended as Failed: the judge canada-east-gpt-4o is not a judge of this hub: its configuration names no judge beside the one it serves with.
+##[error]Process completed with exit code 1.
+
+
+What the hub wrote (the same workflow run, the step "Show the last lines of the hub's log when the batch stopped").
+The lines from the start of the hub to the end of the run. The times are UTC. Lines of the host that say nothing about the run are left out.
+
+2026-11-13T22:10:10.4802189Z Judges: the hub serves with the deployment gatehouse-judge on gatehouseai.openai.azure.com. Named for evaluation runs: none.
+2026-11-13T22:10:11.9662470Z       Audit message Recorded: AssessmentRequested for work item 0 revision 0. (delivery 1, 519 bytes)
+2026-11-13T22:10:12.5939192Z       Evaluation run run-414a77d25b7c0f7b for work item 0 ended without findings: the judge canada-east-gpt-4o is not a judge of this hub: its configuration names no judge beside the one it serves with.
+2026-11-13T22:10:12.5945588Z       Work message Blocked: Evaluation run run-414a77d25b7c0f7b ended without findings: the judge canada-east-gpt-4o is not a judge of this hub: its configuration names no judge beside the one it serves with. (session 0, delivery 1, 519 bytes)

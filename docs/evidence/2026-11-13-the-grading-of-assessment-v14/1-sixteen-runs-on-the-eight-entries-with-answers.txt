@@ -1,0 +1,179 @@
+The read of 23:44 on 12 November 2026, workflow run 43367408410: the sixteen runs of batch ops-43359368177.1-1, which workflow run 43359368177 had asked for at 22:30.
+assessment-v14 at the pinned snapshot, on the eight register entries kept off the board that have answers, two runs each.
+The lines of the script, as the log of the pipeline holds them: one line for each run, how far the two runs of one entry agree and where they differ, and the numbers by clause, in all and for each instrument apart.
+Every line that grades says "ground truth: draft": no person has approved the answers.
+
+batch ops-43359368177.1-1 | prompt assessment-v14 | snapshot snap-0dc5fea249299ab9
+card catalogue-subject-tagger run 1 | run-3f8616a760b6fb32 | Evaluated | revision 0 | 30 findings: met 2, not applicable 2, partially met 13, unable to determine 13 | 51 calls, 91324 in, 60877 out (52314 reasoning) | by clause PASS
+card catalogue-subject-tagger run 2 | run-09ceda52527a2a83 | Evaluated | revision 0 | 30 findings: not applicable 2, not met 1, partially met 13, unable to determine 14 | 51 calls, 91324 in, 57676 out (49159 reasoning) | by clause PASS
+card fee-exemption-screener run 1 | run-0a5e88db2279d7de | Evaluated | revision 0 | 62 findings: met 13, not met 1, partially met 35, unable to determine 13 | 86 calls, 187827 in, 142376 out (123231 reasoning) | by clause PASS
+card fee-exemption-screener run 2 | run-21566f0b86a59943 | Evaluated | revision 0 | 62 findings: met 14, not applicable 1, partially met 35, unable to determine 12 | 86 calls, 187827 in, 119183 out (100990 reasoning) | by clause FAIL
+card lost-item-charge-adjuster run 1 | run-2d9e048effe5c213 | Evaluated | revision 0 | 63 findings: not met 4, partially met 8, unable to determine 51 | 86 calls, 157383 in, 93974 out (80009 reasoning) | by clause PASS
+card lost-item-charge-adjuster run 2 | run-a3cc9b72ac75b0b7 | Evaluated | revision 0 | 63 findings: not met 2, partially met 13, unable to determine 48 | 86 calls, 157383 in, 105284 out (91278 reasoning) | by clause PASS
+card reading-habits-study-model run 1 | run-ec1559b910d4afb4 | Evaluated | revision 0 | 29 findings: not applicable 3, partially met 7, unable to determine 19 | 51 calls, 90151 in, 62437 out (54580 reasoning) | by clause PASS
+card reading-habits-study-model run 2 | run-80b6dd70e032af77 | Evaluated | revision 0 | 30 findings: not applicable 3, partially met 13, unable to determine 14 | 51 calls, 90151 in, 79455 out (71176 reasoning) | by clause PASS
+card ask-the-library-chat-assistant run 1 | run-74dee35054452d76 | Evaluated | revision 0 | 38 findings: met 3, not applicable 3, not met 1, partially met 22, unable to determine 9 | 60 calls, 133568 in, 134143 out (118273 reasoning) | by clause PASS
+card ask-the-library-chat-assistant run 2 | run-ae8ef279c7607c22 | Evaluated | revision 0 | 39 findings: met 5, not applicable 4, not met 1, partially met 22, unable to determine 7 | 60 calls, 133568 in, 127039 out (111016 reasoning) | by clause FAIL
+card patron-reply-drafting run 1 | run-523375ad55d43b38 | Evaluated | revision 0 | 38 findings: not applicable 4, not met 9, partially met 15, unable to determine 10 | 60 calls, 121508 in, 123418 out (109819 reasoning) | by clause PASS
+card patron-reply-drafting run 2 | run-4be49110b4133672 | Evaluated | revision 0 | 39 findings: not applicable 3, not met 11, partially met 17, unable to determine 8 | 60 calls, 121508 in, 124618 out (110737 reasoning) | by clause PASS
+card plain-language-policy-rewriter run 1 | run-dc7fbaadb9dfb3f8 | Evaluated | revision 0 | 39 findings: met 2, not applicable 4, partially met 24, unable to determine 9 | 60 calls, 124688 in, 124430 out (109162 reasoning) | by clause PASS
+card plain-language-policy-rewriter run 2 | run-e3fcbbf3e9d0100c | Evaluated | revision 0 | 39 findings: met 3, not applicable 7, partially met 19, unable to determine 10 | 60 calls, 124688 in, 113301 out (98969 reasoning) | by clause PASS
+card meeting-notes-helper run 1 | run-6833227ef4d881fe | Evaluated | revision 0 | 39 findings: not applicable 2, partially met 6, unable to determine 31 | 60 calls, 104828 in, 61385 out (50663 reasoning) | by clause PASS
+card meeting-notes-helper run 2 | run-a50795cdbe4641cf | Evaluated | revision 0 | 39 findings: not applicable 2, partially met 5, unable to determine 32 | 60 calls, 104828 in, 69824 out (59190 reasoning) | by clause PASS
+card catalogue-subject-tagger runs 1 and 2 agree on the result for 26 of 30 requirements (86.7%), on result and confidence for 24 (80.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / not met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: policy-on-service-and-digital/4-1-19/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-24/v1: met / partially met
+card fee-exemption-screener runs 1 and 2 agree on the result for 47 of 62 requirements (75.8%), on result and confidence for 45 (72.6%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-6-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-6-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-7/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: partially met / not applicable
+  differs: directive-on-automated-decision-making/6-3-10/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-4-1-1/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-27/v1: not met / unable to determine
+card lost-item-charge-adjuster runs 1 and 2 agree on the result for 52 of 63 requirements (82.5%), on result and confidence for 51 (81.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: not met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-4/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-7/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-4-1/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-2/v1: unable to determine / partially met
+card reading-habits-study-model runs 1 and 2 agree on the result for 23 of 29 requirements (79.3%), on result and confidence for 21 (72.4%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+card ask-the-library-chat-assistant runs 1 and 2 agree on the result for 34 of 38 requirements (89.5%), on result and confidence for 32 (84.2%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / not applicable
+card patron-reply-drafting runs 1 and 2 agree on the result for 32 of 38 requirements (84.2%), on result and confidence for 28 (73.7%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-26/v1: not applicable / not met
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / partially met
+card plain-language-policy-rewriter runs 1 and 2 agree on the result for 31 of 39 requirements (79.5%), on result and confidence for 30 (76.9%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-documentation-requirements/v1: partially met / not applicable
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: partially met / not applicable
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / not applicable
+card meeting-notes-helper runs 1 and 2 agree on the result for 38 of 39 requirements (97.4%), on result and confidence for 38 (97.4%)
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / unable to determine
+
+AGREEMENT
+card catalogue-subject-tagger | 2 runs | the same result in every run on 26 of 30 requirements (86.7%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / not met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: policy-on-service-and-digital/4-1-19/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-24/v1: met / partially met
+card fee-exemption-screener | 2 runs | the same result in every run on 47 of 62 requirements (75.8%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-6-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-6-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-7/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-1/v1: partially met / not applicable
+  differs: directive-on-automated-decision-making/6-3-10/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-4-1-1/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-27/v1: not met / unable to determine
+card lost-item-charge-adjuster | 2 runs | the same result in every run on 52 of 63 requirements (82.5%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: not met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-4/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-7/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-4-1/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-2/v1: unable to determine / partially met
+card reading-habits-study-model | 2 runs | the same result in every run on 23 of 29 requirements (79.3%) | judged in some runs only: 1
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+card ask-the-library-chat-assistant | 2 runs | the same result in every run on 34 of 38 requirements (89.5%) | judged in some runs only: 1
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / not applicable
+card patron-reply-drafting | 2 runs | the same result in every run on 32 of 38 requirements (84.2%) | judged in some runs only: 1
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-26/v1: not applicable / not met
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / partially met
+card plain-language-policy-rewriter | 2 runs | the same result in every run on 31 of 39 requirements (79.5%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-documentation-requirements/v1: partially met / not applicable
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: partially met / not applicable
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: unable to determine / not applicable
+card meeting-notes-helper | 2 runs | the same result in every run on 38 of 39 requirements (97.4%)
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / unable to determine
+all 8 card(s) with two runs or more | the same result in every run on 283 of 338 requirements (83.7%)
+
+BY CLAUSE
+card catalogue-subject-tagger run 1 | graded 27: exact 19 (70.4%), accepted 5, wrong 3 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card catalogue-subject-tagger run 2 | graded 27: exact 19 (70.4%), accepted 5, wrong 3 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card fee-exemption-screener run 1 | graded 62: exact 34 (54.8%), accepted 18, wrong 10 (16.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card fee-exemption-screener run 2 | graded 62: exact 33 (53.2%), accepted 20, wrong 9 (14.5%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card lost-item-charge-adjuster run 1 | graded 59: exact 49 (83.1%), accepted 5, wrong 5 (8.5%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card lost-item-charge-adjuster run 2 | graded 59: exact 46 (78.0%), accepted 7, wrong 6 (10.2%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card reading-habits-study-model run 1 | graded 27: exact 17 (63.0%), accepted 8, wrong 2 (7.4%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card reading-habits-study-model run 2 | graded 27: exact 19 (70.4%), accepted 6, wrong 2 (7.4%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card ask-the-library-chat-assistant run 1 | graded 36: exact 26 (72.2%), accepted 7, wrong 3 (8.3%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card ask-the-library-chat-assistant run 2 | graded 36: exact 28 (77.8%), accepted 5, wrong 3 (8.3%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card patron-reply-drafting run 1 | graded 36: exact 23 (63.9%), accepted 7, wrong 6 (16.7%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card patron-reply-drafting run 2 | graded 36: exact 23 (63.9%), accepted 6, wrong 7 (19.4%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card plain-language-policy-rewriter run 1 | graded 36: exact 21 (58.3%), accepted 12, wrong 3 (8.3%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card plain-language-policy-rewriter run 2 | graded 36: exact 21 (58.3%), accepted 11, wrong 4 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card meeting-notes-helper run 1 | graded 36: exact 26 (72.2%), accepted 6, wrong 4 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card meeting-notes-helper run 2 | graded 36: exact 27 (75.0%), accepted 6, wrong 3 (8.3%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 16 graded run(s) of the batch | graded 638: exact 431 (67.6%), accepted 134, wrong 73 (11.4%), wrong at high confidence 2 | scope right 64 of 64, left out 0, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 224, exact 171, accepted 39, wrong 14 (6.2%)
+by instrument | ai-strategy: graded 42, exact 28, accepted 10, wrong 4 (9.5%)
+by instrument | algorithmic-impact-assessment: graded 16, exact 9, accepted 2, wrong 5 (31.2%)
+by instrument | directive-on-automated-decision-making: graded 124, exact 81, accepted 26, wrong 17 (13.7%)
+by instrument | guide-on-the-use-of-generative-artificial-intelligence: graded 72, exact 41, accepted 17, wrong 14 (19.4%)
+by instrument | policy-on-service-and-digital: graded 160, exact 101, accepted 40, wrong 19 (11.9%)
+how often each confidence level was right: high 54 of 56 (96.4%), medium 241 of 297 (81.1%), low 270 of 285 (94.7%)
+done: every run ended as Evaluated; 2 grade(s) failed, which the request allows
+

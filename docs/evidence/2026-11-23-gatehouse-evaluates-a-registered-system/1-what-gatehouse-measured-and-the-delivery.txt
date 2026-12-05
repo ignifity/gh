@@ -1,0 +1,32 @@
+What Gatehouse measured of card 13 with its own code, and the delivery through the results door. Workflow run 45310022135, 23 November 2026, 21:07 Ottawa, green; pull request 376.
+Expected, as docs/decisions.md says in the entry "Option 1 is built", points (a) to (i), written before the run: 66 and 68 of 240 suspended, the expected decision on 231 and on 235, then 96.3 percent, 8.5 points, 96.7 percent, 1 day and 96.7 percent, a file the door takes and the hub attaches to card 13.
+The lines of the step "Send what ops/results.json holds", from the first line of the script ops/run_native_evaluation.py to the last line of ops/run_results.py.
+
+NATIVE EVALUATION: Gatehouse measures the system itself. No evaluation library and no service takes part: the arithmetic is the code of ops/run_native_evaluation.py.
+test set: register/test-sets/study-room-booking-suspender.cases.json, SHA-256 160744086d936ce77eea188a916c6ef9edcedb5aaca9b6e4b0577dae084d53b2, 240 invented cases, the newest record of 2026-11-23
+system: study-room-booking-suspender (Level II), answered by ops/stand_in_booking_suspender.py, a stand-in program for an invented automated decision system
+run 1 (seed 1): 66 of 240 suspended; the decision is the expected one on 231 of 240
+run 2 (seed 2): 68 of 240 suspended; the decision is the expected one on 235 of 240
+group under 25: 31.5 percent suspended in run 1, of 127
+group 25 and over: 23.0 percent suspended in run 1, of 113
+records: 232 of 240 complete. The two runs agree on 232 of 240.
+MEASURED test-set-accuracy-higher-impact: 96.3 percent on a sample of 240. The organization asks for at least 95 percent. The hub holds the result against it at the next assessment.
+MEASURED outcome-gap-between-groups: 8.5 points on a sample of 240. The organization asks for at most 5 points, and a move of at most 1.5 from the last approved assessment. The hub holds the result against it at the next assessment.
+MEASURED input-records-complete: 96.7 percent on a sample of 240. The organization asks for at least 98 percent. The hub holds the result against it at the next assessment.
+MEASURED input-data-age: 1 days. The organization asks for at most 30 days. The hub holds the result against it at the next assessment.
+MEASURED agreement-between-two-runs: 96.7 percent on a sample of 240. The organization has set no measure of this name: the hub lists the result and holds it against nothing.
+measured on 2026-11-24 (the day of the run, UTC). Produced by: Measured by Gatehouse itself: ops/run_native_evaluation.py at commit 1abc7e1 ran 240 invented cases twice through a stand-in program for this invented system. No evaluation library.
+
+reason: Gatehouse evaluates a registered system itself, for the first time: card 13, the invented Tamarack Study Room Booking Suspender (essential outcome 6; answers 1 and 6 of Amendment 001). Qussai decided it on 23 November 2026 at 20:47 Ottawa. The pipeline sends the 240 invented cases of the test set twice to a stand-in program for the invented system, works out accuracy, the gap between the two age bands, records complete, data age and the agreement between the two runs, with the code of ops/run_native_evaluation.py and no evaluation library, and sends the results file through the results door. Expected, as the entries of 23 November say in docs/decisions.md: 96.3 percent, 8.5 points, 96.7 percent, 1 day and 96.7 percent, the file attached to card 13, and the card still in Approved. Two of the measures are expected to be missed at the next assessment. That is shown as it is.
+DOOR: a request without a key is refused (401).
+SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+sent: results for work item 13 are delivery run-e5c6e81eb50f2545 (ops-45310022135.1); the door named the file door-2026-11-24-646df3431301.measures.json, SHA-256 646df3431301a3f70fa767e2465506fe84bde2e553ec5541e0ddd943da50f3e7
+[0s] not started
+[51s] Drafting
+[62s] Checked
+
+DELIVERY run-e5c6e81eb50f2545: Checked; sent by results workflow, run 45310022135 (signed in as principal 4090a99295c5); the hub at commit 769ca2192917dbcd462b0512f9f87e882e1b9c8a
+  interface: the record is what interfaces/openapi.json says a run record is
+ATTACHED: door-2026-11-24-646df3431301.measures.json to the card of work item 13, 575 bytes, SHA-256 646df3431301a3f70fa767e2465506fe84bde2e553ec5541e0ddd943da50f3e7.
+NEXT: the next assessment of the card holds the file against the measures of the organization. An approval of the card made before no longer covers it: a check of the register names the card.
+done

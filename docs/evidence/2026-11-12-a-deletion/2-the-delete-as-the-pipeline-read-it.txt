@@ -1,0 +1,116 @@
+The first live delete of run records, for card 12. Workflow run 43298386932, 12 November 2026, 15:14 to 15:16 Ottawa.
+Lines of the log of the script ops/run_deletion.py, without the time of the runner. The times in the lines are UTC.
+The script runs a preview first. The delete follows only because that preview gave the fingerprint the request expects.
+
+reason: The first live delete of run records: the 16 run records the hub holds on card 12, Tamarack Holds Wait Predictor, an invented system that is under development and was never in use. The preview of 12 November at 13:19 named them and gave the list the fingerprint del-14807ec793caf191. Qussai was told what the list holds and that a delete cannot be undone, and he said yes in the chat on 12 November at 15:06. The hub deletes only if the records still give that fingerprint. The 16 evidence files stay, written once, and so does the log of each workflow run. What the session expects is in docs/decisions.md, written before the result.
+DOOR: a request without a key is refused (401).
+asked: preview for the run records of work item 12 is run-d55ee117bc1d7902 (ops-43298386932.1/preview)
+[1s] not started
+[21s] Preparing, 0 record(s)
+[32s] Checked, 16 record(s)
+
+DELETION run-d55ee117bc1d7902: preview for work item 12; Checked
+  asked by: deletion workflow, run 43298386932
+  code: the hub at commit 417e7dc84a6fb1d68a94c72d6116127266b9b687
+  fingerprint: del-14807ec793caf191
+  run-3434b88a8cb12579 | made 2026-11-11 08:24 UTC | last written 2026-11-11 08:24 UTC | Evaluated | an evaluation run (ops-42985985458.1/12/1) | no decision
+  run-393710eaf122efb6 | made 2026-11-11 08:24 UTC | last written 2026-11-11 08:24 UTC | Evaluated | an evaluation run (ops-42985985458.1/12/2) | no decision
+  run-a1fb00c078710902 | made 2026-11-11 08:24 UTC | last written 2026-11-11 08:24 UTC | Evaluated | an evaluation run (ops-42985985458.1/12/3) | no decision
+  run-07e0ff7db7da1257 | made 2026-11-11 08:59 UTC | last written 2026-11-11 09:01 UTC | Evaluated | an evaluation run (ops-42990906238.1/12/1) | no decision
+  run-10a3af9ef463849f | made 2026-11-11 09:23 UTC | last written 2026-11-11 09:25 UTC | Evaluated | an evaluation run (ops-42992120666.1-1/12/1) | no decision
+  run-2d8494df07bdf906 | made 2026-11-11 09:25 UTC | last written 2026-11-11 09:27 UTC | Evaluated | an evaluation run (ops-42992120666.1-1/12/2) | no decision
+  run-469d88c7d472ce78 | made 2026-11-11 09:27 UTC | last written 2026-11-11 09:29 UTC | Evaluated | an evaluation run (ops-42992120666.1-1/12/3) | no decision
+  run-761e3fb77f3ed589 | made 2026-11-11 11:54 UTC | last written 2026-11-11 11:56 UTC | Evaluated | an evaluation run (ops-43011524257.1/12/1) | no decision
+  run-0ddbd932f56f8fce | made 2026-11-11 11:56 UTC | last written 2026-11-11 11:57 UTC | Evaluated | an evaluation run (ops-43011524257.1/12/2) | no decision
+  run-c39123aeffb96a52 | made 2026-11-11 11:57 UTC | last written 2026-11-11 11:58 UTC | Evaluated | an evaluation run (ops-43011524257.1/12/3) | no decision
+  run-c5a4cd4d92b04224 | made 2026-11-11 13:16 UTC | last written 2026-11-11 13:17 UTC | Evaluated | an evaluation run (ops-43023582587.1-2/12/1) | no decision
+  run-50cdb736d1118fe9 | made 2026-11-11 13:17 UTC | last written 2026-11-11 13:18 UTC | Evaluated | an evaluation run (ops-43023582587.1-2/12/2) | no decision
+  run-1ea98c847594d2b0 | made 2026-11-11 13:18 UTC | last written 2026-11-11 13:20 UTC | Evaluated | an evaluation run (ops-43023582587.1-2/12/3) | no decision
+  run-4007e57292804364 | made 2026-11-11 14:43 UTC | last written 2026-11-11 14:44 UTC | Evaluated | an evaluation run (ops-43036528656.1-2/12/1) | no decision
+  run-ceb5163ccf2033ae | made 2026-11-11 14:44 UTC | last written 2026-11-11 14:45 UTC | Evaluated | an evaluation run (ops-43036528656.1-2/12/2) | no decision
+  run-190b52aa4af376ae | made 2026-11-11 14:45 UTC | last written 2026-11-11 14:47 UTC | Evaluated | an evaluation run (ops-43036528656.1-2/12/3) | no decision
+  16 record(s)
+  stays: 16 evidence file(s), written once. The hub does not delete them:
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-07e0ff7db7da1257-25eb385be8b5.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-0ddbd932f56f8fce-8fe7257730c1.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-10a3af9ef463849f-8e535f78475f.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-190b52aa4af376ae-a70874b269dc.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-1ea98c847594d2b0-afda8857e97e.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-2d8494df07bdf906-f77afd142c05.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-3434b88a8cb12579-737731c3ea15.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-393710eaf122efb6-7097d452d0c5.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-4007e57292804364-7b6f1ac1cac6.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-469d88c7d472ce78-eeb929064cac.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-50cdb736d1118fe9-4792b443717c.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-761e3fb77f3ed589-7d909ac73062.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-a1fb00c078710902-72eb6e6804cc.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-c39123aeffb96a52-0f5833fe4885.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-c5a4cd4d92b04224-633031569bbf.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-ceb5163ccf2033ae-b67feac9327d.json
+  interface: the record is what interfaces/openapi.json says a run record is
+
+PREVIEW: 16 record(s) of work item 12, fingerprint del-14807ec793caf191. Nothing was deleted.
+asked: delete for the run records of work item 12 is run-6016663728c55777 (ops-43298386932.1/delete), expecting del-14807ec793caf191
+[0s] Preparing, 16 record(s)
+[10s] Checked, 16 record(s)
+
+DELETION run-6016663728c55777: delete for work item 12; Checked
+  asked by: deletion workflow, run 43298386932
+  code: the hub at commit 417e7dc84a6fb1d68a94c72d6116127266b9b687
+  fingerprint: del-14807ec793caf191 (the request expects del-14807ec793caf191)
+  run-3434b88a8cb12579 | made 2026-11-11 08:24 UTC | last written 2026-11-11 08:24 UTC | Evaluated | an evaluation run (ops-42985985458.1/12/1) | no decision | deleted
+  run-393710eaf122efb6 | made 2026-11-11 08:24 UTC | last written 2026-11-11 08:24 UTC | Evaluated | an evaluation run (ops-42985985458.1/12/2) | no decision | deleted
+  run-a1fb00c078710902 | made 2026-11-11 08:24 UTC | last written 2026-11-11 08:24 UTC | Evaluated | an evaluation run (ops-42985985458.1/12/3) | no decision | deleted
+  run-07e0ff7db7da1257 | made 2026-11-11 08:59 UTC | last written 2026-11-11 09:01 UTC | Evaluated | an evaluation run (ops-42990906238.1/12/1) | no decision | deleted
+  run-10a3af9ef463849f | made 2026-11-11 09:23 UTC | last written 2026-11-11 09:25 UTC | Evaluated | an evaluation run (ops-42992120666.1-1/12/1) | no decision | deleted
+  run-2d8494df07bdf906 | made 2026-11-11 09:25 UTC | last written 2026-11-11 09:27 UTC | Evaluated | an evaluation run (ops-42992120666.1-1/12/2) | no decision | deleted
+  run-469d88c7d472ce78 | made 2026-11-11 09:27 UTC | last written 2026-11-11 09:29 UTC | Evaluated | an evaluation run (ops-42992120666.1-1/12/3) | no decision | deleted
+  run-761e3fb77f3ed589 | made 2026-11-11 11:54 UTC | last written 2026-11-11 11:56 UTC | Evaluated | an evaluation run (ops-43011524257.1/12/1) | no decision | deleted
+  run-0ddbd932f56f8fce | made 2026-11-11 11:56 UTC | last written 2026-11-11 11:57 UTC | Evaluated | an evaluation run (ops-43011524257.1/12/2) | no decision | deleted
+  run-c39123aeffb96a52 | made 2026-11-11 11:57 UTC | last written 2026-11-11 11:58 UTC | Evaluated | an evaluation run (ops-43011524257.1/12/3) | no decision | deleted
+  run-c5a4cd4d92b04224 | made 2026-11-11 13:16 UTC | last written 2026-11-11 13:17 UTC | Evaluated | an evaluation run (ops-43023582587.1-2/12/1) | no decision | deleted
+  run-50cdb736d1118fe9 | made 2026-11-11 13:17 UTC | last written 2026-11-11 13:18 UTC | Evaluated | an evaluation run (ops-43023582587.1-2/12/2) | no decision | deleted
+  run-1ea98c847594d2b0 | made 2026-11-11 13:18 UTC | last written 2026-11-11 13:20 UTC | Evaluated | an evaluation run (ops-43023582587.1-2/12/3) | no decision | deleted
+  run-4007e57292804364 | made 2026-11-11 14:43 UTC | last written 2026-11-11 14:44 UTC | Evaluated | an evaluation run (ops-43036528656.1-2/12/1) | no decision | deleted
+  run-ceb5163ccf2033ae | made 2026-11-11 14:44 UTC | last written 2026-11-11 14:45 UTC | Evaluated | an evaluation run (ops-43036528656.1-2/12/2) | no decision | deleted
+  run-190b52aa4af376ae | made 2026-11-11 14:45 UTC | last written 2026-11-11 14:47 UTC | Evaluated | an evaluation run (ops-43036528656.1-2/12/3) | no decision | deleted
+  16 record(s)
+  stays: 16 evidence file(s), written once. The hub does not delete them:
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-07e0ff7db7da1257-25eb385be8b5.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-0ddbd932f56f8fce-8fe7257730c1.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-10a3af9ef463849f-8e535f78475f.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-190b52aa4af376ae-a70874b269dc.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-1ea98c847594d2b0-afda8857e97e.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-2d8494df07bdf906-f77afd142c05.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-3434b88a8cb12579-737731c3ea15.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-393710eaf122efb6-7097d452d0c5.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-4007e57292804364-7b6f1ac1cac6.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-469d88c7d472ce78-eeb929064cac.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-50cdb736d1118fe9-4792b443717c.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-761e3fb77f3ed589-7d909ac73062.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-a1fb00c078710902-72eb6e6804cc.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-c39123aeffb96a52-0f5833fe4885.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-c5a4cd4d92b04224-633031569bbf.json
+      https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-ceb5163ccf2033ae-b67feac9327d.json
+  interface: the record is what interfaces/openapi.json says a run record is
+
+DELETED: 16 record(s) of work item 12.
+READ BACK: run-3434b88a8cb12579 is not on record (404).
+READ BACK: run-393710eaf122efb6 is not on record (404).
+READ BACK: run-a1fb00c078710902 is not on record (404).
+READ BACK: run-07e0ff7db7da1257 is not on record (404).
+READ BACK: run-10a3af9ef463849f is not on record (404).
+READ BACK: run-2d8494df07bdf906 is not on record (404).
+READ BACK: run-469d88c7d472ce78 is not on record (404).
+READ BACK: run-761e3fb77f3ed589 is not on record (404).
+READ BACK: run-0ddbd932f56f8fce is not on record (404).
+READ BACK: run-c39123aeffb96a52 is not on record (404).
+READ BACK: run-c5a4cd4d92b04224 is not on record (404).
+READ BACK: run-50cdb736d1118fe9 is not on record (404).
+READ BACK: run-1ea98c847594d2b0 is not on record (404).
+READ BACK: run-4007e57292804364 is not on record (404).
+READ BACK: run-ceb5163ccf2033ae is not on record (404).
+READ BACK: run-190b52aa4af376ae is not on record (404).
+READ BACK: the read door has no assessment of work item 12 on record (404).
+STAYS: 16 evidence file(s) under the write once rule of the evidence store, the timeline of the system, and the card with its Finding work items on the board.
+done

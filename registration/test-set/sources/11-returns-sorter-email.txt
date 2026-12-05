@@ -1,0 +1,15 @@
+Subject: new returns sorter at Central
+
+Hi team,
+
+Quick update on the new returns sorter at Central. The vendor finished the install on Tuesday.
+
+How it works: when a book goes in the drop, the reader picks up the RFID tag, looks up the item's home branch in the catalogue, and the belt drops it in the bin for that branch. Which bin goes with which branch is set in a table that circulation keeps. Anything it cant read goes in the reject bin and a person checks it by hand.
+
+There is no AI or learning in it, its just the tag lookup and the table. Procurement still asked if it needs to go on the AI register, so I am writing it down here.
+
+Training for desk staff is on the 12th, 30 minutes. Please wear closed shoes in the sorting room.
+
+Thanks,
+Noor
+Facilities and Circulation

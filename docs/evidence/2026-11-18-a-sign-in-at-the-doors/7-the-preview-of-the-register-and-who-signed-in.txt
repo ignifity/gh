@@ -1,0 +1,55 @@
+What the check of the register printed (workflow run 44393276619, 18 November 2026, 15:39 Ottawa; pull request 361): a preview through a door that asks for a sign in, and the record of the timer of the day.
+Expected, as docs/decisions.md says in the entry of that pull request: Checked against snap-0dc5fea249299ab9, with the lines "asked by: reassessment workflow, run <its number> (signed in as principal 4090a99295c5)" and "signed in: as the request expects, principal 4090a99295c5".
+The lines of the step "Run the check ops/reassessment.json asks for, or the daily one", from the reason of the request to the last line.
+
+reason: A preview of the register through a door that asks for a sign in (infra/deploy.md, step 19, part C; docs/data-control-design.md, decision 19, step 4). The door reads who signed in from the platform and writes twelve signs for that identity into the event it publishes. The hub carries them to the record. This request expects the signs of the pipeline, the same that rules/data-rules.json names as the one caller of the door. The job is red when the record names another identity or none. A preview writes nothing on a card. What the session expects is in docs/decisions.md, in the entry of this pull request, written before the run.
+SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+asked: preview of the register against snap-0dc5fea249299ab9 is run-f5d477319cb04610 (ops-44393276619.1/preview)
+[0s] not started
+[51s] Drafting, 0 system(s)
+[61s] Checked, 14 system(s)
+
+CHECK run-f5d477319cb04610: preview against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit 769ca2192917dbcd462b0512f9f87e882e1b9c8a
+  asked by: reassessment workflow, run 44393276619 (signed in as principal 4090a99295c5)
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 37 | not affected
+      Approved against snap-2f81eba62891b4b9. Nothing an assessment of this system reads differs in snap-0dc5fea249299ab9.
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 48 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 634 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 686 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 738 | Tamarack Study Room Booking Suspender - Copy | Awaiting approval at revision 4 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  14 system(s): current 1, not affected 1, not approved 12
+  signed in: as the request expects, principal 4090a99295c5
+  interface: the record is what interfaces/openapi.json says a run record is
+
+PREVIEW: would send back to New: no system; could not be compared: no system
+
+TIMER run-6c7fb6aeeb8f9d4a: the check of 2026-11-18 (timer/2026-11-18) against snap-0dc5fea249299ab9; Checked
+  made at 2026-11-18T09:30:31.7519108+00:00, 0 minute(s) after 09:30 UTC; asked by the timer of the Intake
+  interface: the record is what interfaces/openapi.json says a run record is
+  pages: the official pages give what is published: 381 chunks, snapshot snap-0dc5fea249299ab9
+  register: 14 system(s): current 2, not affected 1, not approved 11; would send back to New: no system; could not be compared: no system
+TIMER: the pages give what is published, and every approved system stands as it was approved.
+done

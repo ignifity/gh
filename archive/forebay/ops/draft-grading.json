@@ -1,0 +1,50 @@
+{
+  "reason": "The grading of the one read of the held out cards of gate 1 of Forebay: the 6 runs of batch ops-46197115449.1 on prompt version forebay-gate-1-v6, every row of cards 06, 07 and 09 asked twice of the grader whose guard holds since 28 November 2026 (workflow run 46175446612). Graded once. The verdict follows the README of the test set for the held out cards, and the shares of the development cards on version 6 (workflow run 46191027398) are printed beside them.",
+  "batch": {
+    "asked": {
+      "batch": "ops-46197115449.1",
+      "runs": {
+        "06/1": "run-ce92c86b03c25e62",
+        "06/2": "run-0853d7ba614b24ff",
+        "07/1": "run-22fc44ad69808cc1",
+        "07/2": "run-0f63131ba4525b0c",
+        "09/1": "run-c35e5cb182e0ea47",
+        "09/2": "run-f2b396dd37010f1d"
+      }
+    },
+    "promptVersion": "forebay-gate-1-v6",
+    "cards": "held out",
+    "heldOut": "once",
+    "runs": 2
+  },
+  "question": "forebay/gate-1/grader/question-v2.md",
+  "deployment": "forebay-grader",
+  "reasoningEffort": "medium",
+  "asks": 2,
+  "developmentShares": {
+    "outcome": [
+      "4/4",
+      "4/4"
+    ],
+    "order": [
+      "2/2",
+      "2/2"
+    ],
+    "invented": [
+      "17/17",
+      "17/17"
+    ],
+    "contradiction": [
+      "4/4",
+      "4/4"
+    ],
+    "gap": [
+      "6/9",
+      "6/9"
+    ],
+    "must": [
+      "44/47",
+      "44/47"
+    ]
+  }
+}

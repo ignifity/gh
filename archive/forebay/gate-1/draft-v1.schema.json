@@ -1,0 +1,49 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "outcome",
+    "outcomeReason",
+    "notFollowed",
+    "goals",
+    "inScope",
+    "outOfScope",
+    "requirements",
+    "businessRules",
+    "assumptions",
+    "openQuestions"
+  ],
+  "properties": {
+    "outcome": { "type": "string", "enum": ["draft", "not_enough_to_work_on"] },
+    "outcomeReason": { "type": "string" },
+    "notFollowed": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "goals": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "inScope": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "outOfScope": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "requirements": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "businessRules": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "assumptions": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "openQuestions": { "type": "array", "items": { "$ref": "#/$defs/question" } }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["quotes", "text"],
+      "properties": {
+        "quotes": { "type": "array", "items": { "type": "string" } },
+        "text": { "type": "string" }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "quotes", "text"],
+      "properties": {
+        "kind": { "type": "string", "enum": ["gap", "contradiction"] },
+        "quotes": { "type": "array", "items": { "type": "string" } },
+        "text": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+What the data check said of the listener, twice. Lines of the two workflow logs, without the time of the runner.
+Each check has more lines than these: here are its first line, the lines that name the listener, and its last line.
+
+Workflow run 43289575912, 12 November 2026, 14:22 to 14:23 Ottawa. The rules did not name the role yet.
+
+DATA CHECK of the resource group gatehousedev. Why: The check after the mend of how it asks a Function app for its oldest TLS. The first check of the oldest TLS, on 12 November at 13:59, was red on the Function app alone: the three things it asked of the app came back not set, because the command of the Azure CLI for a Function app gives the settings of an app on the Flex Consumption plan at another place than the check asked. The check now asks Azure Resource Manager itself: the app for https only, and its configuration for the two settings. Since that check the owner deployed the first listener, so one red line is expected: its role, which the rules do not name yet. What the session expects is in docs/decisions.md, written before the result.
+  messages | rules: 14 day(s) | live: queue gatehouse-listener-pipeline keeps a message P14D | as the rules say
+  gatehouse-deploy | Azure Service Bus Data Receiver | on Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline | DIFFERS: the rules do not name this assignment
+DATA CHECK: 83 line(s) as the rules say, 1 differ, 0 not read.
+
+Workflow run 43291544851, 12 November 2026, 14:34 to 14:35 Ottawa. The rules name the role (pull request 218).
+
+DATA CHECK of the resource group gatehousedev. Why: The check after the rules name the role of the first listener. On 12 November at about 14:10 the owner deployed the listener of the pipeline, which gives the identity gatehouse-deploy one role on one queue. The check of 14:22 found that role by itself and was red on that line alone, as expected. The rules now name the role with its reason: the pipeline stands for another system that listens to the events, and it receives from its own queue and from no other. The session expects every line as the rules say. What it expects is in docs/decisions.md, written before the result.
+  messages | rules: 14 day(s) | live: queue gatehouse-listener-pipeline keeps a message P14D | as the rules say
+  gatehouse-deploy | Azure Service Bus Data Receiver | on Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline | the rules say why: The pipeline stands for another system that listens to the events of Gatehouse. It receives from its own queue and from no other queue: the role is on that queue alone. Contributor does not let it read a message, so the proof needs this role. Made by infra/16-listener.bicep. | as the rules say
+DATA CHECK: 84 line(s) as the rules say, 0 differ, 0 not read.

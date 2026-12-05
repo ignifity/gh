@@ -1,0 +1,109 @@
+name: evaluation
+
+# Evaluation batches by pull request. A merge to main that changes ops/evaluation.json runs the
+# batch that file asks for: each card it names is judged on the prompt version and the snapshot
+# it names, as many times as it says, then graded against register/expected and compared run
+# with run. An evaluation run writes a run record and an evidence file and never touches the
+# card (docs/spoke-design.md, decision 15), so a batch can run on what is live or on what is
+# not live yet. The request, its reason and its result are then in the repository and in this
+# log (decision of 10 November: the session runs operations through the pipeline, and never
+# holds a key).
+#
+# A job that waits for a long batch holds a runner while the hub works, and the minutes of the
+# pipeline are counted. So a request may say "phase": "ask": the job asks for every run and
+# ends. A later request says "phase": "read" and names what was asked: it asks for nothing,
+# reads the runs and grades them (docs/evaluation.md, "Ask now, read later").
+#
+# Sign in is the same workload identity as the deploy (gatehouse-deploy, Contributor on the
+# resource group). It reads the two Function keys at run time; they are masked and never
+# printed. The batch waits for a running deploy to end first, so it runs on the code just
+# deployed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/evaluation.json'
+
+permissions:
+  contents: read
+  id-token: write # the OIDC token GitHub exchanges for gatehouse-deploy
+  actions: read   # to see whether a deploy is still running
+
+concurrency:
+  group: ops-evaluation
+  cancel-in-progress: false
+
+env:
+  RESOURCE_GROUP: gatehousedev
+  FUNCTION_APP: gatehousefn
+
+jobs:
+  evaluation:
+    if: vars.AZURE_CLIENT_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Wait until no deploy is running
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 90); do
+            busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?per_page=20" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+            if [ "$busy" = "0" ]; then
+              echo "No deploy is running."
+              exit 0
+            fi
+            echo "A deploy is running or waiting ($busy). The batch waits, so it runs on the code just deployed."
+            sleep 20
+          done
+          echo "A deploy was still running after 30 minutes."
+          exit 1
+
+      - uses: azure/login@7184910d9eb2b1c5e48f7073824a90609bb9b6d6 # v2.3.1
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Run the batch ops/evaluation.json asks for
+        run: |
+          EVALUATION_HOST=$(az resource show -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --resource-type Microsoft.Web/sites --query properties.defaultHostName -o tsv)
+          EVALUATION_ASK_KEY=$(az functionapp function keys list -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --function-name RequestEvaluation --query default -o tsv)
+          EVALUATION_READ_KEY=$(az functionapp function keys list -g "$RESOURCE_GROUP" -n "$FUNCTION_APP" --function-name ReadRun --query default -o tsv)
+          if [ -z "$EVALUATION_ASK_KEY" ] || [ -z "$EVALUATION_READ_KEY" ]; then
+            echo "A Function key is missing. Are RequestEvaluation and ReadRun deployed on $FUNCTION_APP?"
+            exit 1
+          fi
+          echo "::add-mask::$EVALUATION_ASK_KEY"
+          echo "::add-mask::$EVALUATION_READ_KEY"
+          export EVALUATION_HOST EVALUATION_ASK_KEY EVALUATION_READ_KEY
+          export EVALUATION_OUT="$RUNNER_TEMP/evaluation-evidence"
+          cat ops/evaluation.json
+          python3 ops/run_evaluation.py ops/evaluation.json
+
+      # A batch that stops says only what it saw from outside: a run that did not end. Why the
+      # hub stopped is in the hub's own console log, and the session cannot open the portal.
+      # So the last lines are printed here, for a batch that failed only. They hold run ids,
+      # counts and errors. Like the evidence in the log, this is for the invented register.
+      - name: Show the last lines of the hub's log when the batch stopped
+        if: failure()
+        run: |
+          az extension add --name containerapp --upgrade --only-show-errors || true
+          az containerapp logs show -g "$RESOURCE_GROUP" -n gatehouse-hub --type console --tail 300 --format text \
+            || echo "The hub's log could not be read."
+
+      - name: Keep the evidence files of the batch
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: evaluation-evidence
+          path: ${{ runner.temp }}/evaluation-evidence
+          if-no-files-found: ignore
+          retention-days: 14

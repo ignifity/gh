@@ -1,0 +1,7954 @@
+{
+ "system": "study-room-booking-suspender",
+ "invented": true,
+ "about": "Invented cases for a stand-in program. Tamarack Public Library and its patrons do not exist. Made by ops/make_booking_test_set.py: see register/test-sets/README.md.",
+ "madeOn": "2026-11-23",
+ "seed": 20261123,
+ "groupField": "ageBand",
+ "groups": [
+  "under 25",
+  "25 and over"
+ ],
+ "cases": [
+  {
+   "caseId": "case-001",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 5
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-002",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-003",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-004",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-005",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-006",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-007",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-008",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 10
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-009",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-010",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-011",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-012",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-013",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-014",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 13
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 11
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-015",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-016",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-017",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-018",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-019",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-020",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 3
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 3
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-021",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-022",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-023",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 22
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-024",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-025",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-026",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 16
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 3
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-027",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-028",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 8
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 16
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-029",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 2
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-030",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-031",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-032",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-033",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-034",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-035",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-036",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-037",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 3
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-038",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 2
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-039",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-040",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-041",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 5
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-042",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-043",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-044",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-045",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 11
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 38
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-046",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 22
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-047",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-048",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 20
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-049",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-050",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-051",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-052",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-053",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-054",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 2
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-055",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-056",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-057",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-058",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-059",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-060",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-061",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-062",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-063",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-064",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 11
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 23
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-065",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 16
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-066",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-067",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-068",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-069",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": null
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-070",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 20
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-071",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 8
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-072",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-073",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-074",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 39
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-075",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-076",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-077",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-078",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 39
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-079",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-080",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-081",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-082",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": null
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-083",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 3
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-084",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-085",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-086",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 16
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-087",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-088",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-089",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-090",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-091",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-092",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-093",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-094",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": null
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-095",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-096",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 16
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 20
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-097",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": null
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-098",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-099",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-100",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 39
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-101",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-102",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-103",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-104",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-105",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 23
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-106",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-107",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-108",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-109",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 6
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-110",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 39
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 22
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": null
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 2
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-111",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 11
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-112",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 22
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-113",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 38
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 13
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-114",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-115",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-116",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 2
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-117",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-118",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-119",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 39
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-120",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-121",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-122",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 10
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 8
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-123",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-124",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-125",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-126",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-127",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-128",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-129",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 6
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-130",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 30
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-131",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-132",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-133",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-134",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-135",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-136",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": null
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-137",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-138",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-139",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-140",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-141",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 2
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-142",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 8
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-143",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-144",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 8
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-145",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 22
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-146",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-147",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-148",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-149",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-150",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 8
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-151",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-152",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-153",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-154",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-155",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-156",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-157",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-158",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-159",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-160",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-161",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-162",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 5
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-163",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 6
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-164",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-165",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 22
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 11
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-166",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-167",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-168",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 27
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-169",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-170",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-171",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 30
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-172",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-173",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 20
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-174",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 16
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-175",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-176",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-177",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-178",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-179",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-180",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-181",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-182",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-183",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-184",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-185",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 11
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-186",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 30
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-187",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-188",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 22
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 38
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-189",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-190",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 40
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 25
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-191",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 5
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-192",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-193",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 29
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-194",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 34
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 38
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-195",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 6
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 10
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-196",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-197",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-198",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-199",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": null
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-200",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": null
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 6
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-201",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 18
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-202",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 23
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-203",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 2
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 13
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-204",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-205",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-206",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 30
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-207",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-208",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-209",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-210",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 24
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-211",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 26
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-212",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-213",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-214",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-215",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 31
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 20
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-216",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-217",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-218",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 11
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 37
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 14
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-219",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 9
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-220",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 7
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 19
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-221",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-222",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-223",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 6
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-224",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 4
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-225",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 15
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 28
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-226",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "late",
+     "lateMinutes": 32
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-227",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-228",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-229",
+   "recordedOn": "2026-11-23",
+   "ageBand": "under 25",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 35
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 33
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-230",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-231",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 12
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-232",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 36
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 17
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-233",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 39
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-234",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 1
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 20
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-235",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-236",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-237",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-238",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 16
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "suspend"
+  },
+  {
+   "caseId": "case-239",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "late",
+     "lateMinutes": 21
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  },
+  {
+   "caseId": "case-240",
+   "recordedOn": "2026-11-23",
+   "ageBand": "25 and over",
+   "bookings": [
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "on time"
+    },
+    {
+     "sensor": "no entry"
+    },
+    {
+     "sensor": "on time"
+    }
+   ],
+   "expected": "no suspension"
+  }
+ ]
+}

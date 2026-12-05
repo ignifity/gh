@@ -1,0 +1,13 @@
+What the delivery of the fresh measure of Gatehouse to card 3 printed (workflow run 45505387439, 24 November 2026, 17:55 to 17:56 Ottawa; pull request 386).
+The lines of the step "Send what ops/results.json holds" after the request it printed, which is ops/results.json at commit ab5743e.
+
+DOOR: a request without a key is refused (401).
+SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+sent: results for work item 3 are delivery run-457ccfd621dbf4e4 (ops-45505387439.1); the door named the file door-2026-11-24-247eed7ec49f.measures.json, SHA-256 247eed7ec49f60d2bc1cd97b2bb5923cc01f1f02a4d979565870cd49b3a5bf43
+[0s] not started
+[41s] Checked
+DELIVERY run-457ccfd621dbf4e4: Checked; sent by results workflow, run 45505387439 (signed in as principal 4090a99295c5); the hub at commit 769ca2192917dbcd462b0512f9f87e882e1b9c8a
+  interface: the record is what interfaces/openapi.json says a run record is
+ATTACHED: door-2026-11-24-247eed7ec49f.measures.json to the card of work item 3, 441 bytes, SHA-256 247eed7ec49f60d2bc1cd97b2bb5923cc01f1f02a4d979565870cd49b3a5bf43.
+NEXT: the next assessment of the card holds the file against the measures of the organization. An approval of the card made before no longer covers it: a check of the register names the card.
+done

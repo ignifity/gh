@@ -1,0 +1,57 @@
+name: ci-dotnet
+
+# The C# tests and the check of the published hub, for a pull request that changes something
+# they could see. A change that touches only documents, the data rules, the operation
+# requests and their scripts, the script tests, or a workflow these tests do not read can not
+# change what they read, so the job does not start for it. 82 of the first 185 pull requests
+# were such a change, at two minutes each. Every other folder runs it, and so does a new
+# folder nobody has named here.
+#
+# The filter is read in order, and the last pattern that matches a file decides. The one
+# script of ops this job runs is put back in after the folder is taken out, and so are the
+# two workflows that matter here: this one, and the deploy workflow, which two C# tests read.
+# A test holds that no C# code, test or project file reads anything else from what is taken
+# out (tests/process/test_merge_when_green.py), and scripts/merge_when_green.py reads this
+# same filter to know which checks a change needs before it merges.
+
+on:
+  pull_request:
+    paths:
+      - '**'
+      - '!docs/**'
+      - '!archive/**'
+      - '!rules/**'
+      - '!scripts/**'
+      - '!tests/process/**'
+      - '!ops/**'
+      - 'ops/check_published_hub.py'
+      - '!.github/**'
+      - '.github/workflows/ci-dotnet.yml'
+      - '.github/workflows/deploy.yml'
+      - '!*.md'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-dotnet-${{ github.event.pull_request.number }}
+  cancel-in-progress: true # a newer commit on the same pull request replaces the run of the older one
+
+jobs:
+  dotnet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet test tests/Gatehouse.Core.Tests --configuration Release
+      - run: dotnet test tests/Gatehouse.Intake.Tests --configuration Release
+      - run: dotnet test tests/Gatehouse.Hub.Tests --configuration Release
+      - run: dotnet test tests/Gatehouse.Standards.Tests --configuration Release
+      # The image of the hub is this publish (src/Gatehouse.Hub/Dockerfile). It must hold the
+      # prompts and the register entries, and never the expected findings.
+      - name: The published hub holds the prompts and the register entries, not the answers
+        run: |
+          dotnet publish src/Gatehouse.Hub/Gatehouse.Hub.csproj -c Release -o "$RUNNER_TEMP/hub"
+          python3 ops/check_published_hub.py "$RUNNER_TEMP/hub"

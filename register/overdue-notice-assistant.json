@@ -1,0 +1,7 @@
+{
+  "title": "Tamarack Overdue Notice Assistant",
+  "riskTier": "Level I",
+  "frameworks": "Directive on Automated Decision-Making",
+  "intendedUse": "Drafts overdue and hold pickup notices for patrons using a language model. Staff send the notices.",
+  "description": "A pilot from the circulation team. It reads the item and due date and writes the notice text. We have been using it since the spring and patrons have not complained."
+}

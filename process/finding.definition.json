@@ -1,0 +1,144 @@
+{
+  "process": "Gatehouse",
+  "workItemType": {
+    "name": "Finding",
+    "description": "One finding of a Gatehouse assessment that needs a person: a requirement that is not met, partially met, or that could not be determined. A child of the AISystem it is about. The hub creates it.",
+    "color": "cc293d",
+    "icon": "icon_review"
+  },
+  "picklists": [
+    {
+      "name": "Gatehouse Result",
+      "type": "string",
+      "items": [
+        "met",
+        "partially met",
+        "not met",
+        "not applicable",
+        "unable to determine"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "name": "Gatehouse Finding ID",
+      "referenceName": "Custom.GatehouseFindingID",
+      "type": "string",
+      "description": "The id of this finding in the run record and the evidence file. Written by the hub.",
+      "required": false
+    },
+    {
+      "name": "Gatehouse Requirement",
+      "referenceName": "Custom.GatehouseRequirement",
+      "type": "string",
+      "description": "The id of the requirement this finding is about, with its version. Written by the hub.",
+      "required": false
+    },
+    {
+      "name": "Gatehouse Instrument",
+      "referenceName": "Custom.GatehouseInstrument",
+      "type": "string",
+      "description": "The policy instrument the requirement belongs to. Written by the hub.",
+      "required": false
+    },
+    {
+      "name": "Gatehouse Result",
+      "referenceName": "Custom.GatehouseResult",
+      "type": "string",
+      "picklist": "Gatehouse Result",
+      "description": "The result the assessment gave. Written by the hub. The record of the run is what counts, not this field.",
+      "required": false
+    },
+    {
+      "name": "Gatehouse Confidence",
+      "referenceName": "Custom.GatehouseConfidence",
+      "type": "string",
+      "description": "The confidence of the assessment in its result: high, medium or low. Written by the hub.",
+      "required": false
+    },
+    {
+      "name": "Gatehouse Reviewed Result",
+      "referenceName": "Custom.GatehouseReviewedResult",
+      "type": "string",
+      "picklist": "Gatehouse Result",
+      "description": "Set by a reviewer who decides that the result is another one. It counts when the system is approved, with the reason. Empty when the reviewer agrees.",
+      "required": false
+    },
+    {
+      "name": "Gatehouse Override Reason",
+      "referenceName": "Custom.GatehouseOverrideReason",
+      "type": "plainText",
+      "description": "Why the reviewer gave another result. Needed with a reviewed result. It is never sent to the AI.",
+      "required": false
+    }
+  ],
+  "engineFields": [
+    "Gatehouse Run ID"
+  ],
+  "states": [
+    {
+      "name": "New",
+      "category": "Proposed",
+      "color": "b2b2b2"
+    },
+    {
+      "name": "In remediation",
+      "category": "InProgress",
+      "color": "007acc"
+    },
+    {
+      "name": "Resolved",
+      "category": "Resolved",
+      "color": "ff9d00"
+    },
+    {
+      "name": "Closed",
+      "category": "Completed",
+      "color": "339933"
+    }
+  ],
+  "rules": [
+    {
+      "name": "a reviewed result needs a reason",
+      "when": [
+        {
+          "field": "Gatehouse Reviewed Result",
+          "is": "defined"
+        }
+      ],
+      "then": [
+        {
+          "require": "Gatehouse Override Reason"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "page": "Details",
+    "groups": [
+      {
+        "label": "Finding",
+        "fields": [
+          "Gatehouse Result",
+          "Gatehouse Confidence",
+          "Gatehouse Instrument",
+          "Gatehouse Requirement"
+        ]
+      },
+      {
+        "label": "Review",
+        "fields": [
+          "Gatehouse Reviewed Result",
+          "Gatehouse Override Reason"
+        ]
+      },
+      {
+        "label": "Gatehouse run",
+        "fields": [
+          "Gatehouse Run ID",
+          "Gatehouse Finding ID"
+        ]
+      }
+    ]
+  }
+}

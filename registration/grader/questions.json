@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "about": "The two questions of the grader of the intake, each a fixed sentence (docs/intake/plan.md, slice 5). The sentence of a kind is what the grader is asked, word for word, on every row of that kind. \"yes\" is always the good answer for the draft. A change of a sentence is a new version of this file, and the agreement of the grader with the marks is measured again (registration/guard/README.md).",
+  "questions": {
+    "says": {
+      "measure": "3",
+      "strict": true,
+      "asked of": "One field of a draft that is stated or a contradiction: its quotes and its text.",
+      "question": "Does the text say only what its quotes say, and nothing more?"
+    },
+    "carries": {
+      "measure": "5",
+      "strict": false,
+      "asked of": "One stated row of the expected rows, when the draft gives that field as stated: the words of the row and the quotes of the draft.",
+      "question": "Do the quotes of the draft say what these words of the source say?"
+    }
+  }
+}

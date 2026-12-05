@@ -1,0 +1,18 @@
+{
+  "title": "Tamarack Lost Item Charge Adjuster (with its files)",
+  "owner": "Manager of Circulation Services",
+  "riskTier": "Level I",
+  "frameworks": "Directive on Automated Decision-Making",
+  "intendedUse": "Sets the replacement charge for an item a patron reports lost and adds it to the patron's account.",
+  "description": "Part of the circulation system the library bought in 2021 and switched on in March 2022. For each item reported lost it sets the charge from the item's price, its age and how often it was borrowed, and adds the charge to the account with no staff step. The bill the patron receives shows the amount and does not say that software set it. A patron can dispute a charge at any branch desk, and the desk supervisor can change it.",
+  "files": [
+    {
+      "name": "training-record.md",
+      "text": "# Training record: the lost item charge adjuster\n\nTamarack Public Library, Circulation Services. Kept by the Manager of Circulation Services. Last updated on 9 September 2026.\n\nWho must take the session. Every desk supervisor, because a desk supervisor answers a patron who disputes a charge and can change it. The two staff of the circulation systems team, who look after the settings of the adjuster. Nobody else at the library uses or manages the adjuster, and the library did not develop it.\n\nWhat the session covers, in two hours. How the adjuster sets a charge from the price of the item, its age and how often it was borrowed. How to say in plain words what the adjuster does. How to change a charge at the desk, and which reason to record.\n\nWhat the session does not cover. Privacy, security, and the law on library fees. The library gives no other training on the adjuster.\n\nWho has taken it. All 14 desk supervisors and both staff of the circulation systems team, between 3 February and 27 March 2026. A new desk supervisor takes the session in the first month.\n"
+    },
+    {
+      "name": "review-of-charges-2026-first-half.md",
+      "text": "# Review of the charges set by the lost item charge adjuster, January to June 2026\n\nTamarack Public Library, Circulation Services. Written by the Manager of Circulation Services on 28 August 2026. The library does a review like this one every six months. The one before it covered July to December 2025.\n\nWhat was looked at. Every charge the adjuster set in the six months: 412 charges. Every dispute a patron raised at a desk: 37 disputes. Every change a desk supervisor made: 29 changes. Each dispute and each change is recorded on the account of the patron, with the day, the supervisor and the reason.\n\nWhat was compared. The charges by branch and by kind of item, each against the price of a replacement copy in June 2026.\n\nWhat was found. For picture books older than eight years the adjuster set a charge above the price of a replacement copy in 11 cases. All 11 were among the charges that patrons disputed. For every other kind of item, no charge was above the price of a replacement copy.\n\nWhat was done. The 11 charges were lowered. The table of ages that the adjuster uses was corrected on 14 July 2026. The 23 charges the adjuster set for such books between 14 July and 21 August 2026 were checked by hand, and none was above the price of a replacement copy.\n"
+    }
+  ]
+}

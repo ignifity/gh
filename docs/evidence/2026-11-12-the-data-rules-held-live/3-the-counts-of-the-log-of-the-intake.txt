@@ -1,0 +1,19 @@
+The two counts of the log of the Intake, as the owner ran them in Cloud Shell on 12 November 2026 at about 14:08 Ottawa.
+Copied from his paste. Nothing is changed. The first count is the table AppRequests, the second the table AppTraces, each over the last day.
+
+qussai [ ~ ]$ # Cloud Shell (Bash). Step 1: the two counts. It only reads.
+WS=$(az monitor log-analytics workspace show -g gatehousedev -n gatehouselogs --query customerId -o tsv)
+az monitor log-analytics query -w $WS --analytics-query "AppRequests | where TimeGenerated > ago(1d) | count" -o table
+az monitor log-analytics query -w $WS --analytics-query "AppTraces | where TimeGenerated > ago(1d) | count" -o table
+Preview version of extension is disabled by default for extension installation, enabled for modules without stable versions.
+Please run 'az config set extension.dynamic_install_allow_preview=true or false' to config it specifically.
+The command requires the extension log-analytics. Do you want to install it now? The command will continue to run after the extension is installed. (Y/n): Y
+Run 'az config set extension.use_dynamic_install=yes_without_prompt' to allow installing extensions without prompt.
+No stable version of 'log-analytics' to install. Preview versions allowed.
+The installed extension 'log-analytics' is in preview.
+Count    TableName
+-------  -------------
+9        PrimaryResult
+Count    TableName
+-------  -------------
+205      PrimaryResult

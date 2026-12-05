@@ -1,0 +1,52 @@
+name: ci
+
+# The script tests, for every pull request. The C# tests are a workflow of their own
+# (ci-dotnet.yml), which runs only for a change they could see.
+#
+# One run for one change. GitHub tests a pull request as the merge of its branch into main,
+# and a branch is merged only when it is not behind main (scripts/merge_when_green.py), so
+# the tree that was tested is the tree that lands. Until 11 November 2026 every change was
+# tested a second time when it reached main. That second run tested the same tree and cost
+# as much as the first: 540 of the 2,008 minutes the pipeline used in eleven days, on a plan
+# that includes 2,000 a month. The deploy workflow still runs the tests before it deploys.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-python-${{ github.event.pull_request.number }}
+  cancel-in-progress: true # a newer commit on the same pull request replaces the run of the older one
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      # The standard validators the published interfaces are held against
+      # (tests/process/test_interfaces.py), and the library that writes and reads the workbook
+      # a person marks for the guard of the grader (tests/process/test_registration_guard.py).
+      # Pinned, and used by the tests only: nothing the pipeline runs against Azure installs a
+      # package.
+      - run: python -m pip install openapi-spec-validator==0.9.0 jsonschema==4.26.0 openpyxl==3.1.5
+      - run: python -m unittest discover -s tests/process -v
+      # Every Bicep file must build. The operator deploys these files by hand in Cloud Shell,
+      # so a file that does not build was found there, in the middle of a step. Now it is
+      # found here, before the merge. A build reads no subscription and signs in nowhere.
+      - name: Every Bicep file builds
+        run: |
+          failed=0
+          for file in infra/*.bicep; do
+            if az bicep build --file "$file" --stdout > /dev/null; then
+              echo "builds: $file"
+            else
+              echo "DOES NOT BUILD: $file"
+              failed=1
+            fi
+          done
+          exit $failed

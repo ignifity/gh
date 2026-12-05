@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AzureFunctionsVersion>v4</AzureFunctionsVersion>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Exact versions, checked on nuget.org on 3 November 2026. -->
+    <PackageReference Include="Microsoft.Azure.Functions.Worker" Version="2.52.0" />
+    <PackageReference Include="Microsoft.Azure.Functions.Worker.Sdk" Version="2.1.0" />
+    <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Http" Version="3.3.0" />
+    <!-- The timer of the daily check (DailyWatchFunction). The version nuget.org showed on 13 November 2026. -->
+    <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Timer" Version="4.3.1" />
+    <!-- No Azure.Identity package: Azure.Core 1.61 (via EventGrid 5.0.0) ships DefaultAzureCredential
+         itself, and referencing both makes the type ambiguous (CS0433, proven in CI on 3 Nov 2026). -->
+    <PackageReference Include="Azure.Messaging.EventGrid" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Azure.Cosmos" Version="3.63.3" />
+    <!-- The Cosmos SDK still serializes with Newtonsoft and its build check demands this explicit reference. -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.AzureAppConfiguration" Version="8.6.1" />
+    <!-- The indexer's hands, checked on nuget 4 November 2026. -->
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.30.1" />
+    <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
+    <PackageReference Include="Npgsql" Version="9.0.4" />
+    <PackageReference Include="Pgvector" Version="0.3.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Gatehouse.Core\Gatehouse.Core.csproj" />
+    <ProjectReference Include="..\Gatehouse.Standards\Gatehouse.Standards.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The five documents' manifest ships with the function so an index run and the
+         repository always agree on the canonical names and urls. -->
+    <Content Include="../../standards/manifest.json" Link="standards/manifest.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The reviewed role files, one per document: what an assessment judges, attaches, keeps
+         as context or leaves out (knowledge base design of 10 November). -->
+    <Content Include="../../standards/roles/*.json" Link="standards/roles/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="host.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="local.settings.json" Condition="Exists('local.settings.json')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

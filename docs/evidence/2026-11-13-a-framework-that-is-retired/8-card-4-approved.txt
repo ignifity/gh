@@ -1,0 +1,27 @@
+The read of card 4 after the owner approved it. Workflow run 43478385590, 13 November 2026, 13:01 Ottawa, green.
+Lines of the log of the script ops/run_read.py, without the time of the runner and without the record whole.
+
+SYSTEM 4: latest assessment
+  run run-4f49c02df058e57a | state Approved | prompt assessment-v11 | snapshot snap-2f81eba62891b4b9 | revision 42 | made 2026-11-13T17:23:35.769769+00:00
+  code: the hub at commit e6c9008c1a2e7eb5a790476a0f5849c812de3711
+  findings 73: met 0, partially met 3, not met 16, not applicable 0, unable to determine 54
+  scope: AI Strategy: applies unable to determine, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies unable to determine, requirements judged yes
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: none was attached to the card when it was assessed
+  attestations: none was on the card when it was assessed
+  measures: catalog measures-ed99606508ad0e37; 4 of 8 are for this system: 0 met, 0 not met, 4 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 4.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 4.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 4.
+    measure input-data-age: unable to determine | No results file on the card gives a value for this measure.
+    measure input-records-complete: unable to determine | No results file on the card gives a value for this measure.
+    measure outcome-gap-between-groups: unable to determine | No results file on the card gives a value for this measure.
+    measure test-set-accuracy: unable to determine | No results file on the card gives a value for this measure.
+    measure test-set-accuracy-higher-impact: not applicable | This measure is for the risk tiers Level II, Level III, Level IV. The risk tier of this system is Level I.
+  finding work items: 77 (507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583); closed of earlier assessments: 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158
+  decision: approved by qussai khader at 2026-11-13T17:57:30.567+00:00, revision 45, approval hash 08964a528bd9, written on the card yes, overrides 0
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-4f49c02df058e57a-a0bc955cedcf.json
+  interface: the record is what interfaces/openapi.json says a run record is
+  the record whole, each person by name alone: 2 id(s) of a person and 0 word(s) in angle brackets are not printed
+READ: 1 system(s), 0 not as expected.

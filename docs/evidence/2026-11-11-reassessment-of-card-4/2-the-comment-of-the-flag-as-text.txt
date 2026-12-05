@@ -1,0 +1,49 @@
+gatehouseid
+commented 2h ago
+
+
+The standards changed since this system was approved. The approval of run run-6711618978f34050 was made against snapshot snap-dfeb22fd3bcf34d3. Gatehouse now assesses against snapshot snap-c120d96906c924b8.
+What an assessment of this system reads differently:
+AI Strategy: 4 new, 3 changed, 74 retired.
+new scope clause: AI Strategy for the Federal Public Service 2025-2027: Full-text > Scope (a scope clause that was not read before)
+new scope clause: AI Strategy for the Federal Public Service 2025-2027: Full-text > Scope > AI includes: (a scope clause that was not read before)
+new scope clause: AI Strategy for the Federal Public Service 2025-2027: Full-text > Scope > This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: (a scope clause that was not read before)
+new scope clause: AI Strategy for the Federal Public Service 2025-2027: Full-text > Scope > This current strategy applies to all types of AI technologies with adaptive capabilities after initial training: > The AI Strategy excludes: (a scope clause that was not read before)
+retired requirement: AI Strategy for the Federal Public Service 2025-2027: Full-text > An Update on our Progress > Challenges and lessons learned (it is no longer judged)
+retired requirement: AI Strategy for the Federal Public Service 2025-2027: Full-text > An Update on our Progress > Context (it is no longer judged)
+...and 75 more.
+AI ethics: 0 new, 14 changed, 22 retired.
+retired requirement: AI ethics and responsibilities (it is no longer judged)
+retired requirement: AI ethics and responsibilities > Canadian Artificial Intelligence Safety Institute (it is no longer judged)
+retired requirement: AI ethics and responsibilities > Guide on Departmental AI Responsibilities (it is no longer judged)
+retired requirement: AI ethics and responsibilities > Guiding principles for the use of AI in government (it is no longer judged)
+retired requirement: Guide on Departmental AI Responsibilities > Application (it is no longer judged)
+retired requirement: Guide on Departmental AI Responsibilities > Authorities (it is no longer judged)
+...and 30 more.
+Algorithmic Impact Assessment: 3 new, 4 changed, 12 retired.
+new scope clause: Directive on Automated Decision-Making > 1. Effective date > 1.2 (a scope clause that was not read before)
+new scope clause: Directive on Automated Decision-Making > 5. Scope > 5.1 (a scope clause that was not read before)
+new scope clause: Directive on Automated Decision-Making > 5. Scope > 5.2 (a scope clause that was not read before)
+retired requirement: Algorithmic Impact Assessment > 1. Introduction (it is no longer judged)
+retired requirement: Algorithmic Impact Assessment > 2. Using and scoring the assessment (it is no longer judged)
+retired requirement: Algorithmic Impact Assessment > 2. Using and scoring the assessment > 2.1 Scoring (it is no longer judged)
+...and 13 more.
+Directive on Automated Decision-Making: 34 new, 0 changed, 20 retired.
+new scope clause: Directive on Automated Decision-Making > 1. Effective date > 1.2 (a scope clause that was not read before)
+new scope clause: Directive on Automated Decision-Making > 5. Scope > 5.1 (a scope clause that was not read before)
+new scope clause: Directive on Automated Decision-Making > 5. Scope > 5.2 (a scope clause that was not read before)
+new requirement: Directive on Automated Decision-Making > 6. Requirements > 6.1 Algorithmic impact assessment > 6.1.1 (a requirement that was not judged before)
+new requirement: Directive on Automated Decision-Making > 6. Requirements > 6.1 Algorithmic impact assessment > 6.1.2 (a requirement that was not judged before)
+new requirement: Directive on Automated Decision-Making > 6. Requirements > 6.1 Algorithmic impact assessment > 6.1.3 (a requirement that was not judged before)
+...and 48 more.
+Policy on Service and Digital: 11 new, 0 changed, 19 retired.
+new scope clause: Policy on Service and Digital > 6. Application > 6.3 (a scope clause that was not read before)
+new requirement: Policy on Service and Digital > 4. Requirements > Enterprise governance, planning and reporting > Client-centric service design and delivery > 4.1.10 (a requirement that was not judged before)
+new requirement: Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Strategic management > 4.1.16 (a requirement that was not judged before)
+new requirement: Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Strategic management > 4.1.18 (a requirement that was not judged before)
+new requirement: Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.19 (a requirement that was not judged before)
+new requirement: Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.21 (a requirement that was not judged before)
+...and 24 more.
+
+Gatehouse moved the card back to New. The approval of run run-6711618978f34050 stays on record for the registration and the standards it was made against. It no longer covers the system as it stands. To assess it again, move the card to Drafting.
+This comes from the check run-7938cc25448b7d8b of the register.

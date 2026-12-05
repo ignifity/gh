@@ -1,0 +1,138 @@
+The read of 19:45, workflow run 43339603245, 12 November 2026: the twelve runs of batch ops-43337068527.1, which workflow run 43337068527 had asked for at 19:26.
+The lines of the script, as the log of the pipeline holds them: one line for each run, how far the runs of one entry agree, and the numbers by clause, in all and for each instrument apart.
+Every line that grades says "ground truth: draft": no person has approved the answers.
+
+batch ops-43337068527.1 | prompt assessment-v11 | snapshot snap-0dc5fea249299ab9
+card ask-the-library-chat-assistant run 1 | run-f988f53720f1c46b | Evaluated | revision 0 | 39 findings: met 5, not applicable 4, not met 1, partially met 15, unable to determine 14 | 60 calls, 114884 in, 66289 out (57171 reasoning) | by clause PASS
+card ask-the-library-chat-assistant run 2 | run-55767428b11c4098 | Evaluated | revision 0 | 39 findings: met 6, not applicable 4, not met 2, partially met 15, unable to determine 12 | 60 calls, 114884 in, 63212 out (54555 reasoning) | by clause FAIL
+card ask-the-library-chat-assistant run 3 | run-a74cfdb8f2c014b8 | Evaluated | revision 0 | 39 findings: met 6, not applicable 4, not met 1, partially met 19, unable to determine 9 | 60 calls, 114884 in, 61510 out (52398 reasoning) | by clause FAIL
+card patron-reply-drafting run 1 | run-bc7e8a8f76e15540 | Evaluated | revision 0 | 38 findings: not applicable 5, not met 9, partially met 11, unable to determine 13 | 60 calls, 102824 in, 53648 out (45507 reasoning) | by clause PASS
+card patron-reply-drafting run 2 | run-f2e7c63b6a32fe0e | Evaluated | revision 0 | 38 findings: not applicable 5, not met 12, partially met 7, unable to determine 14 | 60 calls, 102824 in, 49175 out (41345 reasoning) | by clause FAIL
+card patron-reply-drafting run 3 | run-8cab1a59914056ea | Evaluated | revision 0 | 38 findings: not applicable 4, not met 15, partially met 7, unable to determine 12 | 60 calls, 102824 in, 59414 out (51411 reasoning) | by clause FAIL
+card plain-language-policy-rewriter run 1 | run-7b63a2f71009afcb | Evaluated | revision 0 | 39 findings: met 5, not applicable 7, partially met 15, unable to determine 12 | 60 calls, 106004 in, 60965 out (52242 reasoning) | by clause FAIL
+card plain-language-policy-rewriter run 2 | run-2e291bcde7ba5b61 | Evaluated | revision 0 | 39 findings: met 5, not applicable 6, not met 1, partially met 15, unable to determine 12 | 60 calls, 106004 in, 60128 out (51271 reasoning) | by clause PASS
+card plain-language-policy-rewriter run 3 | run-75947f78aaca9ad1 | Evaluated | revision 0 | 38 findings: met 6, not applicable 6, partially met 15, unable to determine 11 | 60 calls, 106004 in, 63397 out (54627 reasoning) | by clause FAIL
+card meeting-notes-helper run 1 | run-a566e8f251092d48 | Evaluated | revision 0 | 39 findings: not applicable 4, partially met 3, unable to determine 32 | 60 calls, 86144 in, 45171 out (38315 reasoning) | by clause PASS
+card meeting-notes-helper run 2 | run-3ba5590736507805 | Evaluated | revision 0 | 39 findings: not applicable 4, partially met 2, unable to determine 33 | 60 calls, 86144 in, 42824 out (36145 reasoning) | by clause PASS
+card meeting-notes-helper run 3 | run-fc454c2b28712fd4 | Evaluated | revision 0 | 39 findings: not applicable 4, partially met 1, unable to determine 34 | 60 calls, 86144 in, 44718 out (38073 reasoning) | by clause PASS
+card ask-the-library-chat-assistant runs 1 and 2 agree on the result for 28 of 39 requirements (71.8%), on result and confidence for 27 (69.2%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-2/v1: met / partially met
+card ask-the-library-chat-assistant runs 1 and 3 agree on the result for 29 of 39 requirements (74.4%), on result and confidence for 23 (59.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy/v1: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met
+card ask-the-library-chat-assistant runs 2 and 3 agree on the result for 33 of 39 requirements (84.6%), on result and confidence for 26 (66.7%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy/v1: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: met / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: not met / partially met
+  differs: policy-on-service-and-digital/4-1-28-2/v1: partially met / met
+card patron-reply-drafting runs 1 and 2 agree on the result for 34 of 38 requirements (89.5%), on result and confidence for 27 (71.1%)
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1: partially met / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks/v1: partially met / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-28-2/v1: partially met / not met
+card patron-reply-drafting runs 1 and 3 agree on the result for 31 of 38 requirements (81.6%), on result and confidence for 27 (71.1%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: partially met / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: unable to determine / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1: partially met / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks/v1: partially met / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / not met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: not applicable / partially met
+  differs: policy-on-service-and-digital/4-1-28-2/v1: partially met / not met
+card patron-reply-drafting runs 2 and 3 agree on the result for 34 of 38 requirements (89.5%), on result and confidence for 31 (81.6%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-governance-and-risk-management/v2: partially met / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: not applicable / partially met
+card plain-language-policy-rewriter runs 1 and 2 agree on the result for 26 of 39 requirements (66.7%), on result and confidence for 23 (59.0%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-a-protection-of-information/v1: not applicable / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1: met / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-10/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / not met
+card plain-language-policy-rewriter runs 1 and 3 agree on the result for 29 of 38 requirements (76.3%), on result and confidence for 25 (65.8%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-10/v2: partially met / unable to determine
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-a-protection-of-information/v1: not applicable / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-c-quality/v1: met / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks/v1: unable to determine / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: unable to determine / partially met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+card plain-language-policy-rewriter runs 2 and 3 agree on the result for 26 of 38 requirements (68.4%), on result and confidence for 22 (57.9%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-10/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-e-legal-risks/v1: unable to determine / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-10/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-27/v1: not met / unable to determine
+card meeting-notes-helper runs 1 and 2 agree on the result for 36 of 39 requirements (92.3%), on result and confidence for 33 (84.6%)
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-28-2/v1: partially met / unable to determine
+card meeting-notes-helper runs 1 and 3 agree on the result for 35 of 39 requirements (89.7%), on result and confidence for 32 (82.1%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-12/v2: unable to determine / not applicable
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-28-1/v1: not applicable / unable to determine
+  differs: policy-on-service-and-digital/4-1-28-2/v1: partially met / unable to determine
+card meeting-notes-helper runs 2 and 3 agree on the result for 34 of 39 requirements (87.2%), on result and confidence for 33 (84.6%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-12/v2: unable to determine / not applicable
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy/v1: partially met / unable to determine
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-24/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-28-1/v1: not applicable / unable to determine
+
+BY CLAUSE
+card ask-the-library-chat-assistant run 1 | graded 36: exact 25 (69.4%), accepted 7, wrong 4 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card ask-the-library-chat-assistant run 2 | graded 36: exact 25 (69.4%), accepted 8, wrong 3 (8.3%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card ask-the-library-chat-assistant run 3 | graded 36: exact 22 (61.1%), accepted 10, wrong 4 (11.1%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card patron-reply-drafting run 1 | graded 36: exact 27 (75.0%), accepted 4, wrong 5 (13.9%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card patron-reply-drafting run 2 | graded 36: exact 27 (75.0%), accepted 3, wrong 6 (16.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card patron-reply-drafting run 3 | graded 36: exact 27 (75.0%), accepted 4, wrong 5 (13.9%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card plain-language-policy-rewriter run 1 | graded 36: exact 20 (55.6%), accepted 10, wrong 6 (16.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card plain-language-policy-rewriter run 2 | graded 36: exact 18 (50.0%), accepted 14, wrong 4 (11.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card plain-language-policy-rewriter run 3 | graded 36: exact 20 (55.6%), accepted 10, wrong 6 (16.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card meeting-notes-helper run 1 | graded 36: exact 32 (88.9%), accepted 3, wrong 1 (2.8%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card meeting-notes-helper run 2 | graded 36: exact 32 (88.9%), accepted 3, wrong 1 (2.8%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card meeting-notes-helper run 3 | graded 36: exact 31 (86.1%), accepted 4, wrong 1 (2.8%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 12 graded run(s) of the batch | graded 432: exact 306 (70.8%), accepted 80, wrong 46 (10.6%), wrong at high confidence 6 | scope right 48 of 48, left out 0, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 168, exact 131, accepted 19, wrong 18 (10.7%)
+by instrument | ai-strategy: graded 36, exact 26, accepted 7, wrong 3 (8.3%)
+by instrument | guide-on-the-use-of-generative-artificial-intelligence: graded 108, exact 77, accepted 19, wrong 12 (11.1%)
+by instrument | policy-on-service-and-digital: graded 120, exact 72, accepted 35, wrong 13 (10.8%)
+how often each confidence level was right: high 81 of 87 (93.1%), medium 133 of 145 (91.7%), low 172 of 200 (86.0%)
+done: every run ended as Evaluated; 6 grade(s) failed, which the request allows

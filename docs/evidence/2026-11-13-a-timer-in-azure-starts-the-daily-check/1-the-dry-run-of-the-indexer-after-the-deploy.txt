@@ -1,0 +1,20 @@
+The dry run of the indexer after the deploy of the daily timer. Workflow run 43533372653, 13 November 2026, 19:19 to 19:25 Ottawa, green. Pull request 298.
+Lines of the step that runs the indexer, without the time of the runner, from the request to the end of the texts. The report in JSON, which says the same, is left out.
+The run waited for the deploy of the same pull request (workflow run 43533372529), so it ran on the new code: its last line of waiting was "No deploy is running."
+
+{
+  "action": "dry-run",
+  "expect": "snap-0dc5fea249299ab9",
+  "reason": "A dry run of the indexer on the code of this pull request, which moves the wiring of a run out of the door into one place that the door and the new daily timer both call. The part of the code that talks to PostgreSQL, to the blobs and to the model is compiled by the pipeline only, so this run is its proof on the live prototype. Expected: the answer of a dry run as before, 381 chunks, each of the six documents skipped, nothing to add, the Digital Standards retired with nothing of them published, and the snapshot of the live pin. A page that changed at its source since the publish of 13 November at 13:16 would make the run red for that reason, and the run says which document. Nothing is published. What the session expects is in docs/decisions.md, written before the result."
+}
+dry run:
+  PredictedSnapshotId snap-0dc5fea249299ab9 | SnapshotId None | total 381
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 14, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | RETIRED on 2026-11-13 | nothing of it is published | why: It was added on this day to show on the prototype how a framework is retired (outcome 4A), on the owner's yes, and it is taken out now that the proof is made. One card named it and was assessed against it and approved. Its requirements stay in the snapshot they were published in.
+TEXTS-BEGIN: what a publish would add, 0 chunk(s)
+TEXTS-END

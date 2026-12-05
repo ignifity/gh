@@ -1,0 +1,4025 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Gatehouse Intake",
+    "version": "0.21.0",
+    "summary": "The doors of Gatehouse: what another system sends, and what it can read.",
+    "description": "Gatehouse assesses registered AI systems against Government of Canada requirements. A person approves every assessment. These are the HTTP doors of the Intake Function. The read doors answer the record of a run as the hub stored it. Every door but the service hook takes a Function key in the x-functions-key header. An organization can ask a caller to sign in with Microsoft Entra ID beside the key (from version 0.15.0): the prototype asks for it since 18 November 2026. A test holds this file against the code: the routes, and the names in the record of a run."
+  },
+  "servers": [
+    {
+      "url": "https://{host}",
+      "variables": {
+        "host": {
+          "default": "gatehousefn.azurewebsites.net",
+          "description": "The host name of the Intake Function App. The default is the prototype's (infra/deploy.md). Each organization deploys its own."
+        }
+      }
+    }
+  ],
+  "paths": {
+    "/api/servicehook": {
+      "post": {
+        "operationId": "ServiceHook",
+        "summary": "Azure DevOps reports that a work item was created or changed.",
+        "description": "Called by Azure DevOps service hooks, not by other systems. The event is only a signal: the hub reads what happened from the card itself.",
+        "security": [
+          {
+            "serviceHookHeader": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "description": "The service hook notification of Azure DevOps (workitem.created or workitem.updated)."
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Taken, a duplicate, or nothing to do.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Not a notification this door reads.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The header is missing or wrong. No body."
+          }
+        }
+      }
+    },
+    "/api/runs/{workItemId}/{runId}": {
+      "get": {
+        "operationId": "ReadRun",
+        "summary": "Read one run.",
+        "description": "The record of a run as the hub stored it, or its evidence file. Work item id 0 holds the checks of the register and the runs of register entries. Every answer that gives a record or an evidence file is put on the timeline of the work item first: which run, through which door, when, and the note the caller gave of itself.",
+        "security": [
+          {
+            "functionKey": []
+          },
+          {
+            "functionKey": [],
+            "signIn": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "workItemId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64",
+              "minimum": 0
+            },
+            "description": "The work item of the run. 0 holds the checks of the register and the runs of register entries."
+          },
+          {
+            "name": "runId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^run-[0-9a-f]{16}$"
+            },
+            "description": "The run id: run- and 16 hexadecimal characters."
+          },
+          {
+            "name": "evidence",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "With true, the answer is the evidence file of the run and not the record."
+          },
+          {
+            "name": "X-Gatehouse-Caller",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "description": "A note of who or what reads, 1 to 120 characters. The timeline of the work item keeps it with the read, as written. It is not a proven identity: the door takes a key."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The record, or the evidence file. For a run that drafted a registration the evidence file is a DraftEvidenceFile (from version 0.21.0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/components/schemas/RunRecord"
+                    },
+                    {
+                      "$ref": "#/components/schemas/EvidenceFile"
+                    },
+                    {
+                      "$ref": "#/components/schemas/DraftEvidenceFile"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The work item id or the run id is not one.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The Function key is missing or wrong: the host refuses the call before the door runs, with no body. Or, at a door that asks for a sign in, no identity signed in for the call (from version 0.15.0): the platform refuses it before the door runs, or the door itself does, with one line of text."
+          },
+          "403": {
+            "description": "At a door that asks for a sign in, the identity that signed in is not on the list of callers (from version 0.15.0). The platform refuses the call before the door runs."
+          },
+          "404": {
+            "description": "No such run, or no evidence file yet.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "The read could not be put on the timeline of the work item, so it is not answered. Ask again.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/systems/{workItemId}/assessment": {
+      "get": {
+        "operationId": "ReadLatestAssessment",
+        "summary": "Read the latest assessment of a system.",
+        "description": "The newest run of the work item that is not an evaluation run, in whatever state it is. The newest is the run of the latest sending of the card: the one that was started at the highest revision of the card, whenever its record was made. The record of an approval stays when the registration or the standards change afterwards: whether it still covers the system is the state of the card, which this door does not read. Every answer that gives a record or an evidence file is put on the timeline of the work item first: which run, through which door, when, and the note the caller gave of itself.",
+        "security": [
+          {
+            "functionKey": []
+          },
+          {
+            "functionKey": [],
+            "signIn": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "workItemId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64",
+              "minimum": 1
+            },
+            "description": "The AISystem work item of the system."
+          },
+          {
+            "name": "approved",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "With true, the newest run a person approved."
+          },
+          {
+            "name": "evidence",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "With true, the answer is the evidence file of the run and not the record."
+          },
+          {
+            "name": "X-Gatehouse-Caller",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "description": "A note of who or what reads, 1 to 120 characters. The timeline of the work item keeps it with the read, as written. It is not a proven identity: the door takes a key."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The record, or the evidence file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/components/schemas/RunRecord"
+                    },
+                    {
+                      "$ref": "#/components/schemas/EvidenceFile"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The work item id is not above 0.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The Function key is missing or wrong: the host refuses the call before the door runs, with no body. Or, at a door that asks for a sign in, no identity signed in for the call (from version 0.15.0): the platform refuses it before the door runs, or the door itself does, with one line of text."
+          },
+          "403": {
+            "description": "At a door that asks for a sign in, the identity that signed in is not on the list of callers (from version 0.15.0). The platform refuses the call before the door runs."
+          },
+          "404": {
+            "description": "No such assessment is on record.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "The read could not be put on the timeline of the work item, so it is not answered. Ask again.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/evaluations": {
+      "post": {
+        "operationId": "RequestEvaluation",
+        "summary": "Ask for an evaluation run.",
+        "description": "Publishes the event that starts the run and answers with its id. An evaluation run writes a record and an evidence file and never touches a card. From version 0.21.0 the door also takes a request for a draft registration of the intake: a request that names a source of the test set that ships with the hub (DraftEvaluationAsk). Such a run drafts the registration of an AI system from that source on a named prompt version of the intake, and is about no card of the board. From version 0.18.0 to 0.20.0 the same form asked for another kind of draft and named a card of a test set: that kind is gone, and a request that names a card is refused.",
+        "security": [
+          {
+            "functionKey": []
+          },
+          {
+            "functionKey": [],
+            "signIn": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/EvaluationAsk"
+                  },
+                  {
+                    "$ref": "#/components/schemas/DraftEvaluationAsk"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Asked for.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/components/schemas/EvaluationAsked"
+                    },
+                    {
+                      "$ref": "#/components/schemas/DraftEvaluationAsked"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "What is wrong with the request.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The Function key is missing or wrong: the host refuses the call before the door runs, with no body. Or, at a door that asks for a sign in, no identity signed in for the call (from version 0.15.0): the platform refuses it before the door runs, or the door itself does, with one line of text."
+          },
+          "403": {
+            "description": "At a door that asks for a sign in, the identity that signed in is not on the list of callers (from version 0.15.0). The platform refuses the call before the door runs."
+          }
+        }
+      }
+    },
+    "/api/reassessments": {
+      "post": {
+        "operationId": "RequestReassessment",
+        "summary": "Ask for a check of the register against a snapshot of the standards.",
+        "description": "Publishes the event that starts the check and answers with the id of its record, which is read under work item id 0.",
+        "security": [
+          {
+            "functionKey": []
+          },
+          {
+            "functionKey": [],
+            "signIn": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReassessmentAsk"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Asked for.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReassessmentAsked"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "What is wrong with the request.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The Function key is missing or wrong: the host refuses the call before the door runs, with no body. Or, at a door that asks for a sign in, no identity signed in for the call (from version 0.15.0): the platform refuses it before the door runs, or the door itself does, with one line of text."
+          },
+          "403": {
+            "description": "At a door that asks for a sign in, the identity that signed in is not on the list of callers (from version 0.15.0). The platform refuses the call before the door runs."
+          }
+        }
+      }
+    },
+    "/api/deletions": {
+      "post": {
+        "operationId": "RequestDeletion",
+        "summary": "Ask for the run records of one system to be named, or deleted.",
+        "description": "Publishes the event that starts the request and answers with the id of its record, which is read under work item id 0. A preview deletes nothing. A delete carries the fingerprint a preview gave, and the hub deletes only the records that preview named. The door reads and deletes nothing itself.",
+        "security": [
+          {
+            "functionKey": []
+          },
+          {
+            "functionKey": [],
+            "signIn": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DeletionAsk"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Asked for.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DeletionAsked"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "What is wrong with the request.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The Function key is missing or wrong: the host refuses the call before the door runs, with no body. Or, at a door that asks for a sign in, no identity signed in for the call (from version 0.15.0): the platform refuses it before the door runs, or the door itself does, with one line of text."
+          },
+          "403": {
+            "description": "At a door that asks for a sign in, the identity that signed in is not on the list of callers (from version 0.15.0). The platform refuses the call before the door runs."
+          }
+        }
+      }
+    },
+    "/api/results": {
+      "post": {
+        "operationId": "ProvideResults",
+        "summary": "Send the measured results of one system.",
+        "description": "For the pipeline that measures a system. Publishes one event that carries the results file and answers with the id of its record, which is read under work item id 0. The hub attaches the file to the card of the system, with a comment that says it came through this door and what the sender calls itself. The next assessment of the card holds the file against the measures of the organization. A file on a card is part of what an approval is bound to, so an approval made before no longer covers the card. Every delivery has a label. A delivery that arrives twice is one record. The same file sent again under a new label is a new delivery, and it is attached once: the record of the later delivery says that the file was on the card already. The door writes nowhere itself.",
+        "security": [
+          {
+            "functionKey": []
+          },
+          {
+            "functionKey": [],
+            "signIn": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ResultsAsk"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Taken.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultsAsked"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "What is wrong with the request, or why the file is not a results file.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The Function key is missing or wrong: the host refuses the call before the door runs, with no body. Or, at a door that asks for a sign in, no identity signed in for the call (from version 0.15.0): the platform refuses it before the door runs, or the door itself does, with one line of text."
+          },
+          "403": {
+            "description": "At a door that asks for a sign in, the identity that signed in is not on the list of callers (from version 0.15.0). The platform refuses the call before the door runs."
+          }
+        }
+      }
+    },
+    "/api/index-standards": {
+      "post": {
+        "operationId": "IndexStandards",
+        "summary": "Run the standards indexer.",
+        "description": "Fetches every page of the manifest, cuts it into chunks and writes drafts. Without publish it is a dry run. With publish the published set becomes what the pages produce and a snapshot is saved.",
+        "security": [
+          {
+            "functionKey": []
+          },
+          {
+            "functionKey": [],
+            "signIn": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "publish",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "With true, the run publishes and saves a snapshot. Without it, it is a dry run."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The report of the run.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndexReport"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The Function key is missing or wrong: the host refuses the call before the door runs, with no body. Or, at a door that asks for a sign in, no identity signed in for the call (from version 0.15.0): the platform refuses it before the door runs, or the door itself does, with one line of text."
+          },
+          "403": {
+            "description": "At a door that asks for a sign in, the identity that signed in is not on the list of callers (from version 0.15.0). The platform refuses the call before the door runs."
+          },
+          "409": {
+            "description": "Why the run was refused.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "A setting is missing.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "functionKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-functions-key",
+        "description": "The Function key of the door."
+      },
+      "serviceHookHeader": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Gatehouse-Hook",
+        "description": "The shared value Azure DevOps sends with a service hook. The only inbound secret."
+      },
+      "signIn": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "A token of Microsoft Entra ID for the application of the doors, in the Authorization header, beside the Function key (from version 0.15.0). A door asks for it only where the organization turned the sign in on: the built-in authentication of the Function app then holds the token against the tenant, the application and a list of callers, before the door runs. A caller learns whether a door asks for it from the settings of the app in Azure Resource Manager (ops/door_sign_in.py). The prototype asks for it since 18 November 2026. The door of the service hook never asks for it."
+      }
+    },
+    "schemas": {
+      "Person": {
+        "type": "object",
+        "description": "A person as Azure DevOps names them: an id and a display name. Never an email. On a record that was asked for at a door (`requestedBy`), the name is the note the caller gave of itself, and the id is null or, at a door that asks for a sign in, who signed in (from version 0.15.0).",
+        "properties": {
+          "id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The identity's id in Azure DevOps. On what was asked for at a door that asks for a sign in: who signed in, as the word principal and twelve signs. The signs are the first twelve hexadecimal signs of the SHA-256 of the object id of the identity in small letters. The object id cannot be read back from them."
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The display name."
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "Finding": {
+        "type": "object",
+        "description": "One finding: one requirement held against one registration. The result, the evidence, the confidence and the explanation come from the model, the confidence after the rules of the code. The ids, the title and the citation come from the knowledge base, never from the model.",
+        "properties": {
+          "findingId": {
+            "type": "string",
+            "description": "A fingerprint of the run id and the requirement id."
+          },
+          "requirementId": {
+            "type": "string",
+            "description": "The id of the requirement in the knowledge base, with its version: directive-on-automated-decision-making/6-2-1/v1."
+          },
+          "instrument": {
+            "type": "string",
+            "description": "The policy instrument the requirement belongs to."
+          },
+          "title": {
+            "type": "string",
+            "description": "The requirement as a heading path."
+          },
+          "citation": {
+            "type": "string",
+            "description": "The address of the clause in the instrument."
+          },
+          "result": {
+            "type": "string",
+            "description": "One of the five results.",
+            "enum": [
+              "met",
+              "partially met",
+              "not met",
+              "not applicable",
+              "unable to determine"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "description": "The words the finding rests on, quoted: the words of the registration, or of a file of the card that was read when the finding was judged with files. Empty when there are none."
+          },
+          "confidence": {
+            "type": "string",
+            "description": "High needs a quote that is word for word in the registration, or in the text of a file of the card that was read. Each quoted passage must be the words of one of them: a passage put together from two documents is a quote of neither.",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "explanation": {
+            "type": "string",
+            "description": "The reason, in plain language."
+          },
+          "adjustedBecause": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why the code changed the confidence or the result the model gave, when it did."
+          },
+          "quotedFrom": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "Where the quotes of the finding come from, worked out by the hub and never by the model: \"the registration\", or a file of the card that was read as \"file <name> (SHA-256 <first twelve characters>)\". An empty list when the evidence is empty or no source holds a passage of it word for word. Null, or not there, on a finding that was judged without a file: every finding from before version 0.11.0, and every finding of a card with no file that was read."
+          },
+          "notWordForWord": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "The quoted passages of the evidence that are the words of no source: not of the registration, not of the text of a file of the card that was read, not of the requirement. Worked out by the hub and never by the model, at every confidence. A passage with the label of a field in front, with the other case for its first letter, or in typographic marks is still the words of its source and is not listed. An empty list when every quote is word for word. It changes no result and no confidence: it tells a reviewer which quote to hold against its source. Null on a scope finding and on a finding from before version 0.14.0."
+          }
+        },
+        "required": [
+          "findingId",
+          "requirementId",
+          "instrument",
+          "title",
+          "citation",
+          "result",
+          "evidence",
+          "confidence",
+          "explanation",
+          "adjustedBecause"
+        ],
+        "additionalProperties": false
+      },
+      "Usage": {
+        "type": "object",
+        "description": "Model usage over the run.",
+        "properties": {
+          "calls": {
+            "type": "integer"
+          },
+          "inputTokens": {
+            "type": "integer"
+          },
+          "outputTokens": {
+            "type": "integer"
+          },
+          "rateLimitWaits": {
+            "type": "integer"
+          },
+          "reasoningTokens": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "calls",
+          "inputTokens",
+          "outputTokens"
+        ],
+        "additionalProperties": false
+      },
+      "ScopeClause": {
+        "type": "object",
+        "description": "One scope clause asked on its own: a condition a system must meet, or an exclusion that leaves it out.",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The id of the clause in the knowledge base."
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "condition",
+              "exclusion"
+            ]
+          },
+          "answer": {
+            "type": "string",
+            "description": "The answer after the votes.",
+            "enum": [
+              "yes",
+              "no",
+              "unable to determine"
+            ]
+          },
+          "votes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no",
+                "unable to determine",
+                "no valid answer"
+              ]
+            },
+            "description": "What each asking answered, in order."
+          },
+          "evidence": {
+            "type": "string",
+            "description": "The words of the registration the answer rests on."
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "explanation": {
+            "type": "string",
+            "description": "The reason, in plain language."
+          },
+          "adjustedBecause": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why the code changed what the model said, when it did."
+          },
+          "title": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The clause as a heading path."
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "answer",
+          "votes",
+          "evidence",
+          "confidence",
+          "explanation"
+        ],
+        "additionalProperties": false
+      },
+      "ScopeDecision": {
+        "type": "object",
+        "description": "One scope decision: whether a group of instruments covers the system. Made before any requirement is judged.",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "instruments": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The instruments this decision is for."
+          },
+          "gateIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The scope clauses that decide."
+          },
+          "applies": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unable to determine"
+            ]
+          },
+          "decidedBy": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The clause that decided."
+          },
+          "evidence": {
+            "type": "string",
+            "description": "The words of the registration the decision rests on."
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "explanation": {
+            "type": "string",
+            "description": "The reason, in plain language."
+          },
+          "adjustedBecause": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why the code changed what the model said, when it did."
+          },
+          "votes": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "no",
+                "unable to determine",
+                "no valid answer"
+              ]
+            },
+            "description": "What each asking answered, when the decision was asked as a whole."
+          },
+          "clauses": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/ScopeClause"
+            },
+            "description": "The answer of each clause, when the clauses were asked one at a time."
+          },
+          "judged": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Whether the requirements were judged after this decision. An instrument is left unjudged only on a showing; an open scope is judged."
+          }
+        },
+        "required": [
+          "id",
+          "instruments",
+          "gateIds",
+          "applies",
+          "decidedBy",
+          "evidence",
+          "confidence",
+          "explanation",
+          "adjustedBecause"
+        ],
+        "additionalProperties": false
+      },
+      "ApprovalBinding": {
+        "type": "object",
+        "description": "What an approval of this run binds to: the registration as it was read, the files attached to the card, the evidence file, and the approval hash made from them.",
+        "properties": {
+          "registrationSha256": {
+            "type": "string"
+          },
+          "evidenceSha256": {
+            "type": "string"
+          },
+          "approvalHash": {
+            "type": "string"
+          },
+          "artefactsSha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The fingerprint of the files attached to the card as they were assessed. It is part of the approval hash. Null on a run from before files were collected."
+          }
+        },
+        "required": [
+          "registrationSha256",
+          "evidenceSha256",
+          "approvalHash"
+        ],
+        "additionalProperties": false
+      },
+      "Override": {
+        "type": "object",
+        "description": "One finding whose result a reviewer changed, as it stood when the system was approved. The reason stays on the Finding work item: this record keeps its fingerprint, never its text.",
+        "properties": {
+          "findingId": {
+            "type": "string"
+          },
+          "requirementId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "workItemId": {
+            "type": "integer",
+            "description": "The Finding work item."
+          },
+          "itemRevision": {
+            "type": "integer",
+            "description": "The revision of it the approval covers."
+          },
+          "from": {
+            "type": "string",
+            "description": "The result the assessment gave.",
+            "enum": [
+              "met",
+              "partially met",
+              "not met",
+              "not applicable",
+              "unable to determine"
+            ]
+          },
+          "to": {
+            "type": "string",
+            "description": "The result the reviewer gave.",
+            "enum": [
+              "met",
+              "partially met",
+              "not met",
+              "not applicable",
+              "unable to determine"
+            ]
+          },
+          "by": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "reasonSha256": {
+            "type": "string",
+            "description": "The fingerprint of the reason."
+          },
+          "byKind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The kind of identity that gave the result."
+          },
+          "reasonBy": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "findingId",
+          "requirementId",
+          "title",
+          "workItemId",
+          "itemRevision",
+          "from",
+          "to",
+          "by",
+          "at",
+          "reasonSha256"
+        ],
+        "additionalProperties": false
+      },
+      "ProvidedResults": {
+        "type": "object",
+        "description": "Only on the record of a delivery of results, which lives under work item id 0: one results file a system sent through the results door, and what the hub did with it. The hub attaches the file to the card of the system, where the next assessment finds it like a file a person attached. The record holds no number of the file.",
+        "properties": {
+          "workItemId": {
+            "type": "integer",
+            "description": "The work item of the system the results are for."
+          },
+          "label": {
+            "type": "string",
+            "description": "What the sender calls the delivery. The record is named by the system, the file and this label."
+          },
+          "name": {
+            "type": "string",
+            "description": "The name of the file on the card."
+          },
+          "sha256": {
+            "type": "string",
+            "description": "The SHA-256 of the content."
+          },
+          "bytes": {
+            "type": "integer",
+            "description": "The size of the file in bytes."
+          },
+          "attachmentId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The id of the attachment the hub made. Null when it made none."
+          },
+          "onCardAlready": {
+            "type": "boolean",
+            "description": "True when a file of that name was on the card before. The same content has the same name, so it is attached once."
+          },
+          "refused": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why nothing was attached. Null otherwise."
+          }
+        },
+        "required": [
+          "workItemId",
+          "label",
+          "name",
+          "sha256",
+          "bytes",
+          "attachmentId",
+          "onCardAlready",
+          "refused"
+        ],
+        "additionalProperties": false
+      },
+      "Decision": {
+        "type": "object",
+        "description": "The decision of a reviewer, read from the card itself.",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "approved",
+              "rejected"
+            ]
+          },
+          "by": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "eventId": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "integer",
+            "description": "The revision of the card at which the move was made."
+          },
+          "approvalHash": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The hash the approval is bound to."
+          },
+          "identityKind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The kind of identity that made the move."
+          },
+          "onCard": {
+            "type": "boolean",
+            "description": "Whether the approval is written on the card."
+          },
+          "overrides": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/Override"
+            },
+            "description": "The findings the approval covers with a reviewer's result."
+          }
+        },
+        "required": [
+          "kind",
+          "by",
+          "at",
+          "eventId",
+          "revision"
+        ],
+        "additionalProperties": false
+      },
+      "FindingItems": {
+        "type": "object",
+        "description": "The Finding work items of the run: one for each finding that needs a person.",
+        "properties": {
+          "onBoard": {
+            "type": "boolean",
+            "description": "False when the project has no Finding work item type."
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FindingItemRef"
+            }
+          },
+          "closed": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "The Finding work items of earlier assessments this one took the place of."
+          }
+        },
+        "required": [
+          "onBoard",
+          "items",
+          "closed"
+        ],
+        "additionalProperties": false
+      },
+      "Evaluation": {
+        "type": "object",
+        "description": "Set on a run that tested a prompt or a snapshot. Such a run never touches a card and is never approved.",
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "stopped": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why the run could not be judged. From version 0.17.0 also why a run did not end: its work message failed on its last delivery, the run is Failed, and the reason says in how many tries and what kind of error the last try met, never the text of the error."
+          },
+          "entry": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The register entry the run judged in place of a card. On a run that drafted a registration (from version 0.21.0): the source of the test set it drafted from, by the name of its file without the ending."
+          },
+          "files": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "The text files of the register entry that the judge was given, each as \"file <name> (SHA-256 <first twelve characters>)\". Null, or not there, when the entry has none or the prompt reads none."
+          },
+          "judge": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The judge the run was asked of, by the name the configuration of the hub gives it, when the request named one. Null, or not there, for a run of the judge the hub serves with. The deployment that judged is the model of the record either way."
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "ChangedItem": {
+        "type": "object",
+        "description": "One thing an assessment of the system would read differently.",
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "part": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "citation": {
+            "type": "string"
+          },
+          "before": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "after": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "what": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "part",
+          "name",
+          "title",
+          "citation",
+          "before",
+          "after",
+          "what"
+        ],
+        "additionalProperties": false
+      },
+      "InstrumentChange": {
+        "type": "object",
+        "description": "What changed in one instrument for one system.",
+        "properties": {
+          "document": {
+            "type": "string"
+          },
+          "added": {
+            "type": "integer"
+          },
+          "changed": {
+            "type": "integer"
+          },
+          "retired": {
+            "type": "integer"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChangedItem"
+            }
+          }
+        },
+        "required": [
+          "document",
+          "added",
+          "changed",
+          "retired",
+          "items"
+        ],
+        "additionalProperties": false
+      },
+      "SystemCheck": {
+        "type": "object",
+        "description": "One system as a check of the register found it.",
+        "properties": {
+          "workItemId": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "integer"
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "current",
+              "not affected",
+              "affected",
+              "registration changed",
+              "files changed",
+              "measures changed",
+              "attestation ended",
+              "no approval on record",
+              "not approved",
+              "cannot compare"
+            ]
+          },
+          "why": {
+            "type": "string"
+          },
+          "approvedRunId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "lastAssessedSnapshot": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "changes": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/InstrumentChange"
+            }
+          },
+          "flagged": {
+            "type": "boolean",
+            "description": "True when the check sent the system back to be assessed again."
+          }
+        },
+        "required": [
+          "workItemId",
+          "title",
+          "state",
+          "revision",
+          "outcome",
+          "why"
+        ],
+        "additionalProperties": false
+      },
+      "Reassessment": {
+        "type": "object",
+        "description": "Set on the record of a check of the register against a snapshot of the standards.",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "preview",
+              "flag"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "pinnedSnapshotId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "systems": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SystemCheck"
+            }
+          },
+          "stopped": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "watch": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Watch"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Set on the check the daily timer asks for: what the timer saw when it held the official pages against what is published."
+          }
+        },
+        "required": [
+          "mode",
+          "label",
+          "pinnedSnapshotId",
+          "systems"
+        ],
+        "additionalProperties": false
+      },
+      "Watch": {
+        "type": "object",
+        "description": "What the daily timer saw when it held the official pages against what is published. Names and counts, and no text of a page. The hub keeps what the request said and fetches no page itself.",
+        "properties": {
+          "asPublished": {
+            "type": "boolean",
+            "description": "True when the watch was done and every page gives what is published."
+          },
+          "predictedSnapshotId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The snapshot a publish would make now. Null when the watch was not done."
+          },
+          "chunks": {
+            "type": "integer",
+            "description": "How many chunks the pages give."
+          },
+          "documents": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/WatchedDocument"
+            },
+            "description": "Each document whose pages no longer give what is published. Empty when all do."
+          },
+          "notDone": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why the pages could not be held against what is published. Then nothing is taken as unchanged."
+          }
+        },
+        "required": [
+          "asPublished",
+          "predictedSnapshotId",
+          "chunks",
+          "documents"
+        ],
+        "additionalProperties": false
+      },
+      "WatchedDocument": {
+        "type": "object",
+        "description": "One document whose pages no longer give what is published, with how many requirements a publish would add, retire and change.",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "added": {
+            "type": "integer"
+          },
+          "retire": {
+            "type": "integer"
+          },
+          "changed": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "name",
+          "added",
+          "retire",
+          "changed"
+        ],
+        "additionalProperties": false
+      },
+      "DeletedRecord": {
+        "type": "object",
+        "description": "One run record of the system as the request read it. Nothing of what the record held.",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The id of the run record."
+          },
+          "state": {
+            "type": "string",
+            "description": "The state the record was in."
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The moment the record was last written. It is part of the fingerprint."
+          },
+          "evaluation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The label of an evaluation run. Null for an assessment of the card."
+          },
+          "decision": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "approved or rejected when a person decided on the run. Null when nobody did."
+          },
+          "deleted": {
+            "type": "boolean",
+            "description": "True when the record is gone."
+          }
+        },
+        "required": [
+          "id",
+          "state",
+          "createdAt",
+          "updatedAt"
+        ],
+        "additionalProperties": false
+      },
+      "Deletion": {
+        "type": "object",
+        "description": "Set on the record of a deletion of the run records of one system. The record is kept under work item id 0, so it stays when the records of the system go. It holds no content of the system: no title, no finding, no name of a file.",
+        "properties": {
+          "workItemId": {
+            "type": "integer",
+            "description": "The work item of the system whose run records the request names."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "preview",
+              "delete"
+            ],
+            "description": "A preview names the records and deletes nothing. A delete deletes the records a preview named."
+          },
+          "label": {
+            "type": "string"
+          },
+          "fingerprint": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^del-[0-9a-f]{16}$",
+            "description": "What the records were when the request read them: made of the work item id and, for each record, its id, its state and the moment it was last written. Null until the hub has read them."
+          },
+          "expected": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^del-[0-9a-f]{16}$",
+            "description": "For a delete: the fingerprint the request carried, from the preview a person read. The hub deletes only when it is the same as fingerprint."
+          },
+          "records": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DeletedRecord"
+            },
+            "description": "One entry for each run record of the system, in the order they were made."
+          },
+          "kept": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Where the evidence files are that stay. They are written once, and the hub does not delete them."
+          },
+          "stopped": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why nothing was deleted, or why the deletion ended before its list did."
+          }
+        },
+        "required": [
+          "workItemId",
+          "mode",
+          "label",
+          "fingerprint",
+          "expected",
+          "records",
+          "kept"
+        ],
+        "additionalProperties": false
+      },
+      "RunRecord": {
+        "type": "object",
+        "description": "One run as the hub stored it. An assessment of a system, an evaluation run, or a check of the register (work item id 0, with reassessment set).",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The run id: run- and 16 hexadecimal characters.",
+            "pattern": "^run-[0-9a-f]{16}$"
+          },
+          "workItemId": {
+            "type": "integer",
+            "description": "The AISystem work item. 0 for a check of the register, for a run of a register entry and for the record of a deletion."
+          },
+          "revision": {
+            "type": "integer",
+            "description": "The revision of the card that was assessed."
+          },
+          "phase": {
+            "type": "integer"
+          },
+          "promptVersion": {
+            "type": "string",
+            "description": "The prompt file the run was judged with. The record of a check of the register holds the word reassessment here, and the record of a deletion the word deletion: neither asks a model."
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "Preparing",
+              "Drafting",
+              "DecisionRequired",
+              "DraftPendingApproval",
+              "Approved",
+              "Published",
+              "Rejected",
+              "Superseded",
+              "Failed",
+              "Evaluated",
+              "Checked"
+            ]
+          },
+          "eventId": {
+            "type": "string"
+          },
+          "requestedBy": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The model deployment."
+          },
+          "snapshotId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The snapshot of the standards the run was judged against."
+          },
+          "findings": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/Finding"
+            }
+          },
+          "usage": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Usage"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "evidenceBlob": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Where the evidence file is."
+          },
+          "evaluation": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Evaluation"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scope": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/ScopeDecision"
+            }
+          },
+          "binding": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ApprovalBinding"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "decision": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Decision"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reassessment": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Reassessment"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "findingItems": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/FindingItems"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "artefacts": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/Artefact"
+            },
+            "description": "The files a person attached to the card, as the assessment found them. Null on a run from before files were collected, and on an evaluation run."
+          },
+          "measures": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Measures"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The measures of the organization as this assessment held them against the results files of the card. Null on a run from before measures were evaluated, and on an evaluation run."
+          },
+          "hubCommit": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{7,40}$",
+            "description": "The commit of the repository the hub was built from when it started the run. The image of the hub holds its own commit. Null on a run from before the hub wrote it, and when the hub does not run from an image."
+          },
+          "deletion": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Deletion"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "attestations": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/Attestation"
+            },
+            "description": "The attestations among the files of the card, in the order of the files: each with what it says, who attached it and when, and whether it counts. An empty list when the card holds none. Null on a run from before attestations were read, and on an evaluation run."
+          },
+          "provided": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProvidedResults"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "stopped": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why a run of a card stopped short of a reviewer's decision, in one sentence. In the state DecisionRequired the run waits for a person who must change the card: the input guardrail flagged a field, which is named and never repeated, or the card names an instrument the standards do not hold. In the state Superseded the run ended and nobody has it in front of them: the card was moved while it was assessed, the card was sent for an assessment again, a newer assessment took its place, or an approval of it did not count. From version 0.17.0 also in the state Failed, on a run of a card that did not end: its work message failed on its last delivery, so nothing tries it again. The sentence then says in how many tries and what kind of error the last try met: a call to the model that judges with its HTTP status, or the name of the kind of the error. It never holds the text of the error and nothing of the card. The card says the same in a comment of the hub, and a card that is moved to New and then to Drafting is assessed by a new run. Written in the same write as the state. Null on a run that went its whole way and on a run from before 0.9.0. An evaluation run, a check of the register and a deletion say why they stopped in their own part."
+          }
+        },
+        "required": [
+          "id",
+          "workItemId",
+          "revision",
+          "phase",
+          "promptVersion",
+          "state",
+          "eventId",
+          "requestedBy",
+          "createdAt",
+          "updatedAt"
+        ],
+        "additionalProperties": false
+      },
+      "FileText": {
+        "type": "object",
+        "description": "From version 0.16.0. The text of one file as the judge was given it.",
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "The file, named as in filesRead: \"file <name> (SHA-256 <first twelve characters>)\", with the hash of the bytes of the file."
+          },
+          "characters": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "How many characters the text has."
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "The SHA-256 of the text in UTF-8. Another reading of the same file can be held against it."
+          },
+          "text": {
+            "type": "string",
+            "description": "The text, whole. A file is read whole or not at all."
+          }
+        },
+        "required": [
+          "file",
+          "characters",
+          "sha256",
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "EvidenceFile": {
+        "type": "object",
+        "description": "The evidence file of a run: what the run read and what it wrote, in one JSON file, kept write once. Its hash is on the run record (binding.evidenceSha256) and in its name. A file from an earlier build may lack the newer parts, so only the parts every file has are required.",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "description": "The run the file belongs to."
+          },
+          "workItemId": {
+            "type": "integer"
+          },
+          "revision": {
+            "type": "integer",
+            "description": "The revision of the card that was read."
+          },
+          "promptVersion": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string",
+            "description": "The model deployment that judged."
+          },
+          "snapshotId": {
+            "type": "string"
+          },
+          "evaluation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The label of an evaluation run. Null on an assessment."
+          },
+          "entry": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The register entry an evaluation run judged in place of a card."
+          },
+          "registration": {
+            "type": "object",
+            "description": "The registration as the judge read it, from the fields of the card. The owner is a display name, never an email.",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "owner": {
+                "type": "string"
+              },
+              "intendedUse": {
+                "type": "string"
+              },
+              "riskTier": {
+                "type": "string"
+              },
+              "frameworks": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "string"
+              },
+              "revision": {
+                "type": "integer"
+              },
+              "workItemType": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "owner",
+              "intendedUse",
+              "riskTier",
+              "frameworks",
+              "description"
+            ]
+          },
+          "inputGuardrail": {
+            "type": "object",
+            "description": "What the input guardrail said about the registration before the model saw it.",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The guardrail: Prompt Shields of Azure AI Content Safety."
+              },
+              "apiVersion": {
+                "type": "string"
+              },
+              "attackDetected": {
+                "type": "boolean"
+              },
+              "flaggedFields": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "The fields of the card that were flagged."
+              },
+              "releasedWithTag": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "The tag on the card with which a person released a flagged registration."
+              },
+              "documents": {
+                "type": "integer",
+                "description": "How many texts were checked."
+              },
+              "calls": {
+                "type": "integer"
+              },
+              "inputSha256": {
+                "type": "string",
+                "description": "The fingerprint of what was checked."
+              }
+            },
+            "required": [
+              "name",
+              "attackDetected"
+            ]
+          },
+          "scope": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "description": "One scope decision with the clauses it was made from and what was read beside each.",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "instruments": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "applies": {
+                  "type": "string",
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unable to determine"
+                  ]
+                },
+                "judged": {
+                  "type": "boolean",
+                  "description": "Whether the requirements of these instruments were judged."
+                },
+                "clauses": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "description": "One scope clause as it was read.",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "version": {
+                        "type": "integer"
+                      },
+                      "role": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "The kind people gave the clause: gate or exclusion."
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "citation": {
+                        "type": "string"
+                      },
+                      "text": {
+                        "type": "string",
+                        "description": "The clause, word for word."
+                      },
+                      "attached": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ReadText"
+                        },
+                        "description": "The guidance that was read beside the clause."
+                      },
+                      "asked": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/components/schemas/ScopeClause"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "text"
+                    ]
+                  }
+                },
+                "definitions": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ReadText"
+                  },
+                  "description": "The definitions that were sent with the clauses."
+                }
+              },
+              "required": [
+                "id",
+                "instruments",
+                "applies"
+              ]
+            }
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Finding"
+            }
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "description": "One judged requirement as it was read.",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "integer"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "citation": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string",
+                  "description": "The requirement, word for word."
+                },
+                "attached": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ReadText"
+                  },
+                  "description": "The detail that was read with the requirement."
+                },
+                "definitions": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ReadText"
+                  },
+                  "description": "The definitions that were sent with it."
+                }
+              },
+              "required": [
+                "id",
+                "title",
+                "text"
+              ]
+            }
+          },
+          "usage": {
+            "$ref": "#/components/schemas/Usage"
+          },
+          "artefacts": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/Artefact"
+            },
+            "description": "The files a person attached to the card, as the assessment found them. Null on a run from before files were collected, and on an evaluation run."
+          },
+          "measures": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Measures"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The measures of the organization as this assessment held them against the results files of the card. Null on a run from before measures were evaluated, and on an evaluation run."
+          },
+          "attestations": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/Attestation"
+            },
+            "description": "The attestations among the files of the card, as the reviewer has them in front of them: each with what it says, who attached it and when, and whether it counts. Null on a run from before attestations were read, and on an evaluation run."
+          },
+          "filesRead": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "The files the judge was given as evidence, each as \"file <name> (SHA-256 <first twelve characters>)\": the files of the card that were read, or the files of the register entry of an evaluation run. A file of a card is a text file, or from version 0.16.0 a Word file (.docx) or a PDF file. The hash is of the bytes of the file. An empty list when none was read. Null, or not there, on a run of a prompt that reads no file."
+          },
+          "fileTexts": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/FileText"
+            },
+            "description": "From version 0.16.0. The text of each file the judge was given, word for word and in the order of filesRead: the text of a text file, and for a Word file or a PDF file the text the hub took out of it, which stands nowhere else. Null, or not there, on a run of a prompt that reads no file and on a file from an earlier build."
+          }
+        },
+        "required": [
+          "runId",
+          "workItemId",
+          "revision",
+          "promptVersion",
+          "model",
+          "snapshotId",
+          "registration",
+          "findings"
+        ]
+      },
+      "DraftEvidenceFile": {
+        "type": "object",
+        "description": "The evidence file of a run that drafted a registration (from version 0.21.0): what the model was asked with, what it answered, and what code found in the answer, in one JSON file, kept write once. Its name holds the id of the run and the start of the SHA-256 of its content. The source is a source of the test set of the intake, read from the files of the hub: no person gave it at a door, and the run is about no card of the board. The shape is closed: every part is named here, and firstAnswer and secondAsk are there only when the model was asked twice. The file of the kind of draft that was there from version 0.18.0 to 0.20.0, which held a card, is another shape, and the read door no longer answers one.",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "pattern": "^run-[0-9a-f]{16}$"
+          },
+          "gate": {
+            "type": "integer",
+            "description": "The gate the draft is for. 1, the first gate: the draft of the registration, which the owner approves before anything is assessed."
+          },
+          "kind": {
+            "type": "string",
+            "const": "registration",
+            "description": "What was drafted: a registration."
+          },
+          "evaluation": {
+            "type": "string",
+            "description": "The label of the run."
+          },
+          "promptVersion": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "object",
+            "description": "The SHA-256 of the prompt file, the reasoning effort it asks for, and the SHA-256 of each of the two messages as the model was given them.",
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "reasoningEffort": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "developerMessageSha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "userMessageSha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "sha256",
+              "reasoningEffort",
+              "developerMessageSha256",
+              "userMessageSha256"
+            ],
+            "additionalProperties": false
+          },
+          "schema": {
+            "type": "object",
+            "description": "The strict schema the answer was asked in: the name it is sent under and the SHA-256 of its file.",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "checklist": {
+            "type": "object",
+            "description": "The checklist of facts the hub held when it drafted: the version the file names for itself and the SHA-256 of the file. No model is sent the checklist. Code reads it.",
+            "properties": {
+              "version": {
+                "type": "integer"
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "version",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "model": {
+            "type": "string",
+            "description": "The deployment that drafted."
+          },
+          "judge": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The name the configuration of the hub gives that deployment, when the request named one."
+          },
+          "hubCommit": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The commit of main the image of the hub was built from."
+          },
+          "source": {
+            "type": "object",
+            "description": "The source as the hub read it from its files. name is the name of the file without its ending, which is what a request names, and file is the name with it. sha256 is of the bytes of the file. kind is text for a text file, word for a Word file and pdf for a PDF. text is the text the model was given and code held the draft against: the bytes of a text file, and for a Word file and a PDF the text the reader of the hub took out. textSha256 is the SHA-256 of that text. wrapped is true for the text of a PDF, whose lines end where the page ends them: a quote is then held inside one paragraph and not inside one line. The hub says it from the ending of the file, never from the draft.",
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+              },
+              "file": {
+                "type": "string"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "text",
+                  "word",
+                  "pdf"
+                ]
+              },
+              "wrapped": {
+                "type": "boolean"
+              },
+              "textSha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "file",
+              "sha256",
+              "kind",
+              "wrapped",
+              "textSha256",
+              "text"
+            ],
+            "additionalProperties": false
+          },
+          "inputGuardrail": {
+            "type": "object",
+            "description": "What Prompt Shields said of the text of the source before the model call. draftedAfterFlag is true when the source was flagged and the draft was asked for all the same: only an evaluation run of a source of the test set does that.",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The guardrail: Prompt Shields of Azure AI Content Safety."
+              },
+              "apiVersion": {
+                "type": "string"
+              },
+              "attackDetected": {
+                "type": "boolean"
+              },
+              "flaggedFields": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "What was flagged: source, or nothing."
+              },
+              "draftedAfterFlag": {
+                "type": "boolean"
+              },
+              "documents": {
+                "type": "integer",
+                "description": "How many texts were checked."
+              },
+              "calls": {
+                "type": "integer"
+              },
+              "inputSha256": {
+                "type": "string",
+                "description": "The fingerprint of what was checked."
+              }
+            },
+            "required": [
+              "name",
+              "apiVersion",
+              "attackDetected",
+              "flaggedFields",
+              "draftedAfterFlag",
+              "documents",
+              "calls",
+              "inputSha256"
+            ],
+            "additionalProperties": false
+          },
+          "answer": {
+            "type": "object",
+            "description": "The answer as the model wrote it, sign for sign, and its SHA-256. When the model was asked twice, the answer that stands: the first when the second was not taken. When the second was taken, the answer that stands is written by code and not by the model: the first answer, with the quotes of each field that had a refused quote taken from the same field of the second answer when that field has the same status and the same text. Every other word is the first answer's. The draft, the outcome, the count of stated fields, what the draft lacks for a card and the problems are those of this answer.",
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "sha256",
+              "text"
+            ],
+            "additionalProperties": false
+          },
+          "draft": {
+            "type": [
+              "object",
+              "array",
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ],
+            "description": "The same answer read as JSON: a draft registration in the schema of a draft when code found no schema problem. Null when the answer is not JSON."
+          },
+          "outcome": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "draft",
+              "no_ai_system",
+              "more_than_one_system",
+              null
+            ],
+            "description": "The outcome the draft gives. Null when the answer is not in the schema."
+          },
+          "stated": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "How many of the 22 fields the draft gives as stated. 0 when the answer is not in the schema."
+          },
+          "lacksForACard": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "What stands between the draft and a card, worked out by code, as the names of fields: the title, the intended use and the risk tier where the draft does not state them, and every fact that is a contradiction. outcome alone when the outcome is not a draft. Empty when a card can be made. Null when code found a problem in the answer or the answer is not in the schema: a card is made only from a draft code has nothing against."
+          },
+          "problems": {
+            "type": "array",
+            "description": "What code found in the answer. Empty when code has nothing against it. Whether a fact says what its quotes say is not decided here.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "enum": [
+                    "schema",
+                    "empty-quote",
+                    "quote-not-in-source",
+                    "quote-too-long",
+                    "quote-crosses-a-line",
+                    "quote-of-a-sentence-not-followed",
+                    "no-source",
+                    "empty-text",
+                    "not-stated-quotes",
+                    "not-stated-holds-text",
+                    "no-question",
+                    "title-not-in-quote",
+                    "contradiction-needs-two-quotes",
+                    "tier-not-a-level",
+                    "tier-not-in-quote",
+                    "two-levels-in-source",
+                    "draft-states-nothing",
+                    "not-a-draft-holds-facts",
+                    "no-reason",
+                    "reason-in-a-draft"
+                  ]
+                },
+                "where": {
+                  "type": "string",
+                  "description": "The field the problem is about, by the name code gives it, such as title, facts.stage or notFollowed[2], and outcome or outcomeReason for the draft as a whole. For a schema problem, the path of the part the schema refuses, and empty for an answer that is not JSON."
+                },
+                "sentence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "code",
+                "where",
+                "sentence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "usage": {
+            "$ref": "#/components/schemas/Usage"
+          },
+          "firstAnswer": {
+            "type": "object",
+            "description": "Present only when the model was asked twice: the first answer, sign for sign, its SHA-256, and what code found in it. Code refused at least one of its quotes, because the source does not hold it word for word.",
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "problems": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string",
+                      "enum": [
+                        "schema",
+                        "empty-quote",
+                        "quote-not-in-source",
+                        "quote-too-long",
+                        "quote-crosses-a-line",
+                        "quote-of-a-sentence-not-followed",
+                        "no-source",
+                        "empty-text",
+                        "not-stated-quotes",
+                        "not-stated-holds-text",
+                        "no-question",
+                        "title-not-in-quote",
+                        "contradiction-needs-two-quotes",
+                        "tier-not-a-level",
+                        "tier-not-in-quote",
+                        "two-levels-in-source",
+                        "draft-states-nothing",
+                        "not-a-draft-holds-facts",
+                        "no-reason",
+                        "reason-in-a-draft"
+                      ]
+                    },
+                    "where": {
+                      "type": "string",
+                      "description": "The field the problem is about, by the name code gives it, such as title, facts.stage or notFollowed[2], and outcome or outcomeReason for the draft as a whole. For a schema problem, the path of the part the schema refuses, and empty for an answer that is not JSON."
+                    },
+                    "sentence": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "where",
+                    "sentence"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "sha256",
+              "text",
+              "problems"
+            ],
+            "additionalProperties": false
+          },
+          "secondAsk": {
+            "type": "object",
+            "description": "Present only when the model was asked twice. When code refuses a quote of the first answer because the source does not hold it, and the prompt file holds a second ask, the hub asks the model once more, and never more than that. The second answer is taken when it is in the schema and names no key twice, and code takes from it only the quotes of the fields that had a refused quote, and only where the same field of the second answer has the same status and the same text as in the first and some quote. A refused sentence of notFollowed is taken from the same place of the second list, when both lists are as long. taken says whether the second answer was taken. why is one fixed sentence that code chose when it was not taken, and never words of the model, or null when it was taken. refused names the fields that had a refused quote, such as facts.stage or notFollowed[1]. Then the SHA-256 of the two messages of the second ask, and of the second answer, or null when there was no answer: the content filter blocked the ask, the model refused, or the answer was empty. answerText is the second answer as the model wrote it, sign for sign, or null when there was none. changedElsewhere is true when the second answer differed from the first outside the refused quotes, in the outcome, its reason, a status, a text, a quote of another field or a sentence not followed, which code ignored. It is null when the second answer is not in the schema. notMended names the refused fields that kept their first quotes because the same field of the second answer has another status, another text or no quote: their problem stays. It is empty when every refused field was mended and when the second answer was not taken. usage counts both calls.",
+            "properties": {
+              "taken": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "the content filter blocked the second ask",
+                  "the model refused the second ask",
+                  "the model gave no second answer",
+                  "the second answer is not in the schema",
+                  null
+                ]
+              },
+              "refused": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "developerMessageSha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "userMessageSha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "answerSha256": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "answerText": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "changedElsewhere": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "notMended": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "taken",
+              "why",
+              "refused",
+              "developerMessageSha256",
+              "userMessageSha256",
+              "answerSha256",
+              "answerText",
+              "changedElsewhere",
+              "notMended"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "runId",
+          "gate",
+          "kind",
+          "evaluation",
+          "promptVersion",
+          "prompt",
+          "schema",
+          "checklist",
+          "model",
+          "judge",
+          "hubCommit",
+          "source",
+          "inputGuardrail",
+          "answer",
+          "draft",
+          "outcome",
+          "stated",
+          "lacksForACard",
+          "problems",
+          "usage"
+        ],
+        "additionalProperties": false
+      },
+      "ChunkText": {
+        "type": "object",
+        "description": "One chunk as a publish would add it.",
+        "properties": {
+          "Id": {
+            "type": "string"
+          },
+          "Title": {
+            "type": "string"
+          },
+          "Body": {
+            "type": "string"
+          },
+          "Role": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "AttachTo": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "Id",
+          "Title",
+          "Body",
+          "Role",
+          "AttachTo"
+        ],
+        "additionalProperties": false
+      },
+      "DocumentReport": {
+        "type": "object",
+        "description": "What an index run found for one instrument. An instrument that the manifest lists as retired has no chunk, and RetireIds names every requirement of it that is still published.",
+        "properties": {
+          "Name": {
+            "type": "string"
+          },
+          "Skipped": {
+            "type": "boolean"
+          },
+          "Sections": {
+            "type": "integer"
+          },
+          "Chunks": {
+            "type": "integer"
+          },
+          "Written": {
+            "type": "integer"
+          },
+          "NewIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "RetireIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ChangedIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "Roles": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            }
+          },
+          "Unassigned": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "Orphans": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "NewTexts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChunkText"
+            }
+          },
+          "RetiredOn": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The day the manifest says the instrument was retired, as 2026-11-13. Null for an instrument of the list of documents."
+          },
+          "RetiredWhy": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why the instrument was retired, in the words of the manifest."
+          },
+          "ReplacedBy": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The instrument that took the place of a retired one, when the manifest names it."
+          }
+        },
+        "required": [
+          "Name",
+          "Skipped",
+          "Sections",
+          "Chunks",
+          "Written",
+          "NewIds",
+          "RetireIds",
+          "ChangedIds",
+          "Roles",
+          "Unassigned",
+          "Orphans",
+          "NewTexts",
+          "RetiredOn",
+          "RetiredWhy",
+          "ReplacedBy"
+        ],
+        "additionalProperties": false
+      },
+      "IndexReport": {
+        "type": "object",
+        "description": "The answer of an index run.",
+        "properties": {
+          "Documents": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DocumentReport"
+            }
+          },
+          "SnapshotId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The snapshot a publish saved."
+          },
+          "PredictedSnapshotId": {
+            "type": "string",
+            "description": "The id a publish of what the pages produce now will get."
+          },
+          "TotalChunks": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "Documents",
+          "SnapshotId",
+          "PredictedSnapshotId",
+          "TotalChunks"
+        ],
+        "additionalProperties": false
+      },
+      "EvaluationAsk": {
+        "type": "object",
+        "description": "Ask for an evaluation run: a card or a register entry judged on a prompt version and a snapshot the request names. Exactly one of workItemId and entry.",
+        "properties": {
+          "workItemId": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The AISystem work item."
+          },
+          "entry": {
+            "type": "string",
+            "description": "The name of a register entry that is not on the board.",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+          },
+          "promptVersion": {
+            "type": "string",
+            "description": "A prompt file under prompts/, without the .md.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+          },
+          "snapshotId": {
+            "type": "string",
+            "description": "A published snapshot of the standards.",
+            "pattern": "^snap-[0-9a-f]{16}$"
+          },
+          "label": {
+            "type": "string",
+            "description": "A label no earlier request used. The same label again is a replay of the same run.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._/:#-]{0,79}$"
+          },
+          "judge": {
+            "type": "string",
+            "description": "The judge the run is asked of, in place of the judge the hub serves with: a deployment the operator named in the configuration of the hub, by its name there. So a model is graded before it serves a card. A name the hub is not configured with ends the run with the reason. Left out: the judge the hub serves with.",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,31}$"
+          },
+          "requestedBy": {
+            "type": "string",
+            "description": "A note of who or what asks. It is shown as written and is not a proven identity.",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "promptVersion",
+          "snapshotId",
+          "label"
+        ],
+        "oneOf": [
+          {
+            "required": [
+              "workItemId"
+            ]
+          },
+          {
+            "required": [
+              "entry"
+            ]
+          }
+        ],
+        "additionalProperties": false
+      },
+      "DraftEvaluationAsk": {
+        "type": "object",
+        "description": "Ask for a draft registration of the intake as an evaluation run (from version 0.21.0): one source of the test set that ships with the hub, on a prompt version of the intake the request names. The request names the source and never carries its text. It names no work item, no register entry and no snapshot.",
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "The name of a source of the test set of the intake: the name of its file, without its ending (.txt, .docx or .pdf).",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+          },
+          "promptVersion": {
+            "type": "string",
+            "description": "A prompt file of the intake under prompts/, without the .md.",
+            "pattern": "^registration-draft-v[1-9][0-9]{0,43}$"
+          },
+          "label": {
+            "type": "string",
+            "description": "A label no earlier request used. The same label again is a replay of the same run.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._/:#-]{0,79}$"
+          },
+          "judge": {
+            "type": "string",
+            "description": "The deployment that drafts, in place of the one the hub serves with: a deployment the operator named in the configuration of the hub, by its name there. A name the hub is not configured with ends the run with the reason. The judge is not part of what makes a run: a second request with the same prompt version, label and source is the same run, also when it names another judge, and the run keeps the judge of the first. Give the run of another judge a label of its own.",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,31}$"
+          },
+          "requestedBy": {
+            "type": "string",
+            "description": "A note of who or what asks. It is shown as written and is not a proven identity.",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "source",
+          "promptVersion",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "ReassessmentAsk": {
+        "type": "object",
+        "description": "Ask the hub to hold the register against a snapshot of the standards.",
+        "properties": {
+          "snapshotId": {
+            "type": "string",
+            "description": "A published snapshot of the standards.",
+            "pattern": "^snap-[0-9a-f]{16}$"
+          },
+          "mode": {
+            "type": "string",
+            "description": "A preview writes nothing on a card. A flag sends each system that must be assessed again back to New.",
+            "enum": [
+              "preview",
+              "flag"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "description": "A label no earlier request used. The same label again is a replay of the same check.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._/:#-]{0,79}$"
+          },
+          "requestedBy": {
+            "type": "string",
+            "description": "A note of who or what asks. It is shown as written and is not a proven identity.",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "snapshotId",
+          "mode",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "EvaluationAsked": {
+        "type": "object",
+        "description": "The request was taken and its event is published. The run is read at the path in read once the hub has taken the event.",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "pattern": "^run-[0-9a-f]{16}$"
+          },
+          "workItemId": {
+            "type": "integer",
+            "description": "0 for a register entry."
+          },
+          "entry": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "judge": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The judge the run is asked of, when the request named one."
+          },
+          "promptVersion": {
+            "type": "string"
+          },
+          "snapshotId": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "read": {
+            "type": "string",
+            "description": "The path of the read door for this run."
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "runId",
+          "workItemId",
+          "entry",
+          "judge",
+          "promptVersion",
+          "snapshotId",
+          "label",
+          "read",
+          "note"
+        ],
+        "additionalProperties": false
+      },
+      "DraftEvaluationAsked": {
+        "type": "object",
+        "description": "The request for a draft registration was taken and its event is published (from version 0.21.0). The run is read at the path in read once the hub has taken the event, under work item id 0.",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "pattern": "^run-[0-9a-f]{16}$"
+          },
+          "source": {
+            "type": "string",
+            "description": "The source of the test set the run drafts from."
+          },
+          "judge": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The deployment that drafts, when the request named one."
+          },
+          "promptVersion": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "read": {
+            "type": "string",
+            "description": "The path of the read door for this run."
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "runId",
+          "source",
+          "judge",
+          "promptVersion",
+          "label",
+          "read",
+          "note"
+        ],
+        "additionalProperties": false
+      },
+      "ReassessmentAsked": {
+        "type": "object",
+        "description": "The request was taken and its event is published. The record is read at the path in read once the hub has taken the event.",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "pattern": "^run-[0-9a-f]{16}$"
+          },
+          "snapshotId": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "preview",
+              "flag"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "read": {
+            "type": "string",
+            "description": "The path of the read door for this record, under work item id 0."
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "runId",
+          "snapshotId",
+          "mode",
+          "label",
+          "read",
+          "note"
+        ],
+        "additionalProperties": false
+      },
+      "DeletionAsk": {
+        "type": "object",
+        "description": "Ask the hub to name the run records of one system, or to delete the ones a preview named.",
+        "properties": {
+          "workItemId": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The work item of the system."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "preview",
+              "delete"
+            ],
+            "description": "A preview names the records and deletes nothing. A delete deletes them, and only when they are still what the preview named."
+          },
+          "label": {
+            "type": "string",
+            "description": "A label no earlier request used. The same label again is a replay of the same request.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._/:#-]{0,79}$"
+          },
+          "expect": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^del-[0-9a-f]{16}$",
+            "description": "For a delete: the fingerprint the preview gave. A preview holds none."
+          },
+          "requestedBy": {
+            "type": "string",
+            "description": "A note of who or what asks. It is shown as written and is not a proven identity.",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "workItemId",
+          "mode",
+          "label"
+        ],
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "description": "A preview: no fingerprint.",
+            "properties": {
+              "mode": {
+                "const": "preview"
+              },
+              "expect": {
+                "type": "null"
+              }
+            }
+          },
+          {
+            "description": "A delete: the fingerprint of the preview it follows.",
+            "properties": {
+              "mode": {
+                "const": "delete"
+              },
+              "expect": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "expect"
+            ]
+          }
+        ]
+      },
+      "DeletionAsked": {
+        "type": "object",
+        "description": "The request was taken and its event is published. The record is read at the path in read once the hub has taken the event, in turn behind the assessments of the same work item.",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "pattern": "^run-[0-9a-f]{16}$"
+          },
+          "workItemId": {
+            "type": "integer"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "preview",
+              "delete"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "read": {
+            "type": "string",
+            "description": "The path of the read door for this record, under work item id 0."
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "runId",
+          "workItemId",
+          "mode",
+          "label",
+          "read",
+          "note"
+        ],
+        "additionalProperties": false
+      },
+      "FindingItemRef": {
+        "type": "object",
+        "description": "Which work item holds which finding.",
+        "properties": {
+          "findingId": {
+            "type": "string"
+          },
+          "workItemId": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "findingId",
+          "workItemId"
+        ],
+        "additionalProperties": false
+      },
+      "ReadText": {
+        "type": "object",
+        "description": "One text of the standards as it was read: a chunk of the knowledge base at the version of the snapshot.",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The id of the chunk."
+          },
+          "version": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string",
+            "description": "The heading path."
+          },
+          "citation": {
+            "type": "string",
+            "description": "The address of the text in the instrument."
+          },
+          "text": {
+            "type": "string",
+            "description": "The text, word for word."
+          }
+        },
+        "required": [
+          "id",
+          "version",
+          "title",
+          "citation",
+          "text"
+        ]
+      },
+      "Artefact": {
+        "type": "object",
+        "description": "One file a person attached to the card of the system, as the assessment found it. The hub keeps a copy of the file in its evidence store, under the hash of its content, and says who attached it and when, from the history of the card.",
+        "properties": {
+          "attachmentId": {
+            "type": "string",
+            "description": "The id of the attachment in Azure DevOps. Empty when the card gave no address for the file."
+          },
+          "name": {
+            "type": "string",
+            "description": "The name of the file."
+          },
+          "size": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "The size in bytes: of the bytes the hub read, or what the card said for a file the hub holds no copy of."
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The SHA-256 of the content. Null for a file the hub holds no copy of."
+          },
+          "copy": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Where the hub keeps its copy. Null for a file it holds no copy of."
+          },
+          "attachedBy": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Who attached the file. Null when the history of the card does not show it."
+          },
+          "attachedByKind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The kind of identity that attached the file."
+          },
+          "attachedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "attachedAtRevision": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "The revision of the card at which the file was attached."
+          },
+          "comment": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "What the person wrote beside the file on the card."
+          },
+          "notCollected": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Null for a file the hub holds a copy of. Otherwise why there is none."
+          },
+          "read": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Whether the judge was given the text of the file as evidence. Null, or not there, on a run whose prompt reads no file."
+          },
+          "notRead": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Why the judge was not given the text of the file, when read is false: it is not of a kind that is read, it is a results file or an attestation, it is not text in UTF-8, it is empty, or it is past a limit. From version 0.16.0 a Word file (.docx) and a PDF file are of a kind that is read, and the reason can also be that the text cannot be taken out of the file whole: it is protected, it is damaged, it holds text a person who opens it does not see, or it holds no text, as a scan."
+          }
+        },
+        "required": [
+          "attachmentId",
+          "name",
+          "size",
+          "sha256",
+          "copy",
+          "attachedBy",
+          "attachedByKind",
+          "attachedAt",
+          "attachedAtRevision",
+          "comment",
+          "notCollected"
+        ],
+        "additionalProperties": false
+      },
+      "Attestation": {
+        "type": "object",
+        "description": "One attestation among the files of the card: a file whose name ends with .attestation.json, in which a person gives their word about one requirement. The file says which system, which requirement, what is attested and until when. Who attests, when, and at which revision of the card come from the history of the card: it is the person who attached the file, never a name the file gives. The hub reads its own copy of the file and says whether the attestation counts. An attestation changes no result, and no model reads it.",
+        "properties": {
+          "attachmentId": {
+            "type": "string",
+            "description": "The id of the attachment, as in the list of the files."
+          },
+          "name": {
+            "type": "string",
+            "description": "The name of the file."
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The SHA-256 of the content. Null for a file the hub holds no copy of."
+          },
+          "requirement": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The id of the requirement the file names, with the version at its end. Null when the file was not read."
+          },
+          "statement": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "What the person attests to, in one line. Null when the file was not read."
+          },
+          "validUntil": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date",
+            "description": "The last day the statement holds, as the file says. Null when the file was not read."
+          },
+          "by": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Who attests: the person who attached the file. Null when the history of the card does not show it."
+          },
+          "byKind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The kind of identity that attached the file."
+          },
+          "at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time",
+            "description": "When the file was attached."
+          },
+          "atRevision": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "The revision of the card at which the file was attached. The attestation is about the registration as it stood at that revision."
+          },
+          "findingId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The finding of this run for the requirement. Null when the run judged no requirement with that id."
+          },
+          "notCounted": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Null for an attestation that counts. Otherwise why it does not: the hub holds no copy, the file is not the shape of an attestation, the card names nobody for it or names Gatehouse's own identity, the file names another system, the requirement was not judged or is worded otherwise now, its last day is too far away or has passed, or the registration was changed after the file was attached."
+          }
+        },
+        "required": [
+          "attachmentId",
+          "name",
+          "sha256",
+          "requirement",
+          "statement",
+          "validUntil",
+          "by",
+          "byKind",
+          "at",
+          "atRevision",
+          "findingId",
+          "notCounted"
+        ],
+        "additionalProperties": false
+      },
+      "MeasuredValue": {
+        "type": "object",
+        "description": "One value a results file reports.",
+        "properties": {
+          "measure": {
+            "type": "string",
+            "description": "The id of the measure."
+          },
+          "value": {
+            "type": "number"
+          },
+          "sample": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "The size of the sample, when the file gives one."
+          }
+        },
+        "required": [
+          "measure",
+          "value",
+          "sample"
+        ],
+        "additionalProperties": false
+      },
+      "MeasuresFile": {
+        "type": "object",
+        "description": "A results file: what the owner of a system, or its pipeline, measured. It says the day the numbers were measured, what produced them, and one value for each measure it reports. It is the file a person attaches to the card of a system with a name that ends with .measures.json, and the file a pipeline sends through the results door. The shape is closed: a part that is not named here is a reason not to read the file.",
+        "properties": {
+          "measuredOn": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+            "description": "The day the numbers were measured, as 2026-11-10. It must be a day of the calendar."
+          },
+          "producedBy": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "description": "What produced the numbers, in one line: not blank, and with no line break or other control character."
+          },
+          "results": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "object",
+              "properties": {
+                "measure": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                  "maxLength": 60,
+                  "description": "The id of a measure of the organization: lower case letters and digits, joined by single hyphens."
+                },
+                "value": {
+                  "type": "number",
+                  "description": "The measured value: at most 6 decimals, and not past a billion either way."
+                },
+                "sample": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "The size of the sample, when there is one: a whole number from 0 to a trillion. Leave the part out when there is none: null is not a size."
+                }
+              },
+              "required": [
+                "measure",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            "description": "One value for each measure the file reports, from 1 to 200 of them. A measure is named once."
+          }
+        },
+        "required": [
+          "measuredOn",
+          "producedBy",
+          "results"
+        ],
+        "additionalProperties": false
+      },
+      "ResultsFile": {
+        "type": "object",
+        "description": "One results file among the files of the card: a file whose name ends with .measures.json, in which the owner of the system says what was measured. It is read from the copy the hub keeps. When it was read, the record says what it holds. When it was not, the record says why.",
+        "properties": {
+          "attachmentId": {
+            "type": "string",
+            "description": "The id of the attachment, as in the list of the files."
+          },
+          "name": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The SHA-256 of the content. Null for a file the hub holds no copy of."
+          },
+          "measuredOn": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date",
+            "description": "The day the file says the numbers were measured. Null when the file was not read."
+          },
+          "producedBy": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "What the file says produced the numbers. Null when the file was not read."
+          },
+          "results": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/MeasuredValue"
+            },
+            "description": "Each value the file reports. Null when the file was not read."
+          },
+          "unknown": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "The measures the file reports that the organization has not defined. Null when there is none."
+          },
+          "notRead": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Null for a file that was read. Otherwise why it was not."
+          }
+        },
+        "required": [
+          "attachmentId",
+          "name",
+          "sha256",
+          "measuredOn",
+          "producedBy",
+          "results",
+          "unknown",
+          "notRead"
+        ],
+        "additionalProperties": false
+      },
+      "ResultsAsk": {
+        "type": "object",
+        "description": "One results file for one system, sent by the pipeline that measured it.",
+        "properties": {
+          "workItemId": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The work item of the system."
+          },
+          "label": {
+            "type": "string",
+            "description": "What the sender calls this delivery, as the run of the pipeline that sends it. A label already used for the same file is a replay of the same delivery. The same file under a new label is a new delivery, with a record of its own.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._/:#-]{0,79}$"
+          },
+          "results": {
+            "$ref": "#/components/schemas/MeasuresFile"
+          },
+          "requestedBy": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "maxLength": 120,
+            "description": "A note of who or what sends the file. It is not a proven identity: the door takes a key."
+          }
+        },
+        "required": [
+          "workItemId",
+          "label",
+          "results"
+        ],
+        "additionalProperties": false
+      },
+      "ResultsAsked": {
+        "type": "object",
+        "description": "The file was taken and its event is published. The record is read at the path in read once the hub has taken the event, in turn behind the assessments of the same work item.",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "pattern": "^run-[0-9a-f]{16}$"
+          },
+          "workItemId": {
+            "type": "integer"
+          },
+          "label": {
+            "type": "string",
+            "description": "The label of the delivery, as it was sent."
+          },
+          "name": {
+            "type": "string",
+            "description": "The name the file gets on the card: door-, the day the numbers were measured, the first twelve signs of the hash, and .measures.json."
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "The SHA-256 of the file as it was sent, in UTF-8."
+          },
+          "read": {
+            "type": "string",
+            "description": "The path of the read door for this record, under work item id 0."
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "runId",
+          "workItemId",
+          "label",
+          "name",
+          "sha256",
+          "read",
+          "note"
+        ],
+        "additionalProperties": false
+      },
+      "MeasureOutcome": {
+        "type": "object",
+        "description": "What the evaluation says of one measure of the organization for this system. The hub works it out in code from the results files on the card: no model takes part. The measure is written here as it was when the run evaluated it, so the record stands on its own when the measure changes later.",
+        "properties": {
+          "findingId": {
+            "type": "string",
+            "description": "The id this outcome has as a finding. A measure that is not met or cannot be determined becomes a Finding work item under it."
+          },
+          "measureId": {
+            "type": "string",
+            "description": "The id of the measure: the name of its file under measures/."
+          },
+          "definitionSha256": {
+            "type": "string",
+            "description": "The fingerprint of the measure as it was defined when the run evaluated it."
+          },
+          "title": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "data",
+              "model",
+              "output"
+            ],
+            "description": "What it is a measure of."
+          },
+          "criterion": {
+            "type": "string",
+            "description": "What it is about, in the organization's word: completeness, accuracy, fairness and so on."
+          },
+          "unit": {
+            "type": "string"
+          },
+          "atLeast": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "The threshold when the value must reach it. A measure has this or atMost."
+          },
+          "atMost": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "The threshold when the value must not pass it."
+          },
+          "maxAgeDays": {
+            "type": "integer",
+            "description": "How many days old a result may be and still count."
+          },
+          "maxChange": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "How far a result may move from the baseline, when the measure says so."
+          },
+          "supports": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The requirement of the standards this measure supports, by its name without the version."
+          },
+          "result": {
+            "type": "string",
+            "enum": [
+              "met",
+              "not met",
+              "unable to determine",
+              "not applicable"
+            ],
+            "description": "Not applicable: the measure is not for this system. Unable to determine: no result was provided, or the newest one is too old."
+          },
+          "why": {
+            "type": "string",
+            "description": "The result in a sentence, with the numbers."
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "The value the result rests on. Null when no result was found."
+          },
+          "sample": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "measuredOn": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date",
+            "description": "The day the value was measured, as the results file says."
+          },
+          "producedBy": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "What produced the numbers, as the results file says."
+          },
+          "fileName": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The results file the value came from."
+          },
+          "fileSha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The SHA-256 of that file."
+          },
+          "providedBy": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Person"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Who attached that file to the card."
+          },
+          "providedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "baseline": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "The value the measure had in the newest assessment of the system that a person approved. Null when no approved assessment before holds a value for the measure, and when this run found no result that counts."
+          },
+          "baselineRunId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The run that holds the baseline."
+          },
+          "change": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "How far the value moved from the baseline: the value less the baseline."
+          }
+        },
+        "required": [
+          "findingId",
+          "measureId",
+          "definitionSha256",
+          "title",
+          "kind",
+          "criterion",
+          "unit",
+          "atLeast",
+          "atMost",
+          "maxAgeDays",
+          "maxChange",
+          "supports",
+          "result",
+          "why",
+          "value",
+          "sample",
+          "measuredOn",
+          "producedBy",
+          "fileName",
+          "fileSha256",
+          "providedBy",
+          "providedAt"
+        ],
+        "additionalProperties": false
+      },
+      "Measures": {
+        "type": "object",
+        "description": "The measures of the organization as one assessment held them against the results on the card of the system.",
+        "properties": {
+          "catalogId": {
+            "type": "string",
+            "pattern": "^measures-[0-9a-f]{16}$",
+            "description": "The fingerprint of the measures the hub held when it evaluated. A changed threshold is another catalog."
+          },
+          "outcomes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MeasureOutcome"
+            },
+            "description": "One entry for each measure of the catalog, also for a measure that is not for this system."
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ResultsFile"
+            },
+            "description": "One entry for each results file among the files of the card."
+          },
+          "unreadable": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "The files under measures/ that are not a measure, each with the reason. Null when there is none."
+          }
+        },
+        "required": [
+          "catalogId",
+          "outcomes",
+          "files",
+          "unreadable"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

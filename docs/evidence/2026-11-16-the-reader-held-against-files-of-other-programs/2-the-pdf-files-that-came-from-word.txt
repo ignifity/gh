@@ -1,0 +1,44 @@
+The 39 PDF files of the collection that came from Microsoft Word, and what the reader of the hub did with each, before and after the mend of 16 November 2026.
+The collection: the test files of pdf.js, folder test/pdfs, at commit bb1539a2c9b5b76d070284cca9091717133d8bf1: 1,098 files, each kept because it once showed a fault of a program that reads PDF. No file of it is kept in this repository.
+From Word means: the file names Microsoft Word, the print to PDF of Windows, or the add-in of Acrobat for Word as the program that made it. Some were changed by another program afterwards, and the file does not say so.
+A line: the name | the program that made it, as pdfinfo reads it | the reader before the mend | the reader after it | the words by pdftotext and by the reader | why it was not read.
+
+annotation-border-styles.pdf | Microsoft® Word 2013 | read | read | pdftotext 5, reader 5 | 
+annotation-caret-ink.pdf | Microsoft® Word 2013 | not read | not read |  | It cannot be read as a PDF file: it is damaged or not as the format says. Print it to a new PDF, then attach that.
+annotation-fileattachment.pdf | Microsoft® Word 2013 | read | read | pdftotext 1, reader 1 | 
+annotation-freetext.pdf | Microsoft® Word 2013 | not read | not read |  | It has text that was put on top of a page, as a note or a stamp, and Gatehouse does not read that. Print it to a new PDF, then attach that.
+annotation-highlight.pdf | Microsoft® Word 2013 | read | read | pdftotext 6, reader 6 | 
+annotation-line.pdf | Microsoft® Word 2013 | read | read | pdftotext 1, reader 1 | 
+annotation-link-text-popup.pdf | Microsoft® Word 2013 | not read | not read |  | It cannot be read as a PDF file: it is damaged or not as the format says. Print it to a new PDF, then attach that.
+annotation-polyline-polygon-without-appearance.pdf | Microsoft® Word 2013 | read | read | pdftotext 2, reader 2 | 
+annotation-polyline-polygon.pdf | Microsoft® Word 2013 | not read | not read |  | It cannot be read as a PDF file: it is damaged or not as the format says. Print it to a new PDF, then attach that.
+annotation-square-circle.pdf | Microsoft® Word 2013 | not read | not read |  | It cannot be read as a PDF file: it is damaged or not as the format says. Print it to a new PDF, then attach that.
+annotation-squiggly.pdf | Microsoft® Word 2013 | read | read | pdftotext 6, reader 6 | 
+annotation-stamp.pdf | Microsoft® Word 2013 | not read | not read |  | It has text that was put on top of a page, as a note or a stamp, and Gatehouse does not read that. Print it to a new PDF, then attach that.
+annotation-strikeout.pdf | Microsoft® Word 2013 | read | read | pdftotext 6, reader 6 | 
+annotation-underline.pdf | Microsoft® Word 2013 | read | read | pdftotext 6, reader 6 | 
+bug1708040.pdf | Acrobat PDFMaker 24 for Word / Adobe PDF Library 24.3.86 | read | read | pdftotext 6, reader 6 | 
+bug1937438_from_word.pdf | Microsoft® Word for Microsoft 365 | read | read | pdftotext 17, reader 17 | 
+bug2004951.pdf | Microsoft® Word for Microsoft 365 | read | read | pdftotext 7, reader 6, missing 2, extra 1 | 
+bug2013793.pdf | Microsoft® Word for Microsoft 365 | read | read | pdftotext 152, reader 152 | 
+bug2014080.pdf | Microsoft® Word for Microsoft 365 | read | read | pdftotext 33, reader 33 | 
+bug793632.pdf | Acrobat PDFMaker 9.0 for Word / Adobe PDF Library 9.0 | read | read | pdftotext 24, reader 24 | 
+issue11656.pdf | Microsoft® Word for Office 365 | read | read | pdftotext 27, reader 26, missing 25, extra 24 | 
+issue12706.pdf | Acrobat PDFMaker 8.1 for Word / Acrobat Distiller 8.1.0 (Windows) | not read | not read |  | It has layers that can be switched off, so what a person sees can differ from what the file holds. Print it to a new PDF, then attach that.
+issue14046.pdf | Microsoft® Word 2016 | read | read | pdftotext 2, reader 2, missing 2, extra 2 | 
+issue14165.pdf | Microsoft® Word 2016 | no text in the body | no text in the body | pdftotext 0, reader 0 | 
+issue14627.pdf | Microsoft® Word for Microsoft 365 | read | read | pdftotext 21, reader 21 | 
+issue15367.pdf | Microsoft® Word for Microsoft 365 | read | read | pdftotext 6, reader 6 | 
+issue15372.pdf | Microsoft® Word for Microsoft 365 | not read | not read |  | It has layers that can be switched off, so what a person sees can differ from what the file holds. Print it to a new PDF, then attach that.
+issue17069.pdf | Acrobat PDFMaker 22 for Word / Adobe PDF Library 22.3.86 | not read | not read |  | It is protected, with a password or with limits on what may be done with it. Gatehouse reads no protected PDF.
+issue17147.pdf | Microsoft® Word 2019 | not read | not read |  | It cannot be read as a PDF file: it is damaged or not as the format says. Print it to a new PDF, then attach that.
+issue18694.pdf | Microsoft® Word für Microsoft 365 | not read | not read |  | It has layers that can be switched off, so what a person sees can differ from what the file holds. Print it to a new PDF, then attach that.
+issue19120.pdf | Microsoft: Print To PDF | not read | read |  | 
+issue6782.pdf | Microsoft Office Word / Aspose.Words for .NET 15.9.0.0 | not read | not read |  | It cannot be read as a PDF file: it is damaged or not as the format says. Print it to a new PDF, then attach that.
+page_with_number.pdf | Acrobat PDFMaker 25 for Word / Adobe PDF Library 25.1.5 | read | read | pdftotext 17, reader 17 | 
+page_with_number_and_link.pdf | Acrobat PDFMaker 25 for Word / Adobe PDF Library 25.1.5 | read | read | pdftotext 21, reader 21 | 
+paragraph_and_link.pdf | Acrobat PDFMaker 25 for Word / Adobe PDF Library 25.1.108 | read | read | pdftotext 14, reader 14 | 
+pr20043.pdf | Microsoft® Word 2016 / Microsoft® Word 2016; modified using iText® Core 9.2.0 (AGPL version) ©2000-2025 Apryse Group NV | read | read | pdftotext 11, reader 11 | 
+smaskdim.pdf | Microsoft® Word 2010 | read | read | pdftotext 4, reader 4 | 
+two_pages.pdf | Acrobat PDFMaker 25 for Word / Adobe PDF Library 25.1.231 | no text in the body | no text in the body | pdftotext 0, reader 0 | 
+two_paragraphs.pdf | Acrobat PDFMaker 25 for Word / Adobe PDF Library 25.1.108 | read | read | pdftotext 6, reader 6 | 

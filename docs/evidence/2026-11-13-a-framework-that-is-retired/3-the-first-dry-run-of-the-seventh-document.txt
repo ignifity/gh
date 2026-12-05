@@ -1,0 +1,58 @@
+The Digital Standards are added to the manifest, with no role file yet. Workflow run 43438405033, 13 November 2026, 08:58 to 09:06 Ottawa, red as expected.
+Lines of the log of the script ops/run_indexer.py, without the time of the runner. The text of the page is left out of this file. The page is public, at the address the manifest gave for the document.
+
+{
+  "action": "dry-run",
+  "reason": "The first dry run of the Digital Standards, the seventh document of the manifest. It was added to show on the prototype how a framework is retired (essential outcome 4A), on Qussai's yes of 13 November. The run reads the page for the first time and lists every chunk it gives, each with its text, so that each gets a role. It is expected to end red: the document has no role file yet, and a document without reviewed roles cannot be published. Nothing is published, and the hub stays on its pinned snapshot. What the session expects is in docs/decisions.md, written before the result."
+}
+dry run:
+  PredictedSnapshotId snap-922936de4fbbc8b6 | SnapshotId None | total 394
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 14, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | skipped False | chunks 13 | written 13 | new 13 | retire 0 | changed 0 | without a role 13
+TEXTS-BEGIN: what a publish would add, 13 chunk(s)
+TEXT digital-standards/digital-standards/v1
+  title: Digital Standards
+  role: none
+TEXT digital-standards/digital-standards-design-with-users/v1
+  title: Digital Standards > Design with users
+  role: none
+TEXT digital-standards/digital-standards-iterate-and-improve-frequently/v1
+  title: Digital Standards > Iterate and improve frequently
+  role: none
+TEXT digital-standards/digital-standards-work-in-the-open-by-default/v1
+  title: Digital Standards > Work in the open by default
+  role: none
+TEXT digital-standards/digital-standards-use-open-standards-and-solutions/v1
+  title: Digital Standards > Use open standards and solutions
+  role: none
+TEXT digital-standards/digital-standards-address-security-and-privacy-risks/v1
+  title: Digital Standards > Address security and privacy risks
+  role: none
+TEXT digital-standards/digital-standards-build-in-accessibility-from-the-start/v1
+  title: Digital Standards > Build in accessibility from the start
+  role: none
+TEXT digital-standards/digital-standards-empower-staff-to-deliver-better-services/v1
+  title: Digital Standards > Empower staff to deliver better services
+  role: none
+TEXT digital-standards/digital-standards-be-good-data-stewards/v1
+  title: Digital Standards > Be good data stewards
+  role: none
+TEXT digital-standards/digital-standards-design-ethical-services/v1
+  title: Digital Standards > Design ethical services
+  role: none
+TEXT digital-standards/digital-standards-collaborate-widely/v1
+  title: Digital Standards > Collaborate widely
+  role: none
+TEXT digital-standards/digital-standards-posters-to-share/v1
+  title: Digital Standards > Posters to share
+  role: none
+TEXT digital-standards/digital-standards-help-us-improve/v1
+  title: Digital Standards > Help us improve
+  role: none
+TEXTS-END
+STOP: a role file must name every chunk; without a role: Digital Standards: digital-standards, digital-standards-design-with-users, digital-standards-iterate-and-improve-frequently, digital-standards-work-in-the-open-by-default, digital-standards-use-open-standards-and-solutions, digital-standards-address-security-and-privacy-risks, digital-standards-build-in-accessibility-from-the-start, digital-standards-empower-staff-to-deliver-better-services, digital-standards-be-good-data-stewards, digital-standards-design-ethical-services

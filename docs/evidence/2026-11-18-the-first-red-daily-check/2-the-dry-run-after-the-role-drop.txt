@@ -1,0 +1,21 @@
+What the dry run of the indexer printed (workflow run 44383932528, 18 November 2026, 14:47 to 15:00 Ottawa; pull request 357): the pages held against what is published, after the new line got the role drop.
+Expected, as docs/decisions.md says in the entry of that pull request: nothing to add, change or retire in any document, the Digital Standards retired with nothing of them published, and the snapshot of the live pin, snap-0dc5fea249299ab9.
+The run waited for the two deploys of that hour, so it ran on the code and the role file just deployed. The lines of the step that runs the indexer, from the request to the end of the texts a publish would add. The report in JSON that follows them in the log says the same and is left out.
+
+{
+  "action": "dry-run",
+  "expect": "snap-0dc5fea249299ab9",
+  "reason": "The daily watch of 18 November was red: the index page of AI ethics has a new one line teaser, Guide on De-Identification, and the indexer stops on a chunk without a role. Its role is drop, as the four teasers beside it: a teaser is a link, and the guide it links is not one of the pages the manifest indexes. Expected: nothing to add, change or retire in any document, the Digital Standards retired with nothing of them published, and the snapshot of the live pin, since a dropped chunk is not indexed. A page that changed again would make the run red for that reason, and the run says which document. Nothing is published. What the session expects is in docs/decisions.md, written before the result."
+}
+SIGN IN: the door asks for none. A call carries its key.
+dry run:
+  PredictedSnapshotId snap-0dc5fea249299ab9 | SnapshotId None | total 381
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped False | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 15, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | RETIRED on 2026-11-13 | nothing of it is published | why: It was added on this day to show on the prototype how a framework is retired (outcome 4A), on the owner's yes, and it is taken out now that the proof is made. One card named it and was assessed against it and approved. Its requirements stay in the snapshot they were published in.
+TEXTS-BEGIN: what a publish would add, 0 chunk(s)
+TEXTS-END

@@ -1,0 +1,10 @@
+What the read printed (workflow run 44390514739, 18 November 2026, 15:23 Ottawa; pull request 360): the read with nobody on the list of callers of the doors.
+Expected, as docs/decisions.md says in the entry of that pull request: 401 without a key, 401 with the key and without a token, 403 with the key and the token of the pipeline, and nothing read.
+The lines of the step "Read what ops/read.json asks for", from the reason of the request to the last line. The step before it asked Azure for the keys of the two read doors and got them, or these lines would not be there.
+
+Reason: A read that the door must refuse (infra/deploy.md, step 19, part B; docs/data-control-design.md, decision 19). On 18 November 2026 the operator turned the sign in at the doors on with nobody on the list. The pipeline is then a caller that is not on the list, with a real token of the tenant. The read asks the door three ways: without a key, with the key and without a token, and with the key and the token of the pipeline. Expected: 401, 401 and 403. Only 401 without a token and 403 with one show that the door took the token and refused its caller. Nothing is read. The job is red when the door answers one of the three calls another way, or asks for no sign in. What the session expects is in docs/decisions.md, in the entry of this pull request, written before the run.
+SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+DOOR: a call without a key is refused (401).
+DOOR: a call with the key and without a sign in is refused (401).
+DOOR: a call with the key and the token of this caller is refused (403), and the same call without the token is refused another way (401). So the door took the token and refused who it names: this caller is not on the list.
+READ: nothing was read, as the request expects. The door refuses this caller.

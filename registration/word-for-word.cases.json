@@ -1,0 +1,191 @@
+{
+  "comment": "Rows that hold the rule of a quote held word for word, in both languages: scripts/drafting/word_for_word.py and src/Gatehouse.Core/Drafting/WordForWord.cs. Each row gives a text, a quote, whether the text holds the quote, and why. The table was written on 26 and 27 November 2026 for the drafts of another kind, whose cases file held it until slice 3 of docs/intake/plan.md; the sentences are invented.",
+  "rows": [
+    {
+      "quote": "card runs out",
+      "text": "The card runs out.",
+      "held": true,
+      "why": "The same words in the same order."
+    },
+    {
+      "quote": "new",
+      "text": "It is renewed.",
+      "held": false,
+      "why": "A quote starts and ends at the edge of a word."
+    },
+    {
+      "quote": "new",
+      "text": "It is renewed with a new card.",
+      "held": true,
+      "why": "A word found first inside another is still found where it stands alone."
+    },
+    {
+      "quote": "20",
+      "text": "Open until 2026.",
+      "held": false,
+      "why": "A digit is part of a word."
+    },
+    {
+      "quote": "2026",
+      "text": "Open until 2026.",
+      "held": true,
+      "why": "A whole number is a word."
+    },
+    {
+      "quote": "caf",
+      "text": "The café is open.",
+      "held": false,
+      "why": "A letter with an accent is a letter."
+    },
+    {
+      "quote": "café",
+      "text": "The café is open.",
+      "held": true,
+      "why": "A word with an accent is found whole."
+    },
+    {
+      "quote": "école de la ville",
+      "text": "École de la ville.",
+      "held": true,
+      "why": "The case of the first letter is forgiven, also with an accent."
+    },
+    {
+      "quote": "The card",
+      "text": "Renew the card.",
+      "held": true,
+      "why": "A capital where the text has a small first letter."
+    },
+    {
+      "quote": "THe card",
+      "text": "Renew the card.",
+      "held": false,
+      "why": "The case of the second letter counts."
+    },
+    {
+      "quote": "20 days",
+      "text": "Wait 20 days.",
+      "held": true,
+      "why": "A no-break space is a space."
+    },
+    {
+      "quote": "wait here",
+      "text": "wait\u001fhere",
+      "held": true,
+      "why": "The separators U+001C to U+001F are whitespace."
+    },
+    {
+      "quote": "wait here",
+      "text": "wait​here",
+      "held": false,
+      "why": "A space of no width is no space."
+    },
+    {
+      "quote": "runs out",
+      "text": "The card runs\nout.",
+      "held": true,
+      "why": "A line break is a space."
+    },
+    {
+      "quote": "the card.",
+      "text": "Renew the card now.",
+      "held": true,
+      "why": "A full stop at the end of a quote is taken off."
+    },
+    {
+      "quote": "\"the card\"",
+      "text": "Renew the card now.",
+      "held": true,
+      "why": "Quotation marks around a quote are taken off."
+    },
+    {
+      "quote": "'the card'",
+      "text": "Renew the card now.",
+      "held": true,
+      "why": "Single quotation marks around a quote are taken off."
+    },
+    {
+      "quote": "« la carte »",
+      "text": "Renouveler la carte maintenant.",
+      "held": true,
+      "why": "French quotation marks around a quote are taken off, with their spaces."
+    },
+    {
+      "quote": "patrons'",
+      "text": "The patrons' cards run out.",
+      "held": true,
+      "why": "An apostrophe at the end of a quote is taken off, and the word is still found."
+    },
+    {
+      "quote": "patron's",
+      "text": "The patron’s card.",
+      "held": true,
+      "why": "A curly apostrophe is a straight one."
+    },
+    {
+      "quote": "Renew ... now",
+      "text": "Renew the card now.",
+      "held": false,
+      "why": "Three dots do not stand for words."
+    },
+    {
+      "quote": "card now",
+      "text": "Renew the card, now.",
+      "held": false,
+      "why": "Punctuation between the words counts."
+    },
+    {
+      "quote": "...",
+      "text": "Wait... now.",
+      "held": false,
+      "why": "A quote with no letter and no digit is held by nothing."
+    },
+    {
+      "quote": "",
+      "text": "Renew the card now.",
+      "held": false,
+      "why": "An empty quote is held by nothing."
+    },
+    {
+      "quote": "m",
+      "text": "A room of 10 m².",
+      "held": false,
+      "why": "A number written small is part of the word it follows."
+    },
+    {
+      "quote": "m²",
+      "text": "A room of 10 m².",
+      "held": true,
+      "why": "And is found with it."
+    },
+    {
+      "quote": "a",
+      "text": "a𝐀 b",
+      "held": false,
+      "why": "A letter outside the first plane is a letter."
+    },
+    {
+      "quote": "b",
+      "text": "a 𝐀b c",
+      "held": false,
+      "why": "A letter outside the first plane before a quote is a letter too."
+    },
+    {
+      "quote": "self",
+      "text": "A self-service desk.",
+      "held": true,
+      "why": "A hyphen is the edge of a word."
+    },
+    {
+      "quote": "(the card)",
+      "text": "Renew (the card) now.",
+      "held": true,
+      "why": "A quote may start and end with a mark that the text has."
+    },
+    {
+      "quote": "Renew the card now and then",
+      "text": "Renew the card now.",
+      "held": false,
+      "why": "A quote longer than the text is not in it."
+    }
+  ]
+}

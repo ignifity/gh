@@ -1,0 +1,20 @@
+What the step of the rehearsal printed (workflow run 44398046522, 18 November 2026, 16:06 Ottawa; started by the merge of pull request 364, at commit 8943e10): the first half of the first rehearsal after the owner put the name of the person to tell in a secret of the repository.
+Expected, in the entry of pull request 364: the line TELL_A_PERSON_WHO shows three stars, the line TELL_A_PERSON_WHO_VARIABLE nothing, no line says that the name comes from a variable, and an issue is opened and assigned.
+The step as GitHub lists it, then what it printed. Left out: six lines in which GitHub says where Python is on the runner. They say nothing of the person.
+
+##[group]Run cat ops/tell.json
+cat ops/tell.json
+python3 ops/tell_a_person.py --rehearsal ops/tell.json
+shell: /usr/bin/bash -e {0}
+env:
+  GH_TOKEN: ***
+  TELL_A_PERSON: on
+  TELL_A_PERSON_WHO: ***
+  TELL_A_PERSON_WHO_VARIABLE: 
+##[endgroup]
+{
+  "outcome": "failure",
+  "reason": "At 15:57 on 18 November 2026 Qussai said that the name of the person to tell is now in the secret TELL_A_PERSON_WHO of the repository, and that the variable of the same name is deleted. This first half of the rehearsal opens an issue, so that its log shows whether the name stays hidden: the line TELL_A_PERSON_WHO must show three stars, and the line TELL_A_PERSON_WHO_VARIABLE nothing."
+}
+REHEARSAL of the alert for a red daily check. Why: At 15:57 on 18 November 2026 Qussai said that the name of the person to tell is now in the secret TELL_A_PERSON_WHO of the repository, and that the variable of the same name is deleted. This first half of the rehearsal opens an issue, so that its log shows whether the name stays hidden: the line TELL_A_PERSON_WHO must show three stars, and the line TELL_A_PERSON_WHO_VARIABLE nothing.
+TELL: the rehearsal says that a check is red. Issue 365 was opened, and assigned to the person the repository names.

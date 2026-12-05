@@ -1,0 +1,38 @@
+What the daily check of the register printed (workflow run 43485731740, 13 November 2026). The schedule of the pipeline started it: no person asked.
+Its time is 11:47 UTC. It started at 18:45 UTC, 6 hours and 58 minutes late. The pipeline ran the scripts of commit ca7e4d1, and the hub answered at commit becee5b.
+The lines of the step "Run the check ops/reassessment.json asks for, or the daily one", from its first line to its last.
+
+reason: The daily check of the register, started by the schedule of the pipeline. Nobody asked for it by pull request: it holds every approved system against the standards the hub assesses against today.
+asked: preview of the register against snap-0dc5fea249299ab9 is run-838bbb2bdcba714f (ops-43485731740.1/preview)
+[1s] not started
+[52s] Drafting, 0 system(s)
+[62s] Checked, 11 system(s)
+
+CHECK run-838bbb2bdcba714f: preview against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit becee5bfe67460e01a6b428bc3cd665dded45da6
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 37 | not affected
+      Approved against snap-2f81eba62891b4b9. Nothing an assessment of this system reads differs in snap-0dc5fea249299ab9.
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 48 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Rejected at revision 13 | not approved
+      The card is in Rejected. There is no approval to hold against the standards.
+  11 system(s): current 1, not affected 1, not approved 9
+
+PREVIEW: would send back to New: no system; could not be compared: no system
+DAILY: every approved system stands as it was approved. No reassessment is required.

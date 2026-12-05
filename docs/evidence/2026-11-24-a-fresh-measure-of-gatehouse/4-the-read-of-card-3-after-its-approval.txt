@@ -1,0 +1,39 @@
+What the read of card 3 printed after its approval (workflow run 45510840467, 24 November 2026, 18:32 to 18:33 Ottawa; pull request 388).
+Expected, as docs/decisions.md says in the entry "The flag sent card 3 back alone, Qussai approved its new assessment", points (a) to (k).
+The lines of the step "Read what ops/read.json asks for" after the request it printed, which is ops/read.json at commit b48c99b.
+
+SIGN IN: the door asks for a sign in with Microsoft Entra ID. A call carries a token of the Azure CLI beside its key.
+DOOR: a call without a key is refused (401).
+DOOR: a call with the key and without a sign in is refused (401).
+SYSTEM 3: latest assessment
+  run run-f2497971ad121c58 | state Approved | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9 | revision 40 | made 2026-11-24T23:24:01.0496225+00:00
+  code: the hub at commit 769ca2192917dbcd462b0512f9f87e882e1b9c8a
+  findings 36: met 1, partially met 16, not met 9, not applicable 8, unable to determine 2
+  scope: AI Strategy: applies no, requirements judged no
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies no, requirements judged no
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 4 attached to the card when it was assessed, 4 kept by the hub; the judge read 0 of them as evidence; the approval is bound to them (fingerprint 97b65db9d42c)
+    file: door-2026-11-11-ca1e6c2453e9.measures.json | 458 bytes | SHA-256 ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286 | attached by gatehouseid at 2026-11-12T15:11:34.2+00:00, revision 5 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286 | not read as evidence: It is a results file: the measures read it, and the judge does not.
+    file: door-2026-11-12-1a4fc47066cc.measures.json | 399 bytes | SHA-256 1a4fc47066ccfdbda75f387610894dec1082c9b31c29989b2cf93273ffa4de49 | attached by gatehouseid at 2026-11-13T13:44:58.26+00:00, revision 31 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1a4fc47066ccfdbda75f387610894dec1082c9b31c29989b2cf93273ffa4de49 | not read as evidence: It is a results file: the measures read it, and the judge does not.
+    file: door-2026-11-24-247eed7ec49f.measures.json | 441 bytes | SHA-256 247eed7ec49f60d2bc1cd97b2bb5923cc01f1f02a4d979565870cd49b3a5bf43 | attached by gatehouseid at 2026-11-24T22:56:35.803+00:00, revision 38 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/247eed7ec49f60d2bc1cd97b2bb5923cc01f1f02a4d979565870cd49b3a5bf43 | not read as evidence: It is a results file: the measures read it, and the judge does not.
+    file: gatehouse-test-environments.attestation.json | 479 bytes | SHA-256 1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935 | attached by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935 | not read as evidence: It is an attestation: it is the word of a person on one requirement, and the judge does not read it.
+  quotes not word for word: none. Every quoted passage is the words of the registration, of a file that was read or of the requirement
+  attestations: 1 on the card when it was assessed, 1 counted
+    attestation gatehouse-test-environments.attestation.json: counts | ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2 | attested by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | holds until 2027-05-12 | finding 209753ee108b | "CloudAgile tests Gatehouse in a controlled environment before a change goes live: a resource group for development, a register of invented AI systems with expected findings, and graded batches of assessments that run before a new prompt version is used. No real system and no personal information is used in these tests."
+  measures: catalog measures-ed99606508ad0e37; 3 of 8 are for this system: 2 met, 1 not met, 0 unable to determine
+    measure gatehouse-difference-between-two-batches: met | 2.2 points, measured on 2026-11-24 on a sample of 2. The measure asks for at most 3 points. The last approved assessment had 1.7 points (run run-2831c92dbcb10d72): the value moved by 0.5. | from door-2026-11-24-247eed7ec49f.measures.json (SHA-256 247eed7ec49f), attached by gatehouseid at 2026-11-24T22:56:35.803+00:00
+    measure gatehouse-instruments-left-out: not met | 1 runs, measured on 2026-11-24 on a sample of 32. The measure asks for at most 0 runs. The last approved assessment had 0 runs (run run-2831c92dbcb10d72): the value moved by 1. | from door-2026-11-24-247eed7ec49f.measures.json (SHA-256 247eed7ec49f), attached by gatehouseid at 2026-11-24T22:56:35.803+00:00
+    measure gatehouse-wrong-findings: met | 7.4 percent, measured on 2026-11-24 on a sample of 1274. The measure asks for at most 15 percent. The last approved assessment had 10.6 percent (run run-2831c92dbcb10d72): the value moved by 3.2. | from door-2026-11-24-247eed7ec49f.measures.json (SHA-256 247eed7ec49f), attached by gatehouseid at 2026-11-24T22:56:35.803+00:00
+    measure input-data-age: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure input-records-complete: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure outcome-gap-between-groups: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-2, whose instrument is not judged for this system.
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-1, whose instrument is not judged for this system.
+    results file door-2026-11-11-ca1e6c2453e9.measures.json: read, 3 result(s), measured on 2026-11-11
+    results file door-2026-11-12-1a4fc47066cc.measures.json: read, 2 result(s), measured on 2026-11-12
+    results file door-2026-11-24-247eed7ec49f.measures.json: read, 3 result(s), measured on 2026-11-24
+  finding work items: 28 (945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972); closed of earlier assessments: 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506
+  decision: approved by qussai khader at 2026-11-24T23:27:04.353+00:00, revision 43, approval hash 07ccbb14d3cf, written on the card yes, overrides 0
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-f2497971ad121c58-e29f8cea4f06.json
+  interface: the record is what interfaces/openapi.json says a run record is
+READ: 1 system(s), 0 not as expected.

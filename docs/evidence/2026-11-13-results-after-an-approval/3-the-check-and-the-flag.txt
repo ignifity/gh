@@ -1,0 +1,67 @@
+The check of the register after the delivery: a preview, and then the flag. Workflow run 43436940242, 13 November 2026, 08:48 Ottawa, green.
+Lines of the log of the script ops/run_reassessment.py, without the time of the runner.
+
+reason: The flag after new results reached an approved card. On 13 November the pipeline sent what it measured on 12 November to card 3, Gatehouse itself, through the results door, and the hub attached the file. The card was approved at revision 30, and that approval covers the files the card had then. The flag runs a preview first and goes on only if that preview names card 3 and no other system. It sends the card back to New with a note that names the change. What the session expects is in docs/decisions.md, written before the result.
+asked: preview of the register against snap-0dc5fea249299ab9 is run-1ddfed371e0c766f (ops-43436940242.1/preview)
+[1s] Drafting, 0 system(s)
+[11s] Checked, 11 system(s)
+
+CHECK run-1ddfed371e0c766f: preview against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit 54bdd9fbd3dbb892aba07fa27aab9b4d671ff90f
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 31 | files changed
+      The files attached to the card were changed after run run-5190155c589a0637 was approved: 1 added, 0 taken away, 0 renamed. The approval was bound to the files as they were.
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 41 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Rejected at revision 13 | not approved
+      The card is in Rejected. There is no approval to hold against the standards.
+  11 system(s): current 1, files changed 1, not approved 9
+
+PREVIEW: would send back to New: [3]; could not be compared: no system
+asked: flag of the register against snap-0dc5fea249299ab9 is run-b9e0a031e42fd9c5 (ops-43436940242.1/flag)
+[0s] Drafting, 0 system(s)
+[10s] Checked, 11 system(s)
+
+CHECK run-b9e0a031e42fd9c5: flag against snap-0dc5fea249299ab9; the hub assesses against snap-0dc5fea249299ab9; Checked
+  code: the hub at commit 54bdd9fbd3dbb892aba07fa27aab9b4d671ff90f
+  work item 3 | Gatehouse (the decision log says Gatehouse itself is the first registered system) | Approved at revision 31 | files changed | sent back to New
+      The files attached to the card were changed after run run-5190155c589a0637 was approved: 1 added, 0 taken away, 0 renamed. The approval was bound to the files as they were.
+  work item 4 | Tamarack Branch Staffing Forecaster | New at revision 41 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 5 | Tamarack Card Eligibility Screener | Awaiting approval at revision 21 | not approved
+      The card is in Awaiting approval. There is no approval to hold against the standards.
+  work item 6 | Tamarack Overdue Notice Assistant | Approved at revision 60 | current
+      Approved against snap-0dc5fea249299ab9.
+  work item 7 | Audit test, do not assess | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 8 | test guardrail | Drafting at revision 3 | not approved
+      The card is in Drafting. There is no approval to hold against the standards.
+  work item 9 | Tamarack Collections Referral Scorer | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 10 | Tamarack Entrance People Counter | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 11 | Tamarack Fine Relief Triage | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 12 | Tamarack Holds Wait Predictor | New at revision 1 | not approved
+      The card is in New. There is no approval to hold against the standards.
+  work item 13 | Tamarack Study Room Booking Suspender | Rejected at revision 13 | not approved
+      The card is in Rejected. There is no approval to hold against the standards.
+  11 system(s): current 1, files changed 1, not approved 9
+
+FLAG: sent back to New: [3]
+done

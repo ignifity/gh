@@ -1,0 +1,15 @@
+The second try: what the pipeline measured on 12 November goes to card 3 through the results door. Workflow run 43436201813, 13 November 2026, 08:43 Ottawa, green.
+Lines of the log of the script ops/run_results.py, without the time of the runner.
+
+reason: A second delivery through the results door for card 3, Gatehouse itself, after its approval: what the pipeline measured on 12 November 2026. Qussai said yes to this proof on 13 November. The first try of that day was refused by the door: what produced the numbers was said in more than 200 characters. It shows that new numbers on an approved card are found by the next check of the register (the log entries of 13 November).
+DOOR: a request without a key is refused (401).
+sent: results for work item 3 are delivery run-d30eaad266b359e0 (ops-43436201813.1); the door named the file door-2026-11-12-1a4fc47066cc.measures.json, SHA-256 1a4fc47066ccfdbda75f387610894dec1082c9b31c29989b2cf93273ffa4de49
+[0s] not started
+[41s] Drafting
+[51s] Checked
+
+DELIVERY run-d30eaad266b359e0: Checked; sent by results workflow, run 43436201813; the hub at commit 54bdd9fbd3dbb892aba07fa27aab9b4d671ff90f
+  interface: the record is what interfaces/openapi.json says a run record is
+ATTACHED: door-2026-11-12-1a4fc47066cc.measures.json to the card of work item 3, 399 bytes, SHA-256 1a4fc47066ccfdbda75f387610894dec1082c9b31c29989b2cf93273ffa4de49.
+NEXT: the next assessment of the card holds the file against the measures of the organization. An approval of the card made before no longer covers it: a check of the register names the card.
+done

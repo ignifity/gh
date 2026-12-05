@@ -1,0 +1,47 @@
+What Azure had free in Canada for the subscription of Gatehouse on 16 November 2026, as the owner read it and pasted it into the session.
+
+THE QUOTA OF PROVISIONED UNITS, FROM THE PORTAL OF FOUNDRY (Manage, Quota, Provisioned throughput unit), AT 10:36 OTTAWA
+  Canada Central | Provisioned Managed | 0/50 PTU
+  Canada East    | Provisioned Managed | 0/50 PTU
+  Used of allowed. Provisioned Managed is Regional Provisioned: it processes a prompt in the region of the deployment.
+
+WHAT AZURE ANSWERED TO THE DEPLOYMENT OF gpt-5.2 OF 2025-12-11, PROVISIONED MANAGED, 50 UNITS (step 22 of infra/deploy.md, part B)
+  Canada East, about 11:00:    InvalidCapacity: "There is insufficient capacity to create the deployment. Please try again later or contact support if the issue persists."
+  Canada Central, about 11:03: the same words.
+  Nothing was made.
+
+WHAT THE MODEL CAPACITIES API SAID, AT 11:13
+  A block of the session that changes nothing: for each model of OpenAI that the two Canadian regions offer as Provisioned Managed or as Standard,
+  the units or the thousands of tokens a minute the subscription can deploy now (Microsoft Learn: the number counts the quota and the capacity of the service).
+  The last number is what is free.
+
+  canadacentral  ProvisionedManaged  gpt-4.1                 2025-04-14  50
+  canadacentral  ProvisionedManaged  gpt-4o                  2024-05-13  50
+  canadacentral  ProvisionedManaged  gpt-4o-mini             2024-07-18  0
+  canadacentral  ProvisionedManaged  gpt-5.2                 2025-12-11  33
+  canadaeast     ProvisionedManaged  gpt-4o                  2024-05-13  50
+  canadaeast     ProvisionedManaged  gpt-4o                  2024-08-06  50
+  canadaeast     ProvisionedManaged  gpt-4o                  2024-11-20  50
+  canadaeast     ProvisionedManaged  gpt-4o-mini             2024-07-18  50
+  canadaeast     ProvisionedManaged  gpt-5.1                 2025-11-13  50
+  canadaeast     ProvisionedManaged  gpt-5                   2025-08-07  50
+  canadaeast     ProvisionedManaged  gpt-5.2                 2025-12-11  0
+  canadaeast     ProvisionedManaged  gpt-5-mini              2025-08-07  29
+  canadaeast     ProvisionedManaged  o3-mini                 2025-01-31  50
+  canadaeast     Standard            gpt-4.1-mini            2025-04-14  200
+  canadaeast     Standard            gpt-4o                  2024-11-20  0
+  canadaeast     Standard            text-embedding-3-large  1           350
+  canadaeast     Standard            text-embedding-3-small  1           350
+  canadaeast     Standard            text-embedding-ada-002  2           350
+
+  gpt-5.2 needs 50 units at the least as Regional Provisioned (Microsoft Learn, Determine PTU sizing for a workload, read on 16 November 2026): 0 and 33 are not enough.
+  gpt-4o of 2024-11-20 as Standard in Canada East shows 0. The deployment of 14 November holds 50 there: whether that is all the subscription may have was not checked.
+
+WHAT WAS MADE, AT ABOUT 11:19, ON THE ACCOUNT IN CANADA EAST
+  Name                             Model         Version     Capacity
+  gatehouse-judge-canada           gpt-4o        2024-11-20  50          (of 14 November)
+  gatehouse-judge-canada-4-1-mini  gpt-4.1-mini  2025-04-14  200         (Standard, by the token)
+  gatehouse-judge-canada-reserved  gpt-5.1       2025-11-13  50          (Provisioned Managed, by the hour)
+
+WHAT WAS DELETED, AT 11:35
+  gatehouse-judge-canada-reserved. At 12:06 the list of the account named the other two and not this one.

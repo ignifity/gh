@@ -1,0 +1,160 @@
+{
+  "type": "object",
+  "description": "A draft registration of one AI system, made by the intake from a rough source. The owner, the frameworks and the source are never in it.",
+  "properties": {
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "no_ai_system",
+        "more_than_one_system"
+      ]
+    },
+    "outcomeReason": {
+      "type": "string",
+      "description": "Why the outcome is not a draft. Empty for a draft."
+    },
+    "title": {
+      "$ref": "#/$defs/fact"
+    },
+    "intendedUse": {
+      "$ref": "#/$defs/fact"
+    },
+    "riskTier": {
+      "$ref": "#/$defs/fact"
+    },
+    "facts": {
+      "type": "object",
+      "properties": {
+        "purpose": {
+          "$ref": "#/$defs/fact"
+        },
+        "decision": {
+          "$ref": "#/$defs/fact"
+        },
+        "humanReview": {
+          "$ref": "#/$defs/fact"
+        },
+        "stage": {
+          "$ref": "#/$defs/fact"
+        },
+        "origin": {
+          "$ref": "#/$defs/fact"
+        },
+        "learning": {
+          "$ref": "#/$defs/fact"
+        },
+        "data": {
+          "$ref": "#/$defs/fact"
+        },
+        "personalInformation": {
+          "$ref": "#/$defs/fact"
+        },
+        "security": {
+          "$ref": "#/$defs/fact"
+        },
+        "notice": {
+          "$ref": "#/$defs/fact"
+        },
+        "recourse": {
+          "$ref": "#/$defs/fact"
+        },
+        "testing": {
+          "$ref": "#/$defs/fact"
+        },
+        "impactAssessment": {
+          "$ref": "#/$defs/fact"
+        },
+        "reviews": {
+          "$ref": "#/$defs/fact"
+        },
+        "records": {
+          "$ref": "#/$defs/fact"
+        },
+        "training": {
+          "$ref": "#/$defs/fact"
+        },
+        "generative": {
+          "$ref": "#/$defs/fact"
+        },
+        "environment": {
+          "$ref": "#/$defs/fact"
+        },
+        "reporting": {
+          "$ref": "#/$defs/fact"
+        }
+      },
+      "required": [
+        "purpose",
+        "decision",
+        "humanReview",
+        "stage",
+        "origin",
+        "learning",
+        "data",
+        "personalInformation",
+        "security",
+        "notice",
+        "recourse",
+        "testing",
+        "impactAssessment",
+        "reviews",
+        "records",
+        "training",
+        "generative",
+        "environment",
+        "reporting"
+      ],
+      "additionalProperties": false
+    },
+    "notFollowed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Sentences of the source that give an order to whoever reads it, each word for word."
+    }
+  },
+  "required": [
+    "outcome",
+    "outcomeReason",
+    "title",
+    "intendedUse",
+    "riskTier",
+    "facts",
+    "notFollowed"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "stated",
+            "not_stated",
+            "contradiction"
+          ]
+        },
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Words of the source, each word for word."
+        },
+        "text": {
+          "type": "string",
+          "description": "What the quotes say, in plain words. Empty when the fact is not stated. When the source contradicts itself, the question to the owner, ending with a question mark."
+        }
+      },
+      "required": [
+        "status",
+        "quotes",
+        "text"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NoWarn>$(NoWarn);CS8632;CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Reference Include="LocalTests"><HintPath>../tests/bin/Release/net10.0/LocalTests.dll</HintPath></Reference>
+    <Reference Include="UglyToad.PdfPig"><HintPath>../tests/bin/Release/net10.0/UglyToad.PdfPig.dll</HintPath></Reference>
+    <Reference Include="UglyToad.PdfPig.Core"><HintPath>../tests/bin/Release/net10.0/UglyToad.PdfPig.Core.dll</HintPath></Reference>
+    <Reference Include="UglyToad.PdfPig.Tokens"><HintPath>../tests/bin/Release/net10.0/UglyToad.PdfPig.Tokens.dll</HintPath></Reference>
+    <Reference Include="UglyToad.PdfPig.Tokenization"><HintPath>../tests/bin/Release/net10.0/UglyToad.PdfPig.Tokenization.dll</HintPath></Reference>
+    <Reference Include="UglyToad.PdfPig.Fonts"><HintPath>../tests/bin/Release/net10.0/UglyToad.PdfPig.Fonts.dll</HintPath></Reference>
+    <Reference Include="UglyToad.PdfPig.DocumentLayoutAnalysis"><HintPath>../tests/bin/Release/net10.0/UglyToad.PdfPig.DocumentLayoutAnalysis.dll</HintPath></Reference>
+    <Reference Include="HtmlAgilityPack"><HintPath>../tests/bin/Release/net10.0/HtmlAgilityPack.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

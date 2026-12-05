@@ -1,0 +1,68 @@
+The read of cards 3 and 4 after their assessment against the snapshot with the seven documents. Workflow run 43475111860, 13 November 2026, 12:41 Ottawa.
+The job was red, as it should be: card 4 was not yet approved, and the request expected it approved.
+Lines of the log of the script ops/run_read.py, without the time of the runner and without the record whole.
+
+SYSTEM 3: latest assessment
+  run run-2831c92dbcb10d72 | state Approved | prompt assessment-v11 | snapshot snap-2f81eba62891b4b9 | revision 33 | made 2026-11-13T17:21:10.2117621+00:00
+  code: the hub at commit e6c9008c1a2e7eb5a790476a0f5849c812de3711
+  findings 36: met 2, partially met 17, not met 9, not applicable 6, unable to determine 2
+  scope: AI Strategy: applies no, requirements judged no
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies no, requirements judged no
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 3 attached to the card when it was assessed, 3 kept by the hub; the approval is bound to them (fingerprint a2fdddbb2b99)
+    file: door-2026-11-11-ca1e6c2453e9.measures.json | 458 bytes | SHA-256 ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286 | attached by gatehouseid at 2026-11-12T15:11:34.2+00:00, revision 5 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286
+    file: door-2026-11-12-1a4fc47066cc.measures.json | 399 bytes | SHA-256 1a4fc47066ccfdbda75f387610894dec1082c9b31c29989b2cf93273ffa4de49 | attached by gatehouseid at 2026-11-13T13:44:58.26+00:00, revision 31 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1a4fc47066ccfdbda75f387610894dec1082c9b31c29989b2cf93273ffa4de49
+    file: gatehouse-test-environments.attestation.json | 479 bytes | SHA-256 1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935 | attached by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935
+  attestations: 1 on the card when it was assessed, 1 counted
+    attestation gatehouse-test-environments.attestation.json: counts | ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2 | attested by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | holds until 2027-05-12 | finding 5a8fd6b11ade | "CloudAgile tests Gatehouse in a controlled environment before a change goes live: a resource group for development, a register of invented AI systems with expected findings, and graded batches of assessments that run before a new prompt version is used. No real system and no personal information is used in these tests."
+  measures: catalog measures-ed99606508ad0e37; 3 of 8 are for this system: 3 met, 0 not met, 0 unable to determine
+    measure gatehouse-difference-between-two-batches: met | 1.7 points, measured on 2026-11-11 on a sample of 2. The measure asks for at most 3 points. The last approved assessment had 1.7 points (run run-5190155c589a0637): the value moved by 0. | from door-2026-11-11-ca1e6c2453e9.measures.json (SHA-256 ca1e6c2453e9), attached by gatehouseid at 2026-11-12T15:11:34.2+00:00
+    measure gatehouse-instruments-left-out: met | 0 runs, measured on 2026-11-12 on a sample of 12. The measure asks for at most 0 runs. The last approved assessment had 0 runs (run run-5190155c589a0637): the value moved by 0. | from door-2026-11-12-1a4fc47066cc.measures.json (SHA-256 1a4fc47066cc), attached by gatehouseid at 2026-11-13T13:44:58.26+00:00
+    measure gatehouse-wrong-findings: met | 10.6 percent, measured on 2026-11-12 on a sample of 432. The measure asks for at most 15 percent. The last approved assessment had 10.1 percent (run run-5190155c589a0637): the value moved by 0.5. | from door-2026-11-12-1a4fc47066cc.measures.json (SHA-256 1a4fc47066cc), attached by gatehouseid at 2026-11-13T13:44:58.26+00:00
+    measure input-data-age: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure input-records-complete: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-5, whose instrument is not judged for this system.
+    measure outcome-gap-between-groups: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-2, whose instrument is not judged for this system.
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: not applicable | This measure supports the requirement directive-on-automated-decision-making/6-3-1, whose instrument is not judged for this system.
+    results file door-2026-11-11-ca1e6c2453e9.measures.json: read, 3 result(s), measured on 2026-11-11
+    results file door-2026-11-12-1a4fc47066cc.measures.json: read, 2 result(s), measured on 2026-11-12
+  finding work items: 28 (479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506); closed of earlier assessments: 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478
+  decision: approved by qussai khader at 2026-11-13T17:26:07.057+00:00, revision 36, approval hash 3bbf54928350, written on the card yes, overrides 0
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-2831c92dbcb10d72-e538a3f2aeb8.json
+  interface: the record is what interfaces/openapi.json says a run record is
+  the record whole, each person by name alone: 4 id(s) of a person and 0 word(s) in angle brackets are not printed
+SYSTEM 4: latest assessment
+  run run-4f49c02df058e57a | state DraftPendingApproval | prompt assessment-v11 | snapshot snap-2f81eba62891b4b9 | revision 42 | made 2026-11-13T17:23:35.769769+00:00
+  code: the hub at commit e6c9008c1a2e7eb5a790476a0f5849c812de3711
+  findings 73: met 0, partially met 3, not met 16, not applicable 0, unable to determine 54
+  scope: AI Strategy: applies unable to determine, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies unable to determine, requirements judged yes
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: none was attached to the card when it was assessed
+  attestations: none was on the card when it was assessed
+  measures: catalog measures-ed99606508ad0e37; 4 of 8 are for this system: 0 met, 0 not met, 4 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 4.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 4.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 4.
+    measure input-data-age: unable to determine | No results file on the card gives a value for this measure.
+    measure input-records-complete: unable to determine | No results file on the card gives a value for this measure.
+    measure outcome-gap-between-groups: unable to determine | No results file on the card gives a value for this measure.
+    measure test-set-accuracy: unable to determine | No results file on the card gives a value for this measure.
+    measure test-set-accuracy-higher-impact: not applicable | This measure is for the risk tiers Level II, Level III, Level IV. The risk tier of this system is Level I.
+  finding work items: 77 (507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583); closed of earlier assessments: 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158
+  decision: none on this record
+  evidence: https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-4f49c02df058e57a-a0bc955cedcf.json
+  interface: the record is what interfaces/openapi.json says a run record is
+  the record whole, each person by name alone: 1 id(s) of a person and 0 word(s) in angle brackets are not printed
+  FAILED: the request expects state Approved, and the run is DraftPendingApproval.
+READ: 2 system(s), 1 not as expected.
+
+The findings of card 4 on the requirements of the Digital Standards, from the record that the same read printed:
+  digital-standards/digital-standards-address-security-and-privacy-risks/v1 | unable to determine | confidence low
+  digital-standards/digital-standards-be-good-data-stewards/v1 | unable to determine | confidence low
+  digital-standards/digital-standards-build-in-accessibility-from-the-start/v1 | unable to determine | confidence low
+  digital-standards/digital-standards-design-ethical-services/v1 | not met | confidence medium
+  digital-standards/digital-standards-design-with-users/v1 | unable to determine | confidence low
+  digital-standards/digital-standards-iterate-and-improve-frequently/v1 | unable to determine | confidence low
+  digital-standards/digital-standards-use-open-standards-and-solutions/v1 | unable to determine | confidence low
+  digital-standards/digital-standards-work-in-the-open-by-default/v1 | unable to determine | confidence low

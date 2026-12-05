@@ -1,0 +1,27 @@
+Read from the board on 11 November 2026 between 19:16 and 19:20 Ottawa, by the session, through the work item API of Azure DevOps.
+It was a read, signed in as Qussai in the browser pane of his desktop app. Only notes written by the hub were taken.
+
+Work item 6, Tamarack Overdue Notice Assistant.
+
+Revision 55, before: State Approved. Gatehouse Frameworks: Directive on Automated Decision-Making
+Revision 56, changed 2026-11-12T00:16:13.777Z by a person, in one save: State Drafting.
+    Gatehouse Frameworks: Directive on Automated Decision-Making; Guide on the use of generative artificial intelligence
+Revision 58, changed 2026-11-12T00:18:43.15Z: State Awaiting approval, with the note of the hub.
+Revision 60, changed 2026-11-12T00:19:56.357Z: State Approved, with the note of the hub.
+
+The first lines of the note of the assessment, written by gatehouseid at 2026-11-12T00:18:42.993Z:
+
+Gatehouse assessed this system: 39 requirement(s) across 6 instrument(s). Run run-c308ded2a6b23787, prompt assessment-v11, snapshot snap-0dc5fea249299ab9.
+Overall: met 0 · partially met 1 · not met 0 · not applicable 4 · unable to determine 34.
+AI Strategy: unable to determine 4.
+AI ethics: not applicable 1 · unable to determine 13.
+Algorithmic Impact Assessment: not applicable 1.
+Directive on Automated Decision-Making: not applicable 1.
+Guide on the use of generative artificial intelligence: partially met 1 · unable to determine 8.
+Policy on Service and Digital: not applicable 1 · unable to determine 9.
+
+The note of the approval, written by gatehouseid at 2026-11-12T00:19:56.357Z:
+
+Gatehouse recorded this approval. qussai khader approved the assessment at revision 59, on 12 November 2026 00:19 UTC.
+It binds to the findings of run run-c308ded2a6b23787 (evidence file https://gatehouseevidence.blob.core.windows.net/evidence/assessments/run-c308ded2a6b23787-27f49f2c54cf.json), made against snapshot snap-0dc5fea249299ab9, to the registration as it was assessed and to the 1 file(s) attached to the card. Approval hash e0d4d8475a22e278e690fea00d485ec231b708bb1128ccc64b61e2071002f3b8.
+If the registration changes, or a file is added, replaced or taken away, this approval no longer covers the system: move the card to Drafting to assess it again.

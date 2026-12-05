@@ -1,0 +1,65 @@
+What the reader of the hub did with all 1,098 PDF files of the collection, after the mend of 16 November 2026, and what it did with two files made to harm.
+The collection: the test files of pdf.js, folder test/pdfs, at commit bb1539a2c9b5b76d070284cca9091717133d8bf1. Each file is kept there because it once showed a fault of a program that reads PDF. No file of it is kept in this repository.
+
+EACH FILE GIVEN TO THE READER IN A PROCESS OF ITS OWN, ONE PROCESS A FILE, WITH NO LIMIT ON THE LENGTH OF THE TEXT
+  files: 1098
+  read: 436 | no text on its pages: 268 | not read: 394
+  a file that ended its process: 0
+  time for one file, in milliseconds: half of the files under 375, 99 of 100 under 872, the slowest 2245
+  the most memory one process held, in megabytes: half of the files under 82, 99 of 100 under 138, the most 316. A process that reads nothing holds about 80.
+  why a file was not read:
+     119  It cannot be read as a PDF file: it is damaged or not as the format says. Print it to a new PDF, then attach that.
+      93  It is a form with fields, and Gatehouse does not read what stands in a field. Print it to a new PDF, then attach that.
+      73  It holds letters whose meaning the file does not give, so its text cannot be taken out. Print it to a new PDF, then attach that.
+      33  It has text that was put on top of a page, as a note or a stamp, and Gatehouse does not read that. Print it to a new PDF, then attach that.
+      28  It has layers that can be switched off, so what a person sees can differ from what the file holds. Print it to a new PDF, then attach that.
+      23  It holds text that is not drawn on the page, as a scan with a text layer does. A person who opens it sees the picture and not that text, so it is not read.
+      22  It is protected, with a password or with limits on what may be done with it. Gatehouse reads no protected PDF.
+       2  A part of it is packed in a way that Gatehouse does not unpack. Print it to a new PDF, then attach that.
+       1  It has more pages than Gatehouse reads (200).
+
+THE SAME FILES GIVEN BY ONE PROCESS THAT STAYS TO READERS OF THEIR OWN, AS THE HUB DOES SINCE 16 NOVEMBER, WITH THE LIMIT OF THE HUB OF 12,000 CHARACTERS (THE FIRST MEASUREMENT: THE READER MAY HOLD 160 MEGABYTES)
+  files: 1098, and the two files made to harm
+  the reader of its own said what the reader inside the process says: 1098 of 1098
+  time for one file with the start of its reader, in milliseconds: half of the files under 459, 99 of 100 under 937, the slowest 2482
+  the process that stays stood to the end.
+
+THE TWO FILES OF THE COLLECTION THAT END THE LIBRARY WHEN IT READS THEM ALONE
+  issue19800.pdf (1,105 bytes): two drawings of a page draw each other. The library follows them until the stack of the process runs over, and .NET ends the process.
+  REDHAT-1531897-0.pdf (871 bytes): a packed table that names a width of twenty-seven digits. The library takes room on the stack by the sum of the widths, and that sum is no length.
+  The reader of the hub refuses both, in 573 and in 92 milliseconds, as not as the format says: each has another fault that a check of the hub finds first.
+
+THE TWO FILES THE SESSION MADE, WHICH PASS EVERY CHECK OF THE HUB
+  two drawings that draw each other, with a true table (about 900 bytes): the reader inside a process ends that process. The reader of its own: "Gatehouse could not take the text out of it: its reader stopped on this file." In 691 milliseconds.
+  a packed table with widths below zero, made from a good file of the tests (about 1,000 bytes): the same. In 171 milliseconds.
+  The tests of the repository make both files and give them to a reader of their own (tests/Gatehouse.Hub.Tests/DocumentReadingTests.cs).
+
+THE MEMORY OF THE READER, MEASURED AGAIN AFTER THE OWNER READ WHAT THE HUB ITSELF HOLDS (16 NOVEMBER, FROM 12:39 OTTAWA)
+  the most the hub held in three days, read by the owner from Azure Monitor (the metric WorkingSetBytes of the container app, the highest value): 319,619,072 bytes, which is 305 megabytes of the 512 of its container. Room: 207.
+  the 53 files whose reading took the most memory were given to readers of their own at several limits. The most memory one reader held in all, in megabytes:
+     with a collection in the background:  limit 160: 208 | limit 128: 186 | limit 112: 169 | limit 96: 143 | limit 64: 119
+     with none, as the hub does now:       limit 160: 219 | limit 128: 188 | limit 112: 160 | limit 96: 148
+  at the limit of 96 one of the 53 gets another answer than at 160: bug1978317.pdf, 16,500 characters. At 160: "It is longer than the limit for one file (12000 characters)." At 96: "It needs more memory than Gatehouse gives the reading of one file."
+  at the limit of 64 a second file is not read for its memory, so 64 is less than the files of the collection need.
+
+A FILE THAT NEEDS MORE MEMORY THAN THE READER HAS, AND WHAT THE CARD SAYS OF IT
+  the session made PDF files that are as the format says and within every bound of the hub: one page whose content is packed streams of line ends, and one sentence.
+  four streams of 15 megabytes (a file of 62 kilobytes): not read at the limits of 96 and of 160, read at 256. The tests of the repository make this file (tests/Gatehouse.Hub.Tests/DocumentReadingTests.cs).
+  the first form of the reason failed its test on 8 of 12 starts: the reader answered "It cannot be read as a PDF file: it is damaged or not as the format says." The library had caught the memory that ran out while it unpacked a stream and had given the packed bytes back.
+  since the reader watches for memory that ran out by itself: the same file, 30 starts, 30 times "It needs more memory than Gatehouse gives the reading of one file."
+
+THE SAME FILE, THE SAME ANSWER
+  with a collection in the background, two streams of 15 megabytes at the limit of 96, 30 starts: read 17 times, not read for its memory 13 times.
+  with none: 20 starts each of two streams of 10, of 12 and of 15 megabytes and of three of 15: not read, every time. 16 starts each of one stream of 15 and of 16 megabytes, two of 6, of 7 and of 8, and three of 5: read, every time. 16 starts of two streams of 9: not read, every time.
+
+ALL FILES GIVEN TO READERS OF THEIR OWN AGAIN, AS THE HUB DOES NOW: THE READER MAY HOLD 96 MEGABYTES AND COLLECTS ON THE THREAD THAT READS
+  files: 1098, and the two files made to harm
+  the reader of its own said what the reader inside the process says: 1097 of 1098. The one that differs: bug1978317.pdf, as above. It is read by neither.
+  the two files made to harm: "Gatehouse could not take the text out of it: its reader stopped on this file." In 109 and in 645 milliseconds.
+  time for one file with the start of its reader, in milliseconds, on a machine that did other work at the same time: half of the files under 494, 99 of 100 under 987, the slowest 1817
+  the process that stays stood to the end.
+
+THE TWO FILES OF CARD 634 IN A READER OF THEIR OWN
+  the PDF (2,175 bytes): the reader held 78 megabytes and used about half a second of processor time. The Word file (6,359 bytes): 46 megabytes and about a tenth of a second.
+  a reader that reads nothing, because its command line is not one the hub writes: 32 megabytes.
+  the hub has a quarter of a processor. What a reading takes there was not measured.

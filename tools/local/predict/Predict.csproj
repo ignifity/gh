@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The repository's own parser and index runner on stored copies of the pages: what a dry run
+       of the live indexer will answer, before it is run. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Harness</RootNamespace>
+    <NoWarn>$(NoWarn);CS8632;CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../src/Gatehouse.Core/*.cs" LinkBase="Core" />
+    <Compile Include="../../../src/Gatehouse.Standards/*.cs" LinkBase="Standards" />
+    <!-- The assessment store needs Npgsql, which comes from nuget: the stand ins of ../tests. -->
+    <Compile Include="../tests/Stubs.cs" Link="Stubs.cs" />
+    <ProjectReference Include="../hap/HtmlAgilityPack.csproj" />
+  </ItemGroup>
+</Project>

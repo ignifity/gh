@@ -1,0 +1,23 @@
+The first run of the indexer on the code that can retire a whole document. Workflow run 43386180937, 13 November 2026, 02:30 to 02:36 Ottawa.
+Lines of the log of the script ops/run_indexer.py, without the time of the runner. Before them the run waited for the deploy of
+pull request 259: 17 times the line "A deploy is running or waiting (1). The indexer waits, so it runs on the code just deployed.",
+then "No deploy is running."
+
+{
+  "action": "dry-run",
+  "expect": "snap-0dc5fea249299ab9",
+  "reason": "The first run of the indexer on the code that can retire a whole document (essential outcome 4A). Nothing is retired: the manifest lists no retired document. Before it fetches a page, the indexer now holds every published requirement against the documents the manifest names, and stops when one is of a document it does not name. This run shows that the published set passes that check, and that the six documents still give the pinned snapshot. It publishes nothing. What the session expects is in docs/decisions.md, written before the result."
+}
+dry run:
+  PredictedSnapshotId snap-0dc5fea249299ab9 | SnapshotId None | total 381
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 14, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+TEXTS-BEGIN: what a publish would add, 0 chunk(s)
+TEXTS-END
+REPORT-BEGIN
+{"Documents": [{"Name": "Policy on Service and Digital", "Skipped": true, "Sections": 158, "Chunks": 158, "Written": 0, "NewIds": [], "RetireIds": [], "ChangedIds": [], "Roles": {"attach": 1, "context": 146, "exclusion": 1, "judge": 10}, "Unassigned": [], "Orphans": [], "RetiredOn": null, "RetiredWhy": null, "ReplacedBy": null}, {"Name": "Directive on Automated Decision-Making", "Skipped": true, "Sections": 102, "Chunks": 99, "Written": 0, "NewIds": [], "RetireIds": [], "ChangedIds": [], "Roles": {"attach": 24, "context": 41, "drop": 3, "exclusion": 1, "gate": 2, "judge": 31}, "Unassigned": [], "Orphans": [], "RetiredOn": null, "RetiredWhy": null, "ReplacedBy": null}, {"Name": "Algorithmic Impact Assessment", "Skipped": true, "Sections": 16, "Chunks": 14, "Written": 0, "NewIds": [], "RetireIds": [], "ChangedIds": [], "Roles": {"attach": 4, "context": 5, "drop": 2, "gate": 1, "judge": 4}, "Unassigned": [], "Orphans": [], "RetiredOn": null, "RetiredWhy": null, "ReplacedBy": null}, {"Name": "AI Strategy", "Skipped": true, "Sections": 75, "Chunks": 71, "Written": 0, "NewIds": [], "RetireIds": [], "ChangedIds": [], "Roles": {"context": 64, "drop": 6, "exclusion": 1, "gate": 3, "judge": 3}, "Unassigned": [], "Orphans": [], "RetiredOn": null, "RetiredWhy": null, "ReplacedBy": null}, {"Name": "AI ethics", "Skipped": true, "Sections": 36, "Chunks": 22, "Written": 0, "NewIds": [], "RetireIds": [], "ChangedIds": [], "Roles": {"context": 8, "drop": 14, "judge": 14}, "Unassigned": [], "Orphans": [], "RetiredOn": null, "RetiredWhy": null, "ReplacedBy": null}, {"Name": "Guide on the use of generative artificial intelligence", "Skipped": true, "Sections": 56, "Chunks": 17, "Written": 0, "NewIds": [], "RetireIds": [], "ChangedIds": [], "Roles": {"attach": 1, "context": 7, "drop": 41, "judge": 9}, "Unassigned": [], "Orphans": [], "RetiredOn": null, "RetiredWhy": null, "ReplacedBy": null}], "SnapshotId": null, "PredictedSnapshotId": "snap-0dc5fea249299ab9", "TotalChunks": 381}
+REPORT-END

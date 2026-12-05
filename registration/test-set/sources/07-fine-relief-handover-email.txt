@@ -1,0 +1,25 @@
+Subject: Fwd: fine relief tool, handover
+
+Hi all, forwarding the handover note from our summer student so it is on file for the AI register. My notes are under it.
+
+Lena (Riverside)
+
+Forwarded message:
+
+Hi Lena,
+here is the handover for the fine relief tool before I go back to school.
+
+Name: Tamarack Fine Relief Triage
+What: it ranks patron requests to waive overdue fines and suggests approve or decline to the branch manager, who decides. It is advisory only!!
+How: I built it in 2025, its a text classifier trained on two years of past requests and the managers decisions.
+
+Thanks for the summer,
+Jordan
+
+My notes:
+ * pilot at Riverside and Northgate since September
+ * risk tier: Level I
+ * in the pilot, requests for less than twenty dollars that the tool marks approve are closed as approved the same day without a manager looking at them. the rest come to the manager with the suggestion on top
+ * patrons are not told that a tool is involved
+ * if a request is declined the patron can write to the library board
+ * no impact assessment has been done because its still a pilot

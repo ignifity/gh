@@ -1,0 +1,8 @@
+{
+  "snapshotId": "snap-0dc5fea249299ab9",
+  "mode": "flag",
+  "expectFlagged": [3],
+  "timeoutMinutes": 15,
+  "expectSignedIn": "4090a99295c5",
+  "reason": "A flag for card 3 alone, Gatehouse itself, at the pinned snapshot. On 24 November 2026 the pipeline sent the fresh measure of Gatehouse to the card through the results door, and the hub attached the file door-2026-11-24-247eed7ec49f.measures.json. The card was approved before, on 13 November, and the approval was bound to the files as they were, so the card must be assessed again. Qussai said yes to taking card 3 through its gates again on 24 November at 17:42 Ottawa. The script runs a preview first and asks for the flag only when the preview names card 3 and no other system. What the session expects is in docs/decisions.md, in the entry of this pull request, written before the run."
+}

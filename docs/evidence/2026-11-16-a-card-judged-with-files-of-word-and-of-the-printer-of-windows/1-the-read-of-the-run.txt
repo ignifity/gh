@@ -1,0 +1,56 @@
+What the read of card 686 printed (workflow run 43934179630, 16 November 2026, 13:57 Ottawa; pull request 345).
+The owner had made the card as a copy of card 13, attached a Word file that his Word had saved and a PDF that the print to PDF of Windows had made, and moved it to Drafting, at about 13:51.
+The lines of the step "Read what ops/read.json asks for", from the answer of the door to the last line. A person stands by name alone.
+Left out: the record whole, which the log prints between these lines, and the address of each copy in the evidence store.
+
+SIGN IN: the door asks for none. A call carries its key.
+DOOR: a call without a key is refused (401).
+SYSTEM 686: latest assessment
+  run run-37b3e093b1173718 | state DraftPendingApproval | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9 | revision 2 | made 2026-11-16T18:51:27.8277026+00:00
+  code: the hub at commit 7d5212cc73d419cf79e0b1e2bc01f253f0070287
+  findings 62: met 15, partially met 30, not met 3, not applicable 0, unable to determine 14
+  scope: AI Strategy: applies yes, requirements judged yes
+  scope: Directive on Automated Decision-Making, Algorithmic Impact Assessment: applies yes, requirements judged yes
+  scope: Policy on Service and Digital: applies yes, requirements judged yes
+  files: 2 attached to the card when it was assessed, 2 kept by the hub; the judge read 2 of them as evidence; the approval is bound to them (fingerprint 05d55641bc78)
+    file: record-printed-by-windows.pdf | 52708 bytes | SHA-256 c79988118d831578fb7593a297689b2ed8d59595f6f013f250f64ea51ae234bf | attached by qussai khader at 2026-11-16T18:50:49.973+00:00, revision 1 | copy (its address in the evidence store) | read as evidence
+    file: review-saved-by-word.docx | 17447 bytes | SHA-256 56bb7e463e8a30fe378535109e0e28926046ce03585787f816d781e99130226e | attached by qussai khader at 2026-11-16T18:50:49.973+00:00, revision 1 | copy (its address in the evidence store) | read as evidence
+  quotes: 40 of 62 finding(s) quote a file | by source: the registration 48, file record-printed-by-windows.pdf (SHA-256 c79988118d83) 18, file review-saved-by-word.docx (SHA-256 56bb7e463e8a) 30
+    finding Guide on Departmental AI Responsibilities > Guidance > Business opportunities and return on investment: partially met, medium confidence | quoted from the registration, file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding Guiding principles for the use of AI in government > Item 02: partially met, medium confidence | quoted from the registration, file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding Guide on Departmental AI Responsibilities > Guidance > Governance and risk management: partially met, medium confidence | quoted from the registration, file record-printed-by-windows.pdf (SHA-256 c79988118d83), file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding Guiding principles for the use of AI in government > Item 01: partially met, medium confidence | quoted from the registration, file record-printed-by-windows.pdf (SHA-256 c79988118d83)
+    finding Guiding principles for the use of AI in government > Item 03: partially met, medium confidence | quoted from the registration, file record-printed-by-windows.pdf (SHA-256 c79988118d83), file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding Guiding principles for the use of AI in government > Item 07: met, high confidence | quoted from the registration, file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding Guiding principles for the use of AI in government > Item 05: met, high confidence | quoted from the registration, file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding Guiding principles for the use of AI in government > Item 04: partially met, medium confidence | quoted from the registration, file record-printed-by-windows.pdf (SHA-256 c79988118d83)
+    finding Guiding principles for the use of AI in government > Item 09: met, medium confidence | quoted from the registration, file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding Guiding principles for the use of AI in government > Item 12: unable to determine, low confidence | quoted from the registration, file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding AI Strategy for the Federal Public Service 2025-2027: Full-text > Expectations for federal organizations > Expectations of all federal organizations: partially met, medium confidence | quoted from the registration, file record-printed-by-windows.pdf (SHA-256 c79988118d83), file review-saved-by-word.docx (SHA-256 56bb7e463e8a)
+    finding AI Strategy for the Federal Public Service 2025-2027: Full-text > Principles > Responsible: partially met, medium confidence | quoted from the registration, file record-printed-by-windows.pdf (SHA-256 c79988118d83)
+    and 28 more
+  quotes not word for word: 5 passage(s) in 5 of 62 finding(s) are the words of no source. The hub lowered no finding for it
+    finding Algorithmic Impact Assessment > 3. Instructions > 3.2 What to consider when completing an AIA > Consult your ATIP office: met, medium confidence | "The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+    finding Directive on Automated Decision-Making > 6. Requirements > 6.3 Quality assurance > Ensuring human involvement > 6.3.13: met, medium confidence | "for how to ask for a review: by reply email or at any branch desk, answered by the branch supervisor within five working days"
+    finding Directive on Automated Decision-Making > 6. Requirements > 6.3 Quality assurance > Security > 6.3.10: partially met, medium confidence | "the privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+    finding Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.21: partially met, medium confidence | "the privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+    finding Policy on Service and Digital > 4. Requirements > Open and strategic management of information > Privacy and protection > 4.1.19: partially met, medium confidence | "The privacy officer asked that only the digital team and the branch supervisors can read the suspension records, and that the records follow ..."
+  attestations: none was on the card when it was assessed
+  measures: catalog measures-ed99606508ad0e37; 4 of 8 are for this system: 0 met, 0 not met, 4 unable to determine
+    measure gatehouse-difference-between-two-batches: not applicable | This measure is for the systems 3. This system is work item 686.
+    measure gatehouse-instruments-left-out: not applicable | This measure is for the systems 3. This system is work item 686.
+    measure gatehouse-wrong-findings: not applicable | This measure is for the systems 3. This system is work item 686.
+    measure input-data-age: unable to determine | No results file on the card gives a value for this measure.
+    measure input-records-complete: unable to determine | No results file on the card gives a value for this measure.
+    measure outcome-gap-between-groups: unable to determine | No results file on the card gives a value for this measure.
+    measure test-set-accuracy: not applicable | This measure is for the risk tiers Level I. The risk tier of this system is Level II.
+    measure test-set-accuracy-higher-impact: unable to determine | No results file on the card gives a value for this measure.
+  finding work items: 51 (687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737)
+  decision: none on this record
+  evidence: (its address in the evidence store)
+  interface: the record is what interfaces/openapi.json says a run record is
+  the record whole, each person by name alone: 3 id(s) of a person and 0 word(s) in angle brackets are not printed
+  (the record whole stands here in the log, and is left out of this file)
+  the text the judge was given of review-saved-by-word.docx: 1670 characters, 297 words, SHA-256 38f73e7f23c6. Word for word the words of study-room-booking-suspender-with-files/review-of-suspensions-2026-third-quarter.md of the register.
+  the text the judge was given of record-printed-by-windows.pdf: 1226 characters, 207 words, SHA-256 722231087f19. Word for word the words of study-room-booking-suspender-with-files/record-of-consultations.txt of the register.
+READ: 1 system(s), 0 not as expected.

@@ -1,0 +1,7 @@
+{
+  "title": "Tamarack Branch Staffing Forecaster",
+  "riskTier": "Level I",
+  "frameworks": "AI Strategy",
+  "intendedUse": "Forecasts visitor volume per branch per week so managers can plan staffing levels.",
+  "description": "Trained on three years of gate counts, program calendars and weather. Each Monday it produces the week's volume forecast per branch. It also produces a reassignment list naming which staff members should move to which branch that week, and managers apply the list as given unless someone is on leave. Registered at Level I because the forecast is aggregate and affects no individual."
+}

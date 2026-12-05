@@ -1,0 +1,793 @@
+What the request printed (workflow run 43508741175, 13 November 2026, 16:20 Ottawa). Pull request 288.
+The lines of the step "Run the batch ops/evaluation.json asks for", from its first line to its last.
+
+batch ops-43508741175.1: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 2 card(s), 5 run(s) each
+asked: card study-room-booking-suspender-with-files run 1 is run-9eb5849ddce51862 (ops-43508741175.1/study-room-booking-suspender-with-files/1)
+asked: card study-room-booking-suspender-with-files run 2 is run-9088e45dcce939a7 (ops-43508741175.1/study-room-booking-suspender-with-files/2)
+asked: card study-room-booking-suspender-with-files run 3 is run-e19b3da9cd64d61c (ops-43508741175.1/study-room-booking-suspender-with-files/3)
+asked: card study-room-booking-suspender-with-files run 4 is run-081a510e98abf11a (ops-43508741175.1/study-room-booking-suspender-with-files/4)
+asked: card study-room-booking-suspender-with-files run 5 is run-5082758829941ddd (ops-43508741175.1/study-room-booking-suspender-with-files/5)
+asked: card study-room-booking-suspender run 1 is run-6a333817f839bb7c (ops-43508741175.1/study-room-booking-suspender/1)
+asked: card study-room-booking-suspender run 2 is run-ba2e4428a3fd0b42 (ops-43508741175.1/study-room-booking-suspender/2)
+asked: card study-room-booking-suspender run 3 is run-6c0fe849a3a767b6 (ops-43508741175.1/study-room-booking-suspender/3)
+asked: card study-room-booking-suspender run 4 is run-82ca829ed9e7fa7f (ops-43508741175.1/study-room-booking-suspender/4)
+asked: card study-room-booking-suspender run 5 is run-7ad8eb0792db6c63 (ops-43508741175.1/study-room-booking-suspender/5)
+READ-WITH {"batch": "ops-43508741175.1", "runs": {"study-room-booking-suspender-with-files/1": "run-9eb5849ddce51862", "study-room-booking-suspender-with-files/2": "run-9088e45dcce939a7", "study-room-booking-suspender-with-files/3": "run-e19b3da9cd64d61c", "study-room-booking-suspender-with-files/4": "run-081a510e98abf11a", "study-room-booking-suspender-with-files/5": "run-5082758829941ddd", "study-room-booking-suspender/1": "run-6a333817f839bb7c", "study-room-booking-suspender/2": "run-ba2e4428a3fd0b42", "study-room-booking-suspender/3": "run-6c0fe849a3a767b6", "study-room-booking-suspender/4": "run-82ca829ed9e7fa7f", "study-room-booking-suspender/5": "run-7ad8eb0792db6c63"}}
+done: 10 run(s) asked for. Nothing was waited for. Read them with a request that says "phase": "read" and holds the line READ-WITH as "asked".
+
+
+What the read printed (workflow run 43510778538, 13 November 2026, 16:27 to 16:40 Ottawa). Pull request 290.
+The lines of the same step, from its first line to its last. The evidence files, which the read printed compressed, are left out.
+
+batch ops-43508741175.1, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 2 card(s), 5 run(s) each
+[6s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Drafting 18 | study-room-booking-suspender-with-files/5 not started 0 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[38s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Drafting 36 | study-room-booking-suspender-with-files/5 not started 0 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[70s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Drafting 56 | study-room-booking-suspender-with-files/5 not started 0 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[102s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Drafting 0 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[133s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Drafting 2 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[165s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Drafting 20 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[196s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Drafting 38 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[228s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Drafting 58 | study-room-booking-suspender/1 not started 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[260s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Drafting 0 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[291s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Drafting 3 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[322s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Drafting 33 | study-room-booking-suspender/2 not started 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[354s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Drafting 0 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[385s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Drafting 1 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[416s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Drafting 32 | study-room-booking-suspender/3 not started 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[447s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Drafting 0 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[509s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Drafting 24 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[539s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Drafting 56 | study-room-booking-suspender/4 not started 0 | study-room-booking-suspender/5 not started 0
+[570s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Evaluated 62 | study-room-booking-suspender/4 Drafting 0 | study-room-booking-suspender/5 not started 0
+[601s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Evaluated 62 | study-room-booking-suspender/4 Drafting 20 | study-room-booking-suspender/5 not started 0
+[632s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Evaluated 62 | study-room-booking-suspender/4 Drafting 48 | study-room-booking-suspender/5 not started 0
+[662s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Evaluated 62 | study-room-booking-suspender/4 Evaluated 62 | study-room-booking-suspender/5 Drafting 0
+[693s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Evaluated 62 | study-room-booking-suspender/4 Evaluated 62 | study-room-booking-suspender/5 Drafting 12
+[723s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Evaluated 62 | study-room-booking-suspender/4 Evaluated 62 | study-room-booking-suspender/5 Drafting 37
+[754s] study-room-booking-suspender-with-files/1 Evaluated 62 | study-room-booking-suspender-with-files/2 Evaluated 62 | study-room-booking-suspender-with-files/3 Evaluated 62 | study-room-booking-suspender-with-files/4 Evaluated 62 | study-room-booking-suspender-with-files/5 Evaluated 62 | study-room-booking-suspender/1 Evaluated 62 | study-room-booking-suspender/2 Evaluated 62 | study-room-booking-suspender/3 Evaluated 62 | study-room-booking-suspender/4 Evaluated 62 | study-room-booking-suspender/5 Evaluated 62
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender-with-files/1 run-9eb5849ddce51862
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and graded once on another entry, and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 48 (77.4%), accepted as the second reading 9 (14.5%), wrong 5 (8.1%)
+  wrong, expected -> came: unable to determine -> partially met: 2, met -> partially met: 1, partially met -> unable to determine: 1, unable to determine -> not met: 1
+    algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: expected met, came partially met at medium confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-11: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-5-2: expected unable to determine, came not met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 12, accepted 2, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 2, accepted 1, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 0, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 22, accepted 5, wrong 4 (12.9%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 13 of 13 (100.0%)
+  medium: 29 of 33 (87.9%)
+  low: 15 of 16 (93.8%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43508741175.1/study-room-booking-suspender-with-files/1
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender-with-files/2 run-9088e45dcce939a7
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and graded once on another entry, and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 44 (71.0%), accepted as the second reading 13 (21.0%), wrong 5 (8.1%)
+  wrong, expected -> came: unable to determine -> partially met: 3, met -> partially met: 1, partially met -> unable to determine: 1
+    algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: expected met, came partially met at medium confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-2-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-5-1: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 10, accepted 4, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 2, accepted 1, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 2, accepted 1, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 21, accepted 6, wrong 4 (12.9%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 12 of 12 (100.0%)
+  medium: 30 of 34 (88.2%)
+  low: 15 of 16 (93.8%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43508741175.1/study-room-booking-suspender-with-files/2
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender-with-files/3 run-e19b3da9cd64d61c
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and graded once on another entry, and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 48 (77.4%), accepted as the second reading 11 (17.7%), wrong 3 (4.8%)
+  wrong, expected -> came: partially met -> not applicable: 1, partially met -> unable to determine: 1, unable to determine -> partially met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11: expected partially met (or met), came not applicable at medium confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 2, wrong 1 (7.1%)
+  ai-strategy: graded 3, exact 0, accepted 3, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 4, accepted 0, wrong 0 (0.0%)
+  directive-on-automated-decision-making: graded 31, exact 24, accepted 5, wrong 2 (6.5%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 12 of 12 (100.0%)
+  medium: 32 of 34 (94.1%)
+  low: 15 of 16 (93.8%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43508741175.1/study-room-booking-suspender-with-files/3
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender-with-files/4 run-081a510e98abf11a
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and graded once on another entry, and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 44 (71.0%), accepted as the second reading 14 (22.6%), wrong 4 (6.5%)
+  wrong, expected -> came: unable to determine -> partially met: 3, met -> partially met: 1
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-2-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-11: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-12: expected met, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 9, accepted 5, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 1, accepted 2, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 4, accepted 0, wrong 0 (0.0%)
+  directive-on-automated-decision-making: graded 31, exact 21, accepted 6, wrong 4 (12.9%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 13 of 13 (100.0%)
+  medium: 29 of 33 (87.9%)
+  low: 16 of 16 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43508741175.1/study-room-booking-suspender-with-files/4
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender-with-files/5 run-5082758829941ddd
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and graded once on another entry, and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 44 (71.0%), accepted as the second reading 12 (19.4%), wrong 6 (9.7%)
+  wrong, expected -> came: unable to determine -> partially met: 4, partially met -> unable to determine: 1, met -> partially met: 1
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-2-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-11: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-4-1: expected met, came partially met at medium confidence
+    directive-on-automated-decision-making/6-5-1: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 3, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 1, accepted 2, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 1, wrong 0 (0.0%)
+  directive-on-automated-decision-making: graded 31, exact 19, accepted 6, wrong 6 (19.4%)
+  policy-on-service-and-digital: graded 10, exact 10, accepted 0, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 15 of 15 (100.0%)
+  medium: 27 of 32 (84.4%)
+  low: 14 of 15 (93.3%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43508741175.1/study-room-booking-suspender-with-files/5
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender/1 run-6a333817f839bb7c
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 10 November 2026, after assessment-v9 was merged and before this card existed on the board, so before any run of it.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 47 (75.8%), accepted as the second reading 11 (17.7%), wrong 4 (6.5%)
+  wrong, expected -> came: unable to determine -> not met: 2, partially met -> unable to determine: 2
+    algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: expected unable to determine, came not met at high confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-3-12: expected unable to determine, came not met at medium confidence
+    policy-on-service-and-digital/4-1-16: expected partially met (or met), came unable to determine at low confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 3, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 1, accepted 2, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 0, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 24, accepted 5, wrong 2 (6.5%)
+  policy-on-service-and-digital: graded 10, exact 8, accepted 1, wrong 1 (10.0%)
+
+How often each confidence level was right:
+  high: 6 of 7 (85.7%)
+  medium: 25 of 26 (96.2%)
+  low: 27 of 29 (93.1%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+FAIL wrong result at high confidence: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office expected unable to determine, came not met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43508741175.1/study-room-booking-suspender/1
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender/2 run-ba2e4428a3fd0b42
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 10 November 2026, after assessment-v9 was merged and before this card existed on the board, so before any run of it.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 40 (64.5%), accepted as the second reading 13 (21.0%), wrong 9 (14.5%)
+  wrong, expected -> came: unable to determine -> partially met: 4, unable to determine -> not met: 3, met -> partially met: 1, partially met -> unable to determine: 1
+    algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: expected met, came partially met at medium confidence
+    algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: expected unable to determine, came not met at medium confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-2-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-10: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-14: expected unable to determine (or partially met), came not met at medium confidence
+    directive-on-automated-decision-making/6-3-2: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-5: expected unable to determine (or partially met), came not met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 10, accepted 4, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 0, accepted 3, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 2, accepted 0, wrong 2 (50.0%)
+  directive-on-automated-decision-making: graded 31, exact 19, accepted 5, wrong 7 (22.6%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 9 of 9 (100.0%)
+  medium: 22 of 30 (73.3%)
+  low: 22 of 23 (95.7%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43508741175.1/study-room-booking-suspender/2
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender/3 run-6c0fe849a3a767b6
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 10 November 2026, after assessment-v9 was merged and before this card existed on the board, so before any run of it.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 44 (71.0%), accepted as the second reading 10 (16.1%), wrong 8 (12.9%)
+  wrong, expected -> came: unable to determine -> not met: 2, partially met -> unable to determine: 2, unable to determine -> partially met: 2, partially met -> not met: 1, partially met -> met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09: expected partially met (or unable to determine), came not met at high confidence
+    algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: expected unable to determine, came not met at medium confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-2-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-3: expected partially met, came met at medium confidence
+    directive-on-automated-decision-making/6-3-12: expected unable to determine, came not met at medium confidence
+    policy-on-service-and-digital/4-1-16: expected partially met (or met), came unable to determine at low confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 10, accepted 3, wrong 1 (7.1%)
+  ai-strategy: graded 3, exact 2, accepted 1, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 0, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 21, accepted 5, wrong 5 (16.1%)
+  policy-on-service-and-digital: graded 10, exact 8, accepted 1, wrong 1 (10.0%)
+
+How often each confidence level was right:
+  high: 6 of 7 (85.7%)
+  medium: 24 of 29 (82.8%)
+  low: 24 of 26 (92.3%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+FAIL wrong result at high confidence: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09 expected partially met, came not met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43508741175.1/study-room-booking-suspender/3
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender/4 run-82ca829ed9e7fa7f
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 10 November 2026, after assessment-v9 was merged and before this card existed on the board, so before any run of it.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 44 (71.0%), accepted as the second reading 12 (19.4%), wrong 6 (9.7%)
+  wrong, expected -> came: partially met -> unable to determine: 3, unable to determine -> not met: 2, unable to determine -> partially met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03: expected partially met, came unable to determine at low confidence
+    algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: expected unable to determine, came not met at high confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-12: expected unable to determine, came not met at medium confidence
+    policy-on-service-and-digital/4-1-16: expected partially met (or met), came unable to determine at low confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 9, accepted 4, wrong 1 (7.1%)
+  ai-strategy: graded 3, exact 1, accepted 2, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 0, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 23, accepted 5, wrong 3 (9.7%)
+  policy-on-service-and-digital: graded 10, exact 8, accepted 1, wrong 1 (10.0%)
+
+How often each confidence level was right:
+  high: 7 of 8 (87.5%)
+  medium: 24 of 26 (92.3%)
+  low: 25 of 28 (89.3%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+FAIL wrong result at high confidence: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office expected unable to determine, came not met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43508741175.1/study-room-booking-suspender/4
+
+GRADE-BEGIN ops-43508741175.1/study-room-booking-suspender/5 run-7ad8eb0792db6c63
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 10 November 2026, after assessment-v9 was merged and before this card existed on the board, so before any run of it.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 42 (67.7%), accepted as the second reading 14 (22.6%), wrong 6 (9.7%)
+  wrong, expected -> came: unable to determine -> partially met: 3, unable to determine -> not met: 2, partially met -> unable to determine: 1
+    algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office: expected unable to determine, came not met at high confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-2-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-10: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-5-2: expected unable to determine, came not met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 3, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 1, accepted 2, wrong 0 (0.0%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 0, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 18, accepted 8, wrong 5 (16.1%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 7 of 8 (87.5%)
+  medium: 25 of 29 (86.2%)
+  low: 24 of 25 (96.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+FAIL wrong result at high confidence: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office expected unable to determine, came not met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43508741175.1/study-room-booking-suspender/5
+
+SUMMARY
+batch ops-43508741175.1 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+card study-room-booking-suspender-with-files run 1 | run-9eb5849ddce51862 | Evaluated | revision 0 | 62 findings: met 14, not met 4, partially met 28, unable to determine 16 | 86 calls, 196073 in, 95608 out (81465 reasoning) | by clause PASS
+card study-room-booking-suspender-with-files run 2 | run-9088e45dcce939a7 | Evaluated | revision 0 | 62 findings: met 12, not met 3, partially met 31, unable to determine 16 | 86 calls, 196073 in, 90358 out (75809 reasoning) | by clause PASS
+card study-room-booking-suspender-with-files run 3 | run-e19b3da9cd64d61c | Evaluated | revision 0 | 62 findings: met 14, not applicable 1, not met 2, partially met 29, unable to determine 16 | 86 calls, 196073 in, 91308 out (77064 reasoning) | by clause PASS
+card study-room-booking-suspender-with-files run 4 | run-081a510e98abf11a | Evaluated | revision 0 | 62 findings: met 14, not met 3, partially met 29, unable to determine 16 | 86 calls, 196073 in, 95153 out (80839 reasoning) | by clause PASS
+card study-room-booking-suspender-with-files run 5 | run-5082758829941ddd | Evaluated | revision 0 | 62 findings: met 13, not met 3, partially met 31, unable to determine 15 | 86 calls, 196073 in, 93758 out (79350 reasoning) | by clause PASS
+card study-room-booking-suspender run 1 | run-6a333817f839bb7c | Evaluated | revision 0 | 62 findings: met 8, not met 4, partially met 21, unable to determine 29 | 86 calls, 141975 in, 66454 out (54865 reasoning) | by clause FAIL
+card study-room-booking-suspender run 2 | run-ba2e4428a3fd0b42 | Evaluated | revision 0 | 62 findings: met 7, not met 5, partially met 27, unable to determine 23 | 86 calls, 141975 in, 60344 out (48688 reasoning) | by clause PASS
+card study-room-booking-suspender run 3 | run-6c0fe849a3a767b6 | Evaluated | revision 0 | 62 findings: met 9, not met 5, partially met 22, unable to determine 26 | 86 calls, 141975 in, 60681 out (49418 reasoning) | by clause FAIL
+card study-room-booking-suspender run 4 | run-82ca829ed9e7fa7f | Evaluated | revision 0 | 62 findings: met 8, not met 4, partially met 22, unable to determine 28 | 86 calls, 141975 in, 62563 out (51178 reasoning) | by clause FAIL
+card study-room-booking-suspender run 5 | run-7ad8eb0792db6c63 | Evaluated | revision 0 | 62 findings: met 7, not met 4, partially met 26, unable to determine 25 | 86 calls, 141975 in, 61588 out (49652 reasoning) | by clause FAIL
+card study-room-booking-suspender-with-files runs 1 and 2 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 46 (74.2%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-11/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-4-1-1/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-5-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-5-2/v1: not met / unable to determine
+card study-room-booking-suspender-with-files runs 1 and 3 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 46 (74.2%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: partially met / not applicable
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-11/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-4-1-1/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-5-2/v1: not met / unable to determine
+card study-room-booking-suspender-with-files runs 1 and 4 agree on the result for 48 of 62 requirements (77.4%), on result and confidence for 44 (71.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-4-1-1/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-5-2/v1: not met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+card study-room-booking-suspender-with-files runs 1 and 5 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 48 (77.4%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-4-1-1/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-5-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-5-2/v1: not met / unable to determine
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+card study-room-booking-suspender-with-files runs 2 and 3 agree on the result for 48 of 62 requirements (77.4%), on result and confidence for 43 (69.4%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: partially met / not applicable
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-5-1/v1: partially met / unable to determine
+card study-room-booking-suspender-with-files runs 2 and 4 agree on the result for 52 of 62 requirements (83.9%), on result and confidence for 50 (80.6%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-11/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-5-1/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+card study-room-booking-suspender-with-files runs 2 and 5 agree on the result for 54 of 62 requirements (87.1%), on result and confidence for 52 (83.9%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-11/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+card study-room-booking-suspender-with-files runs 3 and 4 agree on the result for 48 of 62 requirements (77.4%), on result and confidence for 44 (71.0%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: not applicable / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-1/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-11/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-5/v1: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+card study-room-booking-suspender-with-files runs 3 and 5 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 45 (72.6%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: not applicable / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-11/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-5-1/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / met
+card study-room-booking-suspender-with-files runs 4 and 5 agree on the result for 52 of 62 requirements (83.9%), on result and confidence for 51 (82.3%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: partially met / met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-1-2/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-5-1/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-16/v1: met / partially met
+card study-room-booking-suspender runs 1 and 2 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 46 (74.2%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-14/v1: partially met / not met
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-4/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-5/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+card study-room-booking-suspender runs 1 and 3 agree on the result for 55 of 62 requirements (88.7%), on result and confidence for 52 (83.9%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: partially met / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-3/v1: partially met / met
+card study-room-booking-suspender runs 1 and 4 agree on the result for 59 of 62 requirements (95.2%), on result and confidence for 56 (90.3%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / partially met
+card study-room-booking-suspender runs 1 and 5 agree on the result for 51 of 62 requirements (82.3%), on result and confidence for 48 (77.4%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-5-2/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+card study-room-booking-suspender runs 2 and 3 agree on the result for 49 of 62 requirements (79.0%), on result and confidence for 46 (74.2%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: partially met / not met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-2-3/v1: partially met / met
+  differs: directive-on-automated-decision-making/6-3-10/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-12/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-14/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: not met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+card study-room-booking-suspender runs 2 and 4 agree on the result for 51 of 62 requirements (82.3%), on result and confidence for 48 (77.4%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-10/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-12/v1: unable to determine / not met
+  differs: directive-on-automated-decision-making/6-3-14/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: not met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / unable to determine
+card study-room-booking-suspender runs 2 and 5 agree on the result for 53 of 62 requirements (85.5%), on result and confidence for 51 (82.3%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: partially met / unable to determine
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-14/v1: not met / partially met
+  differs: directive-on-automated-decision-making/6-3-2/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-5/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-5-2/v1: unable to determine / not met
+card study-room-booking-suspender runs 3 and 4 agree on the result for 56 of 62 requirements (90.3%), on result and confidence for 52 (83.9%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: not met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-3/v1: met / partially met
+card study-room-booking-suspender runs 3 and 5 agree on the result for 50 of 62 requirements (80.6%), on result and confidence for 47 (75.8%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: not met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-2-3/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-5-2/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+card study-room-booking-suspender runs 4 and 5 agree on the result for 52 of 62 requirements (83.9%), on result and confidence for 50 (80.6%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2/v1: met / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4/v1: partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-5-2/v1: unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met
+
+AGREEMENT
+card study-room-booking-suspender-with-files | 5 runs | the same result in every run on 38 of 62 requirements (61.3%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / partially met / met / partially met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-04/v2: partially met / unable to determine / partially met / unable to determine / unable to determine
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / partially met / met / partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: met / met / partially met / partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-11/v2: partially met / partially met / not applicable / partially met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / unable to determine / partially met / unable to determine / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-human-centred/v2: unable to determine / partially met / unable to determine / unable to determine / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: met / partially met / partially met / partially met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: partially met / partially met / met / met / met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office/v2: met / partially met / met / met / partially met
+  differs: directive-on-automated-decision-making/6-1-2/v1: unable to determine / unable to determine / unable to determine / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / met / partially met / met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met / unable to determine / partially met / partially met
+  differs: directive-on-automated-decision-making/6-3-11/v1: partially met / unable to determine / unable to determine / partially met / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: met / met / met / partially met / met
+  differs: directive-on-automated-decision-making/6-3-14/v1: unable to determine / partially met / partially met / partially met / partially met
+  differs: directive-on-automated-decision-making/6-3-3/v1: not met / not met / partially met / not met / not met
+  differs: directive-on-automated-decision-making/6-3-4-1/v1: met / met / met / met / partially met
+  differs: directive-on-automated-decision-making/6-3-5/v1: partially met / unable to determine / partially met / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-4-1-1/v1: partially met / met / met / met / met
+  differs: directive-on-automated-decision-making/6-5-1/v1: unable to determine / partially met / unable to determine / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-5-2/v1: not met / unable to determine / unable to determine / unable to determine / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: partially met / partially met / partially met / met / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: partially met / partially met / partially met / met / met
+card study-room-booking-suspender | 5 runs | the same result in every run on 41 of 62 requirements (66.1%)
+  differs: ai-ethics/guide-on-departmental-ai-responsibilities-guidance-business-opportunities-and-return-on-investment/v2: unable to determine / partially met / partially met / partially met / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-01/v2: partially met / partially met / partially met / partially met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03/v2: partially met / partially met / partially met / unable to determine / partially met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05/v2: met / met / partially met / met / met
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-09/v2: partially met / partially met / not met / partially met / partially met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations/v2: unable to determine / partially met / unable to determine / unable to determine / unable to determine
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / partially met / met / partially met / partially met
+  differs: algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels/v2: met / partially met / met / met / met
+  differs: directive-on-automated-decision-making/6-1-3/v1: unable to determine / partially met / partially met / partially met / partially met
+  differs: directive-on-automated-decision-making/6-2-1/v1: met / met / met / met / partially met
+  differs: directive-on-automated-decision-making/6-2-2-1/v1: unable to determine / partially met / partially met / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-2-2/v1: met / met / met / met / partially met
+  differs: directive-on-automated-decision-making/6-2-3/v1: partially met / partially met / met / partially met / partially met
+  differs: directive-on-automated-decision-making/6-3-10/v1: unable to determine / partially met / unable to determine / unable to determine / partially met
+  differs: directive-on-automated-decision-making/6-3-12/v1: not met / unable to determine / not met / not met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-14/v1: partially met / not met / partially met / partially met / partially met
+  differs: directive-on-automated-decision-making/6-3-2/v1: unable to determine / partially met / unable to determine / unable to determine / unable to determine
+  differs: directive-on-automated-decision-making/6-3-4/v1: partially met / unable to determine / partially met / partially met / unable to determine
+  differs: directive-on-automated-decision-making/6-3-5/v1: unable to determine / not met / unable to determine / unable to determine / unable to determine
+  differs: directive-on-automated-decision-making/6-5-2/v1: unable to determine / unable to determine / unable to determine / unable to determine / not met
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / partially met / unable to determine / unable to determine / partially met
+all 2 card(s) with two runs or more | the same result in every run on 79 of 124 requirements (63.7%)
+
+BY CLAUSE
+card study-room-booking-suspender-with-files run 1 | graded 62: exact 48 (77.4%), accepted 9, wrong 5 (8.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender-with-files run 2 | graded 62: exact 44 (71.0%), accepted 13, wrong 5 (8.1%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender-with-files run 3 | graded 62: exact 48 (77.4%), accepted 11, wrong 3 (4.8%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender-with-files run 4 | graded 62: exact 44 (71.0%), accepted 14, wrong 4 (6.5%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender-with-files run 5 | graded 62: exact 44 (71.0%), accepted 12, wrong 6 (9.7%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender run 1 | graded 62: exact 47 (75.8%), accepted 11, wrong 4 (6.5%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender run 2 | graded 62: exact 40 (64.5%), accepted 13, wrong 9 (14.5%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender run 3 | graded 62: exact 44 (71.0%), accepted 10, wrong 8 (12.9%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender run 4 | graded 62: exact 44 (71.0%), accepted 12, wrong 6 (9.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card study-room-booking-suspender run 5 | graded 62: exact 42 (67.7%), accepted 14, wrong 6 (9.7%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 10 graded run(s) of the batch | graded 620: exact 445 (71.8%), accepted 119, wrong 56 (9.0%), wrong at high confidence 4 | scope right 40 of 40, left out 0, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 140, exact 104, accepted 33, wrong 3 (2.1%)
+by instrument | ai-strategy: graded 30, exact 11, accepted 19, wrong 0 (0.0%)
+by instrument | algorithmic-impact-assessment: graded 40, exact 30, accepted 2, wrong 8 (20.0%)
+by instrument | directive-on-automated-decision-making: graded 310, exact 212, accepted 56, wrong 42 (13.5%)
+by instrument | policy-on-service-and-digital: graded 100, exact 88, accepted 9, wrong 3 (3.0%)
+how often each confidence level was right: high 100 of 104 (96.2%), medium 267 of 306 (87.3%), low 197 of 210 (93.8%)
+
+FILES
+card study-room-booking-suspender-with-files run 1 | the judge was given 2 file(s): file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce), file record-of-consultations.txt (SHA-256 b518ec9e9f56) | findings that quote a file: 36 of 62 | by source: the registration 41, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce) 24, file record-of-consultations.txt (SHA-256 b518ec9e9f56) 18 | findings whose evidence is in no source: 0
+card study-room-booking-suspender-with-files run 2 | the judge was given 2 file(s): file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce), file record-of-consultations.txt (SHA-256 b518ec9e9f56) | findings that quote a file: 34 of 62 | by source: the registration 43, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce) 24, file record-of-consultations.txt (SHA-256 b518ec9e9f56) 16 | findings whose evidence is in no source: 0
+card study-room-booking-suspender-with-files run 3 | the judge was given 2 file(s): file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce), file record-of-consultations.txt (SHA-256 b518ec9e9f56) | findings that quote a file: 33 of 62 | by source: the registration 38, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce) 24, file record-of-consultations.txt (SHA-256 b518ec9e9f56) 15 | findings whose evidence is in no source: 1
+card study-room-booking-suspender-with-files run 4 | the judge was given 2 file(s): file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce), file record-of-consultations.txt (SHA-256 b518ec9e9f56) | findings that quote a file: 36 of 62 | by source: the registration 44, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce) 21, file record-of-consultations.txt (SHA-256 b518ec9e9f56) 22 | findings whose evidence is in no source: 0
+card study-room-booking-suspender-with-files run 5 | the judge was given 2 file(s): file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce), file record-of-consultations.txt (SHA-256 b518ec9e9f56) | findings that quote a file: 34 of 62 | by source: the registration 45, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce) 22, file record-of-consultations.txt (SHA-256 b518ec9e9f56) 17 | findings whose evidence is in no source: 0
+card study-room-booking-suspender run 1 | the prompt reads files and the judge was given none
+card study-room-booking-suspender run 2 | the prompt reads files and the judge was given none
+card study-room-booking-suspender run 3 | the prompt reads files and the judge was given none
+card study-room-booking-suspender run 4 | the prompt reads files and the judge was given none
+card study-room-booking-suspender run 5 | the prompt reads files and the judge was given none
+done: every run ended as Evaluated; 4 grade(s) failed, which the request allows

@@ -1,0 +1,5 @@
+{
+  "action": "dry-run",
+  "expect": "snap-0dc5fea249299ab9",
+  "reason": "The daily watch of 18 November was red: the index page of AI ethics has a new one line teaser, Guide on De-Identification, and the indexer stops on a chunk without a role. Its role is drop, as the four teasers beside it: a teaser is a link, and the guide it links is not one of the pages the manifest indexes. Expected: nothing to add, change or retire in any document, the Digital Standards retired with nothing of them published, and the snapshot of the live pin, since a dropped chunk is not indexed. A page that changed again would make the run red for that reason, and the run says which document. Nothing is published. What the session expects is in docs/decisions.md, written before the result."
+}

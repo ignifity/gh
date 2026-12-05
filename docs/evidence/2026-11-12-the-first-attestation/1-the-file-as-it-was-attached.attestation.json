@@ -1,0 +1,6 @@
+{
+  "system": 3,
+  "requirement": "ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2",
+  "statement": "CloudAgile tests Gatehouse in a controlled environment before a change goes live: a resource group for development, a register of invented AI systems with expected findings, and graded batches of assessments that run before a new prompt version is used. No real system and no personal information is used in these tests.",
+  "validUntil": "2027-05-12"
+}

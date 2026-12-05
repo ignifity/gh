@@ -1,0 +1,14 @@
+The measured results of Gatehouse, sent through the results door for its own card. Workflow run 43244903294, 12 November 2026, 10:10 Ottawa.
+Lines of the log of the script ops/run_results.py, without the time of the runner.
+
+reason: The first delivery through the results door: the measured results of Gatehouse of 11 November 2026, for its own card (expectations a to g of the log entry of 12 November).
+DOOR: a request without a key is refused (401).
+sent: results for work item 3 are delivery run-1fa2b2efe9fbd50a (ops-43244903294.1); the door named the file door-2026-11-11-ca1e6c2453e9.measures.json, SHA-256 ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286
+[0s] not started
+[52s] Checked
+
+DELIVERY run-1fa2b2efe9fbd50a: Checked; sent by results workflow, run 43244903294; the hub at commit 639db21b64c5b9f5d6b7bee08fb48327a5795604
+  interface: the record is what interfaces/openapi.json says a run record is
+ATTACHED: door-2026-11-11-ca1e6c2453e9.measures.json to the card of work item 3, 458 bytes, SHA-256 ca1e6c2453e9a038b76b58a38666358bf7a073971ce227de352cd756acb8a286.
+NEXT: the next assessment of the card holds the file against the measures of the organization. An approval of the card made before no longer covers it: a check of the register names the card.
+done

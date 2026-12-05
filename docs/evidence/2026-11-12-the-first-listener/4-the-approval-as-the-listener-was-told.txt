@@ -1,0 +1,10 @@
+The second read of the queue of the listener, after the approval of card 3. Workflow run 43297467212, 12 November 2026, 15:09 Ottawa.
+Lines of the log of the script ops/run_events.py, without the time of the runner. The times in the lines are UTC.
+
+EVENTS of the listener pipeline. Why: The second read of the queue of the listener. The owner decided on card 3 on 12 November at about 15:00, so the queue should hold the event of that decision. A system that follows Gatehouse wants this event more than any other: a named person approved an assessment. The pipeline reads the queue the way that system would. What the session expects is in docs/decisions.md, written before the result.
+QUEUE: a call without a token is refused (401).
+EVENT 1: GateApproved | workitems/3/revisions/19 | work item 3, revision 19 | from Awaiting approval to Approved | by qussai khader | at 2026-11-12T20:02:58.8796435+00:00 | event 0b6eba5d-541
+  interface: the event is what interfaces/events/gatehouse-event.schema.json says an event is
+  taken off the queue
+EXPECTED: GateApproved of work item 3: found, event 1
+EVENTS: 1 read from the queue of pipeline, 1 as the interface says, 1 taken off the queue. 1 of 1 expected found.

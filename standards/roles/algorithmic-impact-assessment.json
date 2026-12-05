@@ -1,0 +1,22 @@
+{
+  "document": "Algorithmic Impact Assessment",
+  "comment": "The role of every chunk the pages of this document produce: judge, gate, exclusion, attach, context or drop. Reviewed and changed by pull request; the indexer refuses to publish a chunk this file does not name (docs/standards.md). The notes are ours, not the instrument's words.",
+  "chunks": [
+    {"name": "algorithmic-impact-assessment-on-this-page", "role": "drop", "note": "table of contents"},
+    {"name": "algorithmic-impact-assessment-1-introduction", "role": "gate", "to": ["directive-on-automated-decision-making/1-2", "directive-on-automated-decision-making/5-1", "directive-on-automated-decision-making/5-2"], "note": "the tool supports the Directive and has no scope clause of its own, so its scope follows the Directive's: one decision for both. What the tool is: 65 risk and 41 mitigation questions. The questions are not on this page"},
+    {"name": "algorithmic-impact-assessment-2-using-and-scoring-the-assessment", "role": "context"},
+    {"name": "algorithmic-impact-assessment-2-using-and-scoring-the-assessment-tables-1-1-to-1-6-risk-areas", "role": "context", "note": "risk areas. Table cells are read twice"},
+    {"name": "algorithmic-impact-assessment-2-using-and-scoring-the-assessment-tables-2-1-and-2-2-mitigation-areas", "role": "context", "note": "mitigation areas"},
+    {"name": "algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-1-scoring", "role": "context", "note": "scoring rule. 20 lines are read twice"},
+    {"name": "algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels", "role": "judge", "note": "the level check: does the registered risk tier match the level the facts support. 8 lines are read twice"},
+    {"name": "algorithmic-impact-assessment-3-instructions", "role": "context", "note": "overview of the instructions"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-1-when-to-complete-the-aia", "role": "judge", "note": "complete at design, again before production, then publish"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-1-when-to-complete-the-aia-reviewing-and-updating-the-aia", "role": "attach", "to": ["directive-on-automated-decision-making/6-1-3"], "note": "explains clause 6.1.3 of the Directive"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-collect-information-about-your-project", "role": "judge", "note": "the information a project must hold: a completeness check of the registration"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-consult-your-atip-office", "role": "judge", "note": "privacy office consulted; applies when personal information is used"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-engage-with-legal-services", "role": "attach", "to": ["directive-on-automated-decision-making/6-3-12"], "note": "explains clause 6.3.12 of the Directive"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-engage-gender-based-analysis-plus-experts", "role": "attach", "to": ["directive-on-automated-decision-making/6-3-8"], "note": "explains clause 6.3.8 of the Directive"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-2-what-to-consider-when-completing-an-aia-contact-tbs-s-office-of-the-chief-information-officer", "role": "drop", "note": "contact"},
+    {"name": "algorithmic-impact-assessment-3-instructions-3-3-publishing-the-aia", "role": "attach", "to": ["directive-on-automated-decision-making/6-1-1"], "note": "explains clause 6.1.1 of the Directive"}
+  ]
+}

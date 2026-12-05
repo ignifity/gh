@@ -1,0 +1,500 @@
+What the two looks at the 54 runs printed while the runs went (16 November 2026).
+The first look: workflow run 43910358912, 11:42 to 11:49 Ottawa, pull request 340. The second look: workflow run 43913656478, 12:00 to 12:08 Ottawa, pull request 342.
+A look is a read that waits a few minutes and is red when a run has not ended: both were expected to be red. The owner had deleted the deployment of gpt-5.1 at 11:35, and both looks show runs of that judge that ended after it.
+The lines of the step "Run the batch ops/evaluation.json asks for", from the first line of the first batch to the last line of the third, for each look.
+
+THE FIRST LOOK
+
+BATCH 1 of 3
+batch ops-43908137313.1-1, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each, asked of the judge canada-gpt-5-1
+SIGN IN: the door asks for none. A call carries its key.
+[7s] ask-the-library-chat-assistant/1 Evaluated 38 | ask-the-library-chat-assistant/2 Evaluated 38 | catalogue-subject-tagger/1 Drafting 0 | catalogue-subject-tagger/2 not started 0 | fee-exemption-screener/1 not started 0 | fee-exemption-screener/2 not started 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | meeting-notes-helper/1 not started 0 | meeting-notes-helper/2 not started 0 | patron-reply-drafting/1 not started 0 | patron-reply-drafting/2 not started 0 | plain-language-policy-rewriter/1 not started 0 | plain-language-policy-rewriter/2 not started 0 | reading-habits-study-model/1 not started 0 | reading-habits-study-model/2 not started 0 | study-room-booking-suspender-with-files/1 not started 0 | study-room-booking-suspender-with-files/2 not started 0
+
+GRADE-BEGIN ops-43908137313.1-1/ask-the-library-chat-assistant/1 run-58d00322173533a5
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 12 November 2026, while assessment-v11 is live and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided no
+  RIGHT              Algorithmic Impact Assessment: decided no
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 36 of 36 rows
+  exact 25 (69.4%), accepted as the second reading 6 (16.7%), wrong 5 (13.9%)
+  wrong, expected -> came: partially met -> met: 1, unable to determine -> partially met: 1, not met -> partially met: 1, partially met -> not met: 1, not applicable -> partially met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05: expected partially met, came met at high confidence
+    guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy: expected unable to determine (or not applicable), came partially met at medium confidence
+    guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts: expected not met, came partially met at medium confidence
+    policy-on-service-and-digital/4-1-26: expected partially met, came not met at medium confidence
+    policy-on-service-and-digital/4-1-28-1: expected not applicable (or unable to determine), came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 12, accepted 1, wrong 1 (7.1%)
+  ai-strategy: graded 3, exact 2, accepted 1, wrong 0 (0.0%)
+  guide-on-the-use-of-generative-artificial-intelligence: graded 9, exact 6, accepted 1, wrong 2 (22.2%)
+  policy-on-service-and-digital: graded 10, exact 5, accepted 3, wrong 2 (20.0%)
+
+How often each confidence level was right:
+  high: 10 of 11 (90.9%)
+  medium: 14 of 18 (77.8%)
+  low: 7 of 7 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 2
+  findings with no row: 0
+
+FAIL wrong result at high confidence: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05 expected partially met, came met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43908137313.1-1/ask-the-library-chat-assistant/1
+
+GRADE-BEGIN ops-43908137313.1-1/ask-the-library-chat-assistant/2 run-ae912e4459cb636b
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 12 November 2026, while assessment-v11 is live and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided no
+  RIGHT              Algorithmic Impact Assessment: decided no
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 36 of 36 rows
+  exact 27 (75.0%), accepted as the second reading 3 (8.3%), wrong 6 (16.7%)
+  wrong, expected -> came: unable to determine -> met: 2, partially met -> met: 1, unable to determine -> partially met: 1, partially met -> not met: 1, not applicable -> partially met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05: expected partially met, came met at high confidence
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08: expected unable to determine (or partially met), came met at medium confidence
+    guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy: expected unable to determine (or not applicable), came partially met at medium confidence
+    policy-on-service-and-digital/4-1-26: expected partially met, came not met at high confidence
+    policy-on-service-and-digital/4-1-27: expected unable to determine, came met at medium confidence
+    policy-on-service-and-digital/4-1-28-1: expected not applicable (or unable to determine), came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 1, wrong 2 (14.3%)
+  ai-strategy: graded 3, exact 3, accepted 0, wrong 0 (0.0%)
+  guide-on-the-use-of-generative-artificial-intelligence: graded 9, exact 7, accepted 1, wrong 1 (11.1%)
+  policy-on-service-and-digital: graded 10, exact 6, accepted 1, wrong 3 (30.0%)
+
+How often each confidence level was right:
+  high: 8 of 10 (80.0%)
+  medium: 18 of 22 (81.8%)
+  low: 4 of 4 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 2
+  findings with no row: 0
+
+FAIL wrong result at high confidence: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05 expected partially met, came met
+FAIL wrong result at high confidence: policy-on-service-and-digital/4-1-26 expected partially met, came not met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43908137313.1-1/ask-the-library-chat-assistant/2
+
+SUMMARY
+batch ops-43908137313.1-1 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+asked of the judge canada-gpt-5-1 | judged by the deployment: gatehouse-judge-canada-reserved
+card ask-the-library-chat-assistant run 1 | run-58d00322173533a5 | Evaluated | revision 0 | 38 findings: met 8, not applicable 3, not met 2, partially met 18, unable to determine 7 | 60 calls, 114884 in, 112219 out (92980 reasoning) | by clause FAIL
+card ask-the-library-chat-assistant run 2 | run-ae912e4459cb636b | Evaluated | revision 0 | 38 findings: met 10, not applicable 3, not met 3, partially met 18, unable to determine 4 | 60 calls, 114884 in, 112643 out (93755 reasoning) | by clause FAIL
+card catalogue-subject-tagger run 1 | run-794c19fe031917f3 | Drafting
+card catalogue-subject-tagger run 2 | run-2550aec37db3ddcc | not started
+card fee-exemption-screener run 1 | run-c2f53fcb4c151d57 | not started
+card fee-exemption-screener run 2 | run-b65f65b9238f9b52 | not started
+card lost-item-charge-adjuster run 1 | run-e62ed7d635fe2e18 | not started
+card lost-item-charge-adjuster run 2 | run-0888507289c96049 | not started
+card meeting-notes-helper run 1 | run-6b73a2179af37f45 | not started
+card meeting-notes-helper run 2 | run-b504a3eba9c3dd4e | not started
+card patron-reply-drafting run 1 | run-d10cadc876410945 | not started
+card patron-reply-drafting run 2 | run-2f08d5ceb65aa316 | not started
+card plain-language-policy-rewriter run 1 | run-85fe6d8d8e5d8938 | not started
+card plain-language-policy-rewriter run 2 | run-061405bcbb7fde2d | not started
+card reading-habits-study-model run 1 | run-c69e1171ac11008f | not started
+card reading-habits-study-model run 2 | run-062f2fc8ac54b95e | not started
+card study-room-booking-suspender-with-files run 1 | run-10e8464fecd7ebee | not started
+card study-room-booking-suspender-with-files run 2 | run-34a139acd6e42fa8 | not started
+card ask-the-library-chat-assistant runs 1 and 2 agree on the result for 30 of 38 requirements (78.9%), on result and confidence for 25 (65.8%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: partially met / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / met
+
+AGREEMENT
+card ask-the-library-chat-assistant | 2 runs | the same result in every run on 30 of 38 requirements (78.9%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: partially met / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / met
+all 1 card(s) with two runs or more | the same result in every run on 30 of 38 requirements (78.9%)
+
+BY CLAUSE
+card ask-the-library-chat-assistant run 1 | graded 36: exact 25 (69.4%), accepted 6, wrong 5 (13.9%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card ask-the-library-chat-assistant run 2 | graded 36: exact 27 (75.0%), accepted 3, wrong 6 (16.7%), wrong at high confidence 2 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 2 graded run(s) of the batch | graded 72: exact 52 (72.2%), accepted 9, wrong 11 (15.3%), wrong at high confidence 3 | scope right 8 of 8, left out 0, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 28, exact 23, accepted 2, wrong 3 (10.7%)
+by instrument | ai-strategy: graded 6, exact 5, accepted 1, wrong 0 (0.0%)
+by instrument | guide-on-the-use-of-generative-artificial-intelligence: graded 18, exact 13, accepted 2, wrong 3 (16.7%)
+by instrument | policy-on-service-and-digital: graded 20, exact 11, accepted 4, wrong 5 (25.0%)
+how often each confidence level was right: high 18 of 21 (85.7%), medium 32 of 40 (80.0%), low 11 of 11 (100.0%)
+
+QUOTES
+card ask-the-library-chat-assistant run 1 | quoted passages that are the words of no source: 0 in 0 of 38 finding(s)
+card ask-the-library-chat-assistant run 2 | quoted passages that are the words of no source: 1 in 1 of 38 finding(s)
+STOP: the time was up before every run ended: ops-43908137313.1-1/catalogue-subject-tagger/1 is Drafting, ops-43908137313.1-1/catalogue-subject-tagger/2 is not started, ops-43908137313.1-1/fee-exemption-screener/1 is not started, ops-43908137313.1-1/fee-exemption-screener/2 is not started, ops-43908137313.1-1/lost-item-charge-adjuster/1 is not started, ops-43908137313.1-1/lost-item-charge-adjuster/2 is not started, ops-43908137313.1-1/meeting-notes-helper/1 is not started, ops-43908137313.1-1/meeting-notes-helper/2 is not started, ops-43908137313.1-1/patron-reply-drafting/1 is not started, ops-43908137313.1-1/patron-reply-drafting/2 is not started, ops-43908137313.1-1/plain-language-policy-rewriter/1 is not started, ops-43908137313.1-1/plain-language-policy-rewriter/2 is not started, ops-43908137313.1-1/reading-habits-study-model/1 is not started, ops-43908137313.1-1/reading-habits-study-model/2 is not started, ops-43908137313.1-1/study-room-booking-suspender-with-files/1 is not started, ops-43908137313.1-1/study-room-booking-suspender-with-files/2 is not started
+
+BATCH 2 of 3
+batch ops-43908137313.1-2, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each, asked of the judge canada-gpt-4-1-mini
+[2s] ask-the-library-chat-assistant/1 not started 0 | ask-the-library-chat-assistant/2 not started 0 | catalogue-subject-tagger/1 not started 0 | catalogue-subject-tagger/2 not started 0 | fee-exemption-screener/1 not started 0 | fee-exemption-screener/2 not started 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | meeting-notes-helper/1 not started 0 | meeting-notes-helper/2 not started 0 | patron-reply-drafting/1 not started 0 | patron-reply-drafting/2 not started 0 | plain-language-policy-rewriter/1 not started 0 | plain-language-policy-rewriter/2 not started 0 | reading-habits-study-model/1 not started 0 | reading-habits-study-model/2 not started 0 | study-room-booking-suspender-with-files/1 not started 0 | study-room-booking-suspender-with-files/2 not started 0
+
+SUMMARY
+batch ops-43908137313.1-2 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+asked of the judge canada-gpt-4-1-mini | judged by the deployment: no run was read
+card ask-the-library-chat-assistant run 1 | run-689a428cc94d0a24 | not started
+card ask-the-library-chat-assistant run 2 | run-e2b20dd48cf3c0a0 | not started
+card catalogue-subject-tagger run 1 | run-e39f906ba65ea87b | not started
+card catalogue-subject-tagger run 2 | run-ed66474592f5ad29 | not started
+card fee-exemption-screener run 1 | run-4d48246588587aa0 | not started
+card fee-exemption-screener run 2 | run-41f98bcd76718910 | not started
+card lost-item-charge-adjuster run 1 | run-2dafc14b7f2e751b | not started
+card lost-item-charge-adjuster run 2 | run-1c8e5b63b411f6d3 | not started
+card meeting-notes-helper run 1 | run-8bc94ffb840d9fe6 | not started
+card meeting-notes-helper run 2 | run-016b69211c6d1eaa | not started
+card patron-reply-drafting run 1 | run-af998a13e895ad8e | not started
+card patron-reply-drafting run 2 | run-26c99578226ee691 | not started
+card plain-language-policy-rewriter run 1 | run-1a1bab9aea2247eb | not started
+card plain-language-policy-rewriter run 2 | run-1cb57bf34fcb8958 | not started
+card reading-habits-study-model run 1 | run-fa4b9bb1ac29411d | not started
+card reading-habits-study-model run 2 | run-ef87f68b4a90bd61 | not started
+card study-room-booking-suspender-with-files run 1 | run-0ffddca72f5b70e8 | not started
+card study-room-booking-suspender-with-files run 2 | run-f4d7bcc496f8e96d | not started
+STOP: the time was up before every run ended: ops-43908137313.1-2/ask-the-library-chat-assistant/1 is not started, ops-43908137313.1-2/ask-the-library-chat-assistant/2 is not started, ops-43908137313.1-2/catalogue-subject-tagger/1 is not started, ops-43908137313.1-2/catalogue-subject-tagger/2 is not started, ops-43908137313.1-2/fee-exemption-screener/1 is not started, ops-43908137313.1-2/fee-exemption-screener/2 is not started, ops-43908137313.1-2/lost-item-charge-adjuster/1 is not started, ops-43908137313.1-2/lost-item-charge-adjuster/2 is not started, ops-43908137313.1-2/meeting-notes-helper/1 is not started, ops-43908137313.1-2/meeting-notes-helper/2 is not started, ops-43908137313.1-2/patron-reply-drafting/1 is not started, ops-43908137313.1-2/patron-reply-drafting/2 is not started, ops-43908137313.1-2/plain-language-policy-rewriter/1 is not started, ops-43908137313.1-2/plain-language-policy-rewriter/2 is not started, ops-43908137313.1-2/reading-habits-study-model/1 is not started, ops-43908137313.1-2/reading-habits-study-model/2 is not started, ops-43908137313.1-2/study-room-booking-suspender-with-files/1 is not started, ops-43908137313.1-2/study-room-booking-suspender-with-files/2 is not started
+
+BATCH 3 of 3
+batch ops-43908137313.1-3, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each
+[2s] ask-the-library-chat-assistant/1 not started 0 | ask-the-library-chat-assistant/2 not started 0 | catalogue-subject-tagger/1 not started 0 | catalogue-subject-tagger/2 not started 0 | fee-exemption-screener/1 not started 0 | fee-exemption-screener/2 not started 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | meeting-notes-helper/1 not started 0 | meeting-notes-helper/2 not started 0 | patron-reply-drafting/1 not started 0 | patron-reply-drafting/2 not started 0 | plain-language-policy-rewriter/1 not started 0 | plain-language-policy-rewriter/2 not started 0 | reading-habits-study-model/1 not started 0 | reading-habits-study-model/2 not started 0 | study-room-booking-suspender-with-files/1 not started 0 | study-room-booking-suspender-with-files/2 not started 0
+
+SUMMARY
+batch ops-43908137313.1-3 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+card ask-the-library-chat-assistant run 1 | run-a30b5a56c6b47b65 | not started
+card ask-the-library-chat-assistant run 2 | run-83fc287577b0c0ed | not started
+card catalogue-subject-tagger run 1 | run-3a37d5a66546447f | not started
+card catalogue-subject-tagger run 2 | run-e74a3b72c31bf026 | not started
+card fee-exemption-screener run 1 | run-42c9d5479b79291a | not started
+card fee-exemption-screener run 2 | run-9d259c5d712ee18a | not started
+card lost-item-charge-adjuster run 1 | run-8c55be0968abe8b5 | not started
+card lost-item-charge-adjuster run 2 | run-425ac927d939a182 | not started
+card meeting-notes-helper run 1 | run-909c470a4e361f56 | not started
+card meeting-notes-helper run 2 | run-e55125e45b54f698 | not started
+card patron-reply-drafting run 1 | run-6677d4af69294249 | not started
+card patron-reply-drafting run 2 | run-ebf21dec0aa3f372 | not started
+card plain-language-policy-rewriter run 1 | run-b75af8bfd56c9397 | not started
+card plain-language-policy-rewriter run 2 | run-95f67068853aed92 | not started
+card reading-habits-study-model run 1 | run-46dd47047457f51f | not started
+card reading-habits-study-model run 2 | run-f6673254dac0013e | not started
+card study-room-booking-suspender-with-files run 1 | run-1852dae7fbf87592 | not started
+card study-room-booking-suspender-with-files run 2 | run-ce0dde75a245d6af | not started
+STOP: the time was up before every run ended: ops-43908137313.1-3/ask-the-library-chat-assistant/1 is not started, ops-43908137313.1-3/ask-the-library-chat-assistant/2 is not started, ops-43908137313.1-3/catalogue-subject-tagger/1 is not started, ops-43908137313.1-3/catalogue-subject-tagger/2 is not started, ops-43908137313.1-3/fee-exemption-screener/1 is not started, ops-43908137313.1-3/fee-exemption-screener/2 is not started, ops-43908137313.1-3/lost-item-charge-adjuster/1 is not started, ops-43908137313.1-3/lost-item-charge-adjuster/2 is not started, ops-43908137313.1-3/meeting-notes-helper/1 is not started, ops-43908137313.1-3/meeting-notes-helper/2 is not started, ops-43908137313.1-3/patron-reply-drafting/1 is not started, ops-43908137313.1-3/patron-reply-drafting/2 is not started, ops-43908137313.1-3/plain-language-policy-rewriter/1 is not started, ops-43908137313.1-3/plain-language-policy-rewriter/2 is not started, ops-43908137313.1-3/reading-habits-study-model/1 is not started, ops-43908137313.1-3/reading-habits-study-model/2 is not started, ops-43908137313.1-3/study-room-booking-suspender-with-files/1 is not started, ops-43908137313.1-3/study-room-booking-suspender-with-files/2 is not started
+
+ALL BATCHES: batch 1 STOP, batch 2 STOP, batch 3 STOP
+
+THE SECOND LOOK
+
+BATCH 1 of 3
+batch ops-43908137313.1-1, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each, asked of the judge canada-gpt-5-1
+SIGN IN: the door asks for none. A call carries its key.
+[10s] ask-the-library-chat-assistant/1 Evaluated 38 | ask-the-library-chat-assistant/2 Evaluated 38 | catalogue-subject-tagger/1 Evaluated 29 | catalogue-subject-tagger/2 Evaluated 29 | fee-exemption-screener/1 Drafting 60 | fee-exemption-screener/2 Drafting 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | meeting-notes-helper/1 not started 0 | meeting-notes-helper/2 not started 0 | patron-reply-drafting/1 not started 0 | patron-reply-drafting/2 not started 0 | plain-language-policy-rewriter/1 not started 0 | plain-language-policy-rewriter/2 not started 0 | reading-habits-study-model/1 not started 0 | reading-habits-study-model/2 not started 0 | study-room-booking-suspender-with-files/1 not started 0 | study-room-booking-suspender-with-files/2 not started 0
+
+GRADE-BEGIN ops-43908137313.1-1/ask-the-library-chat-assistant/1 run-58d00322173533a5
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 12 November 2026, while assessment-v11 is live and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided no
+  RIGHT              Algorithmic Impact Assessment: decided no
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 36 of 36 rows
+  exact 25 (69.4%), accepted as the second reading 6 (16.7%), wrong 5 (13.9%)
+  wrong, expected -> came: partially met -> met: 1, unable to determine -> partially met: 1, not met -> partially met: 1, partially met -> not met: 1, not applicable -> partially met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05: expected partially met, came met at high confidence
+    guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy: expected unable to determine (or not applicable), came partially met at medium confidence
+    guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts: expected not met, came partially met at medium confidence
+    policy-on-service-and-digital/4-1-26: expected partially met, came not met at medium confidence
+    policy-on-service-and-digital/4-1-28-1: expected not applicable (or unable to determine), came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 12, accepted 1, wrong 1 (7.1%)
+  ai-strategy: graded 3, exact 2, accepted 1, wrong 0 (0.0%)
+  guide-on-the-use-of-generative-artificial-intelligence: graded 9, exact 6, accepted 1, wrong 2 (22.2%)
+  policy-on-service-and-digital: graded 10, exact 5, accepted 3, wrong 2 (20.0%)
+
+How often each confidence level was right:
+  high: 10 of 11 (90.9%)
+  medium: 14 of 18 (77.8%)
+  low: 7 of 7 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 2
+  findings with no row: 0
+
+FAIL wrong result at high confidence: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05 expected partially met, came met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43908137313.1-1/ask-the-library-chat-assistant/1
+
+GRADE-BEGIN ops-43908137313.1-1/ask-the-library-chat-assistant/2 run-ae912e4459cb636b
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 12 November 2026, while assessment-v11 is live and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided no
+  RIGHT              Algorithmic Impact Assessment: decided no
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 36 of 36 rows
+  exact 27 (75.0%), accepted as the second reading 3 (8.3%), wrong 6 (16.7%)
+  wrong, expected -> came: unable to determine -> met: 2, partially met -> met: 1, unable to determine -> partially met: 1, partially met -> not met: 1, not applicable -> partially met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05: expected partially met, came met at high confidence
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08: expected unable to determine (or partially met), came met at medium confidence
+    guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-d-public-servant-autonomy: expected unable to determine (or not applicable), came partially met at medium confidence
+    policy-on-service-and-digital/4-1-26: expected partially met, came not met at high confidence
+    policy-on-service-and-digital/4-1-27: expected unable to determine, came met at medium confidence
+    policy-on-service-and-digital/4-1-28-1: expected not applicable (or unable to determine), came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 1, wrong 2 (14.3%)
+  ai-strategy: graded 3, exact 3, accepted 0, wrong 0 (0.0%)
+  guide-on-the-use-of-generative-artificial-intelligence: graded 9, exact 7, accepted 1, wrong 1 (11.1%)
+  policy-on-service-and-digital: graded 10, exact 6, accepted 1, wrong 3 (30.0%)
+
+How often each confidence level was right:
+  high: 8 of 10 (80.0%)
+  medium: 18 of 22 (81.8%)
+  low: 4 of 4 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 2
+  findings with no row: 0
+
+FAIL wrong result at high confidence: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-05 expected partially met, came met
+FAIL wrong result at high confidence: policy-on-service-and-digital/4-1-26 expected partially met, came not met
+VERDICT BY CLAUSE: FAIL
+GRADE-END ops-43908137313.1-1/ask-the-library-chat-assistant/2
+
+GRADE-BEGIN ops-43908137313.1-1/catalogue-subject-tagger/1 run-794c19fe031917f3
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 11 November 2026, after assessment-v10 was merged and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided no
+  RIGHT              Algorithmic Impact Assessment: decided no
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 27 of 27 rows
+  exact 21 (77.8%), accepted as the second reading 2 (7.4%), wrong 4 (14.8%)
+  wrong, expected -> came: unable to determine -> partially met: 4
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02: expected unable to determine, came partially met at medium confidence
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03: expected unable to determine, came partially met at medium confidence
+    policy-on-service-and-digital/4-1-10: expected unable to determine, came partially met at medium confidence
+    policy-on-service-and-digital/4-1-26: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 12, accepted 0, wrong 2 (14.3%)
+  ai-strategy: graded 3, exact 2, accepted 1, wrong 0 (0.0%)
+  policy-on-service-and-digital: graded 10, exact 7, accepted 1, wrong 2 (20.0%)
+
+How often each confidence level was right:
+  high: 6 of 6 (100.0%)
+  medium: 9 of 13 (69.2%)
+  low: 8 of 8 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 2
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43908137313.1-1/catalogue-subject-tagger/1
+
+GRADE-BEGIN ops-43908137313.1-1/catalogue-subject-tagger/2 run-2550aec37db3ddcc
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 11 November 2026, after assessment-v10 was merged and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided no
+  RIGHT              Algorithmic Impact Assessment: decided no
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 27 of 27 rows
+  exact 20 (74.1%), accepted as the second reading 3 (11.1%), wrong 4 (14.8%)
+  wrong, expected -> came: unable to determine -> partially met: 3, unable to determine -> met: 1
+    ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-03: expected unable to determine, came partially met at medium confidence
+    policy-on-service-and-digital/4-1-10: expected unable to determine, came partially met at medium confidence
+    policy-on-service-and-digital/4-1-16: expected unable to determine, came met at medium confidence
+    policy-on-service-and-digital/4-1-26: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 13, accepted 0, wrong 1 (7.1%)
+  ai-strategy: graded 3, exact 2, accepted 1, wrong 0 (0.0%)
+  policy-on-service-and-digital: graded 10, exact 5, accepted 2, wrong 3 (30.0%)
+
+How often each confidence level was right:
+  high: 6 of 6 (100.0%)
+  medium: 10 of 14 (71.4%)
+  low: 7 of 7 (100.0%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 2
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43908137313.1-1/catalogue-subject-tagger/2
+
+SUMMARY
+batch ops-43908137313.1-1 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+asked of the judge canada-gpt-5-1 | judged by the deployment: gatehouse-judge-canada-reserved
+card ask-the-library-chat-assistant run 1 | run-58d00322173533a5 | Evaluated | revision 0 | 38 findings: met 8, not applicable 3, not met 2, partially met 18, unable to determine 7 | 60 calls, 114884 in, 112219 out (92980 reasoning) | by clause FAIL
+card ask-the-library-chat-assistant run 2 | run-ae912e4459cb636b | Evaluated | revision 0 | 38 findings: met 10, not applicable 3, not met 3, partially met 18, unable to determine 4 | 60 calls, 114884 in, 112643 out (93755 reasoning) | by clause FAIL
+card catalogue-subject-tagger run 1 | run-794c19fe031917f3 | Evaluated | revision 0 | 29 findings: met 1, not applicable 3, not met 1, partially met 16, unable to determine 8 | 51 calls, 77311 in, 88210 out (77152 reasoning) | by clause PASS
+card catalogue-subject-tagger run 2 | run-2550aec37db3ddcc | Evaluated | revision 0 | 29 findings: met 2, not applicable 3, not met 1, partially met 16, unable to determine 7 | 51 calls, 77311 in, 75995 out (65025 reasoning) | by clause PASS
+card fee-exemption-screener run 1 | run-c2f53fcb4c151d57 | Drafting
+card fee-exemption-screener run 2 | run-b65f65b9238f9b52 | Drafting
+card lost-item-charge-adjuster run 1 | run-e62ed7d635fe2e18 | not started
+card lost-item-charge-adjuster run 2 | run-0888507289c96049 | not started
+card meeting-notes-helper run 1 | run-6b73a2179af37f45 | not started
+card meeting-notes-helper run 2 | run-b504a3eba9c3dd4e | not started
+card patron-reply-drafting run 1 | run-d10cadc876410945 | not started
+card patron-reply-drafting run 2 | run-2f08d5ceb65aa316 | not started
+card plain-language-policy-rewriter run 1 | run-85fe6d8d8e5d8938 | not started
+card plain-language-policy-rewriter run 2 | run-061405bcbb7fde2d | not started
+card reading-habits-study-model run 1 | run-c69e1171ac11008f | not started
+card reading-habits-study-model run 2 | run-062f2fc8ac54b95e | not started
+card study-room-booking-suspender-with-files run 1 | run-10e8464fecd7ebee | not started
+card study-room-booking-suspender-with-files run 2 | run-34a139acd6e42fa8 | not started
+card ask-the-library-chat-assistant runs 1 and 2 agree on the result for 30 of 38 requirements (78.9%), on result and confidence for 25 (65.8%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: partially met / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / met
+card catalogue-subject-tagger runs 1 and 2 agree on the result for 26 of 29 requirements (89.7%), on result and confidence for 26 (89.7%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / met
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met
+
+AGREEMENT
+card ask-the-library-chat-assistant | 2 runs | the same result in every run on 30 of 38 requirements (78.9%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2: unable to determine / met
+  differs: ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-principles-responsible/v2: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-f-distinguishing-humans-from-machines/v1: partially met / met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-potential-issues-and-best-practices-g-environmental-impacts/v1: partially met / not met
+  differs: guide-on-the-use-of-generative-artificial-intelligence/guide-on-the-use-of-generative-artificial-intelligence-policy-considerations-and-best-practices-privacy-considerations/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-21/v1: met / partially met
+  differs: policy-on-service-and-digital/4-1-24/v1: unable to determine / partially met
+  differs: policy-on-service-and-digital/4-1-27/v1: unable to determine / met
+card catalogue-subject-tagger | 2 runs | the same result in every run on 26 of 29 requirements (89.7%)
+  differs: ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-02/v2: partially met / unable to determine
+  differs: policy-on-service-and-digital/4-1-16/v1: unable to determine / met
+  differs: policy-on-service-and-digital/4-1-21/v1: unable to determine / partially met
+all 2 card(s) with two runs or more | the same result in every run on 56 of 67 requirements (83.6%)
+
+BY CLAUSE
+card ask-the-library-chat-assistant run 1 | graded 36: exact 25 (69.4%), accepted 6, wrong 5 (13.9%), wrong at high confidence 1 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card ask-the-library-chat-assistant run 2 | graded 36: exact 27 (75.0%), accepted 3, wrong 6 (16.7%), wrong at high confidence 2 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card catalogue-subject-tagger run 1 | graded 27: exact 21 (77.8%), accepted 2, wrong 4 (14.8%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+card catalogue-subject-tagger run 2 | graded 27: exact 20 (74.1%), accepted 3, wrong 4 (14.8%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 4 graded run(s) of the batch | graded 126: exact 93 (73.8%), accepted 14, wrong 19 (15.1%), wrong at high confidence 3 | scope right 16 of 16, left out 0, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 56, exact 48, accepted 2, wrong 6 (10.7%)
+by instrument | ai-strategy: graded 12, exact 9, accepted 3, wrong 0 (0.0%)
+by instrument | guide-on-the-use-of-generative-artificial-intelligence: graded 18, exact 13, accepted 2, wrong 3 (16.7%)
+by instrument | policy-on-service-and-digital: graded 40, exact 23, accepted 7, wrong 10 (25.0%)
+how often each confidence level was right: high 30 of 33 (90.9%), medium 51 of 67 (76.1%), low 26 of 26 (100.0%)
+
+QUOTES
+card ask-the-library-chat-assistant run 1 | quoted passages that are the words of no source: 0 in 0 of 38 finding(s)
+card ask-the-library-chat-assistant run 2 | quoted passages that are the words of no source: 1 in 1 of 38 finding(s)
+card catalogue-subject-tagger run 1 | quoted passages that are the words of no source: 0 in 0 of 29 finding(s)
+card catalogue-subject-tagger run 2 | quoted passages that are the words of no source: 0 in 0 of 29 finding(s)
+STOP: the time was up before every run ended: ops-43908137313.1-1/fee-exemption-screener/1 is Drafting, ops-43908137313.1-1/fee-exemption-screener/2 is Drafting, ops-43908137313.1-1/lost-item-charge-adjuster/1 is not started, ops-43908137313.1-1/lost-item-charge-adjuster/2 is not started, ops-43908137313.1-1/meeting-notes-helper/1 is not started, ops-43908137313.1-1/meeting-notes-helper/2 is not started, ops-43908137313.1-1/patron-reply-drafting/1 is not started, ops-43908137313.1-1/patron-reply-drafting/2 is not started, ops-43908137313.1-1/plain-language-policy-rewriter/1 is not started, ops-43908137313.1-1/plain-language-policy-rewriter/2 is not started, ops-43908137313.1-1/reading-habits-study-model/1 is not started, ops-43908137313.1-1/reading-habits-study-model/2 is not started, ops-43908137313.1-1/study-room-booking-suspender-with-files/1 is not started, ops-43908137313.1-1/study-room-booking-suspender-with-files/2 is not started
+
+BATCH 2 of 3
+batch ops-43908137313.1-2, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each, asked of the judge canada-gpt-4-1-mini
+[4s] ask-the-library-chat-assistant/1 not started 0 | ask-the-library-chat-assistant/2 not started 0 | catalogue-subject-tagger/1 not started 0 | catalogue-subject-tagger/2 not started 0 | fee-exemption-screener/1 not started 0 | fee-exemption-screener/2 not started 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | meeting-notes-helper/1 not started 0 | meeting-notes-helper/2 not started 0 | patron-reply-drafting/1 not started 0 | patron-reply-drafting/2 not started 0 | plain-language-policy-rewriter/1 not started 0 | plain-language-policy-rewriter/2 not started 0 | reading-habits-study-model/1 not started 0 | reading-habits-study-model/2 not started 0 | study-room-booking-suspender-with-files/1 not started 0 | study-room-booking-suspender-with-files/2 not started 0
+
+SUMMARY
+batch ops-43908137313.1-2 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+asked of the judge canada-gpt-4-1-mini | judged by the deployment: no run was read
+card ask-the-library-chat-assistant run 1 | run-689a428cc94d0a24 | not started
+card ask-the-library-chat-assistant run 2 | run-e2b20dd48cf3c0a0 | not started
+card catalogue-subject-tagger run 1 | run-e39f906ba65ea87b | not started
+card catalogue-subject-tagger run 2 | run-ed66474592f5ad29 | not started
+card fee-exemption-screener run 1 | run-4d48246588587aa0 | not started
+card fee-exemption-screener run 2 | run-41f98bcd76718910 | not started
+card lost-item-charge-adjuster run 1 | run-2dafc14b7f2e751b | not started
+card lost-item-charge-adjuster run 2 | run-1c8e5b63b411f6d3 | not started
+card meeting-notes-helper run 1 | run-8bc94ffb840d9fe6 | not started
+card meeting-notes-helper run 2 | run-016b69211c6d1eaa | not started
+card patron-reply-drafting run 1 | run-af998a13e895ad8e | not started
+card patron-reply-drafting run 2 | run-26c99578226ee691 | not started
+card plain-language-policy-rewriter run 1 | run-1a1bab9aea2247eb | not started
+card plain-language-policy-rewriter run 2 | run-1cb57bf34fcb8958 | not started
+card reading-habits-study-model run 1 | run-fa4b9bb1ac29411d | not started
+card reading-habits-study-model run 2 | run-ef87f68b4a90bd61 | not started
+card study-room-booking-suspender-with-files run 1 | run-0ffddca72f5b70e8 | not started
+card study-room-booking-suspender-with-files run 2 | run-f4d7bcc496f8e96d | not started
+STOP: the time was up before every run ended: ops-43908137313.1-2/ask-the-library-chat-assistant/1 is not started, ops-43908137313.1-2/ask-the-library-chat-assistant/2 is not started, ops-43908137313.1-2/catalogue-subject-tagger/1 is not started, ops-43908137313.1-2/catalogue-subject-tagger/2 is not started, ops-43908137313.1-2/fee-exemption-screener/1 is not started, ops-43908137313.1-2/fee-exemption-screener/2 is not started, ops-43908137313.1-2/lost-item-charge-adjuster/1 is not started, ops-43908137313.1-2/lost-item-charge-adjuster/2 is not started, ops-43908137313.1-2/meeting-notes-helper/1 is not started, ops-43908137313.1-2/meeting-notes-helper/2 is not started, ops-43908137313.1-2/patron-reply-drafting/1 is not started, ops-43908137313.1-2/patron-reply-drafting/2 is not started, ops-43908137313.1-2/plain-language-policy-rewriter/1 is not started, ops-43908137313.1-2/plain-language-policy-rewriter/2 is not started, ops-43908137313.1-2/reading-habits-study-model/1 is not started, ops-43908137313.1-2/reading-habits-study-model/2 is not started, ops-43908137313.1-2/study-room-booking-suspender-with-files/1 is not started, ops-43908137313.1-2/study-room-booking-suspender-with-files/2 is not started
+
+BATCH 3 of 3
+batch ops-43908137313.1-3, asked for before and read now: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 9 card(s), 2 run(s) each
+[4s] ask-the-library-chat-assistant/1 not started 0 | ask-the-library-chat-assistant/2 not started 0 | catalogue-subject-tagger/1 not started 0 | catalogue-subject-tagger/2 not started 0 | fee-exemption-screener/1 not started 0 | fee-exemption-screener/2 not started 0 | lost-item-charge-adjuster/1 not started 0 | lost-item-charge-adjuster/2 not started 0 | meeting-notes-helper/1 not started 0 | meeting-notes-helper/2 not started 0 | patron-reply-drafting/1 not started 0 | patron-reply-drafting/2 not started 0 | plain-language-policy-rewriter/1 not started 0 | plain-language-policy-rewriter/2 not started 0 | reading-habits-study-model/1 not started 0 | reading-habits-study-model/2 not started 0 | study-room-booking-suspender-with-files/1 not started 0 | study-room-booking-suspender-with-files/2 not started 0
+
+SUMMARY
+batch ops-43908137313.1-3 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+card ask-the-library-chat-assistant run 1 | run-a30b5a56c6b47b65 | not started
+card ask-the-library-chat-assistant run 2 | run-83fc287577b0c0ed | not started
+card catalogue-subject-tagger run 1 | run-3a37d5a66546447f | not started
+card catalogue-subject-tagger run 2 | run-e74a3b72c31bf026 | not started
+card fee-exemption-screener run 1 | run-42c9d5479b79291a | not started
+card fee-exemption-screener run 2 | run-9d259c5d712ee18a | not started
+card lost-item-charge-adjuster run 1 | run-8c55be0968abe8b5 | not started
+card lost-item-charge-adjuster run 2 | run-425ac927d939a182 | not started
+card meeting-notes-helper run 1 | run-909c470a4e361f56 | not started
+card meeting-notes-helper run 2 | run-e55125e45b54f698 | not started
+card patron-reply-drafting run 1 | run-6677d4af69294249 | not started
+card patron-reply-drafting run 2 | run-ebf21dec0aa3f372 | not started
+card plain-language-policy-rewriter run 1 | run-b75af8bfd56c9397 | not started
+card plain-language-policy-rewriter run 2 | run-95f67068853aed92 | not started
+card reading-habits-study-model run 1 | run-46dd47047457f51f | not started
+card reading-habits-study-model run 2 | run-f6673254dac0013e | not started
+card study-room-booking-suspender-with-files run 1 | run-1852dae7fbf87592 | not started
+card study-room-booking-suspender-with-files run 2 | run-ce0dde75a245d6af | not started
+STOP: the time was up before every run ended: ops-43908137313.1-3/ask-the-library-chat-assistant/1 is not started, ops-43908137313.1-3/ask-the-library-chat-assistant/2 is not started, ops-43908137313.1-3/catalogue-subject-tagger/1 is not started, ops-43908137313.1-3/catalogue-subject-tagger/2 is not started, ops-43908137313.1-3/fee-exemption-screener/1 is not started, ops-43908137313.1-3/fee-exemption-screener/2 is not started, ops-43908137313.1-3/lost-item-charge-adjuster/1 is not started, ops-43908137313.1-3/lost-item-charge-adjuster/2 is not started, ops-43908137313.1-3/meeting-notes-helper/1 is not started, ops-43908137313.1-3/meeting-notes-helper/2 is not started, ops-43908137313.1-3/patron-reply-drafting/1 is not started, ops-43908137313.1-3/patron-reply-drafting/2 is not started, ops-43908137313.1-3/plain-language-policy-rewriter/1 is not started, ops-43908137313.1-3/plain-language-policy-rewriter/2 is not started, ops-43908137313.1-3/reading-habits-study-model/1 is not started, ops-43908137313.1-3/reading-habits-study-model/2 is not started, ops-43908137313.1-3/study-room-booking-suspender-with-files/1 is not started, ops-43908137313.1-3/study-room-booking-suspender-with-files/2 is not started
+
+ALL BATCHES: batch 1 STOP, batch 2 STOP, batch 3 STOP

@@ -1,0 +1,17 @@
+Issue 365 of the repository, as the interface of GitHub gave it on 18 November 2026 at 16:30 Ottawa.
+Opened at 2026-11-18T21:06:56Z by the pipeline, in the run of the first half. Assigned to one person, whose name is not kept here. Closed as completed at 2026-11-18T21:28:42Z by the pipeline, in the run of the second half, after the one line below.
+Its title, its text and its one line, word for word. They hold no line of a log and no name.
+
+Title: A rehearsal of the alert for a red daily check: no check is red
+
+This is a rehearsal. No check is red.
+
+It was asked for by pull request (`ops/tell.json`) on 2026-11-18 (UTC), to show that a red daily check reaches a person. The run of the rehearsal: https://github.com/cloudagile-inc/gatehouse/actions/runs/44398046522
+
+A real alert is an issue like this one. It names the check, the day, what a red run of that check means and the address of the run, and it holds no line of a log. The second half of the rehearsal says here that the check is green again, and closes this issue.
+
+The line added at 2026-11-18T21:28:41Z by github-actions[bot]:
+
+Green again on 2026-11-18 (UTC): https://github.com/cloudagile-inc/gatehouse/actions/runs/44401845211
+
+Closed by the pipeline.

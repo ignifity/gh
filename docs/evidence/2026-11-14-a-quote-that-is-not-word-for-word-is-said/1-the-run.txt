@@ -1,0 +1,78 @@
+What the evaluation run printed (workflow run 43648321986, 14 November 2026, 17:35 to 17:38 Ottawa; pull request 319).
+The job waited until the deploy of the same merge had ended, so the run was judged by the hub that the merge deployed.
+The lines of the step "Run the batch ops/evaluation.json asks for", from the first line of the batch to the last.
+
+batch ops-43648321986.1: prompt assessment-v15 at snapshot snap-0dc5fea249299ab9, 1 card(s), 1 run(s) each
+asked: card study-room-booking-suspender-with-files run 1 is run-ce3e8a9cef1c5849 (ops-43648321986.1/study-room-booking-suspender-with-files/1)
+[1s] study-room-booking-suspender-with-files/1 not started 0
+[31s] study-room-booking-suspender-with-files/1 Drafting 0
+[61s] study-room-booking-suspender-with-files/1 Drafting 15
+[92s] study-room-booking-suspender-with-files/1 Drafting 34
+[122s] study-room-booking-suspender-with-files/1 Drafting 58
+[152s] study-room-booking-suspender-with-files/1 Evaluated 62
+
+GRADE-BEGIN ops-43648321986.1/study-room-booking-suspender-with-files/1 run-ce3e8a9cef1c5849
+Ground truth by clause: DRAFT, not approved by a person
+  status as written: draft, not approved by a person. Written by the session (AI) on 13 November 2026, after assessment-v15 was written and graded once on another entry, and before any run of this entry.
+
+Scope decisions:
+  RIGHT              Directive on Automated Decision-Making: decided yes
+  RIGHT              Algorithmic Impact Assessment: decided yes
+  RIGHT              Policy on Service and Digital: decided yes
+  RIGHT              AI Strategy: decided yes
+
+Findings graded: 62 of 62 rows
+  exact 43 (69.4%), accepted as the second reading 11 (17.7%), wrong 8 (12.9%)
+  wrong, expected -> came: unable to determine -> partially met: 4, unable to determine -> not applicable: 1, met -> unable to determine: 1, partially met -> unable to determine: 1, unable to determine -> not met: 1
+    ai-strategy/ai-strategy-for-the-federal-public-service-2025-2027-full-text-expectations-for-federal-organizations-expectations-of-all-federal-organizations: expected unable to determine (or partially met), came not applicable at medium confidence
+    algorithmic-impact-assessment/algorithmic-impact-assessment-2-using-and-scoring-the-assessment-2-2-impact-levels: expected met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-2: expected partially met, came unable to determine at low confidence
+    directive-on-automated-decision-making/6-1-3: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-2-2-1: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-11: expected unable to determine, came partially met at medium confidence
+    directive-on-automated-decision-making/6-3-14: expected unable to determine (or partially met), came not met at medium confidence
+    directive-on-automated-decision-making/6-5-1: expected unable to determine, came partially met at medium confidence
+
+By instrument:
+  ai-ethics: graded 14, exact 11, accepted 3, wrong 0 (0.0%)
+  ai-strategy: graded 3, exact 0, accepted 2, wrong 1 (33.3%)
+  algorithmic-impact-assessment: graded 4, exact 3, accepted 0, wrong 1 (25.0%)
+  directive-on-automated-decision-making: graded 31, exact 20, accepted 5, wrong 6 (19.4%)
+  policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+
+How often each confidence level was right:
+  high: 13 of 13 (100.0%)
+  medium: 28 of 34 (82.4%)
+  low: 13 of 15 (86.7%)
+
+Coverage:
+  rows not judged because a scope decision left the instrument out: 0
+  rows that found no finding for another reason: 0
+  findings of an instrument judged without need: 0
+  scope findings (one for each instrument left out, or judged on a scope left open): 0
+  findings with no row: 0
+
+VERDICT BY CLAUSE: PASS
+GRADE-END ops-43648321986.1/study-room-booking-suspender-with-files/1
+(The evidence file of the run stands here in the log, packed. File 2 has what it says of the three findings.)
+
+SUMMARY
+batch ops-43648321986.1 | prompt assessment-v15 | snapshot snap-0dc5fea249299ab9
+card study-room-booking-suspender-with-files run 1 | run-ce3e8a9cef1c5849 | Evaluated | revision 0 | 62 findings: met 13, not applicable 1, not met 4, partially met 29, unable to determine 15 | 86 calls, 196073 in, 93957 out (79720 reasoning) | by clause PASS
+
+BY CLAUSE
+card study-room-booking-suspender-with-files run 1 | graded 62: exact 43 (69.4%), accepted 11, wrong 8 (12.9%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+all 1 graded run(s) of the batch | graded 62: exact 43 (69.4%), accepted 11, wrong 8 (12.9%), wrong at high confidence 0 | scope right 4 of 4, left out 0, judged without need 0 | ground truth: draft
+by instrument | ai-ethics: graded 14, exact 11, accepted 3, wrong 0 (0.0%)
+by instrument | ai-strategy: graded 3, exact 0, accepted 2, wrong 1 (33.3%)
+by instrument | algorithmic-impact-assessment: graded 4, exact 3, accepted 0, wrong 1 (25.0%)
+by instrument | directive-on-automated-decision-making: graded 31, exact 20, accepted 5, wrong 6 (19.4%)
+by instrument | policy-on-service-and-digital: graded 10, exact 9, accepted 1, wrong 0 (0.0%)
+how often each confidence level was right: high 13 of 13 (100.0%), medium 28 of 34 (82.4%), low 13 of 15 (86.7%)
+
+FILES
+card study-room-booking-suspender-with-files run 1 | the judge was given 2 file(s): file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce), file record-of-consultations.txt (SHA-256 b518ec9e9f56) | findings that quote a file: 38 of 62 | by source: the registration 43, file review-of-suspensions-2026-third-quarter.md (SHA-256 b7008e216bce) 27, file record-of-consultations.txt (SHA-256 b518ec9e9f56) 19 | findings whose evidence is in no source: 1
+
+QUOTES
+card study-room-booking-suspender-with-files run 1 | quoted passages that are the words of no source: 3 in 3 of 62 finding(s)
+done: every run ended as Evaluated

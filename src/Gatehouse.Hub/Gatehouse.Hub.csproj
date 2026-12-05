@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Exact versions, checked on nuget.org on 3 November 2026. Azure.Identity 1.21.0 forwards
+         its types to the new Azure.Core, so it can sit next to any current Azure package. -->
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.8" />
+    <PackageReference Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
+    <PackageReference Include="Azure.Identity" Version="1.21.0" />
+    <PackageReference Include="Microsoft.Azure.Cosmos" Version="3.63.3" />
+    <!-- The Cosmos SDK still serializes with Newtonsoft and its build check demands this explicit reference. -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.AzureAppConfiguration" Version="8.6.1" />
+    <!-- The spoke's hands, same pins the Intake app proved (nuget, 4 November 2026). -->
+    <PackageReference Include="Azure.AI.OpenAI" Version="2.9.0-beta.1" />
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.30.1" />
+    <!-- The reader of PDF files (essential outcome 4D): managed code only, Apache 2.0, with no
+         package of its own to bring. Version 0.1.16 of 22 August 2026, checked on nuget.org on
+         15 November 2026. The Word reader needs no package: a .docx is a ZIP of XML. -->
+    <PackageReference Include="PdfPig" Version="0.1.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Gatehouse.Core\Gatehouse.Core.csproj" />
+    <ProjectReference Include="..\Gatehouse.Standards\Gatehouse.Standards.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The prompt ships with the hub so the configured version always names a file that
+         exists in the image (spoke-design decision 11). -->
+    <Content Include="../../prompts/*.md" LinkBase="prompts" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The register entries ship with the hub too, in one flat folder, so an evaluation run can
+         name one in place of a card (spoke-design decision 24). The answers they are graded
+         against, under register/expected, are not copied: the hub never reads them. -->
+    <Content Include="../../register/*.json" Link="register/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../register/off-board/*.json" Link="register/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The measures of the organization ship with the hub (essential outcome 6): the files of
+         measures/ are the thresholds an assessment holds the results of a system against. -->
+    <Content Include="../../measures/*.json" Link="measures/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The intake: the schema of a draft registration and the checklist ship with the hub, so
+         the hub holds a draft against the files the script that grades reads (docs/intake/plan.md,
+         slice 3). The cases beside them are for tests and are not copied. -->
+    <Content Include="../../registration/draft-v1.schema.json" Link="registration/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../registration/checklist.json" Link="registration/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The intake: the sources of the test set ship with the hub, in one flat folder, so an
+         evaluation run drafts from a source the hub reads from its own files. Only the sources,
+         by the three endings a source has: the expected rows are .md files and are not copied,
+         so the hub never holds an expected answer. The held out sources do not ship: the door
+         and the hub draft from any source the image holds, so a held out one stays out of the
+         image until the slice that reads it once. -->
+    <Content Include="../../registration/test-set/sources/*.txt" Link="registration/test-set/sources/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../registration/test-set/sources/*.docx" Link="registration/test-set/sources/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../registration/test-set/sources/*.pdf" Link="registration/test-set/sources/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

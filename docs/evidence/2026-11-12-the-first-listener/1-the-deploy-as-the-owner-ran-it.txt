@@ -1,0 +1,103 @@
+The deploy of the first listener, as the owner ran it in Cloud Shell on 12 November 2026 at about 14:10 Ottawa.
+Copied from his paste. Every id is taken out and stands as (an id). Nothing else is changed.
+
+qussai [ ~ ]$ # Cloud Shell (Bash). Step 2, block A: the hash of the file and a what-if. It changes nothing.
+sha256sum gatehouse-16-listener-e12aff7.json
+az deployment group what-if -g gatehousedev -f gatehouse-16-listener-e12aff7.json -p listenerName=pipeline listenerPrincipalId=$(az identity show -g gatehousedev -n gatehouse-deploy --query principalId -o tsv)
+d8cdaad10b1feb2e78f3bb49b572180728733affdd9969fa821fc119a9f2a339  gatehouse-16-listener-e12aff7.json
+Note: The result may contain false positive predictions (noise).
+You can help us improve the accuracy of the result by opening an issue here: https://aka.ms/WhatIfIssues
+NOTICE! - Want to get What-if without noise? Move to Deployment Stacks What-If https://aka.ms/stackswhatifGA
+
+Resource and property changes are indicated with these symbols:
+  + Create
+  * Ignore
+
+The deployment will update the following scope:
+
+Scope: /subscriptions/(an id)/resourceGroups/gatehousedev
+
+  + Microsoft.EventGrid/topics/gatehouseeg/eventSubscriptions/listener-pipeline [2025-02-15]
+
+      apiVersion:                                                                                   "2025-02-15"
+      id:                                                                                           "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.EventGrid/topics/gatehouseeg/eventSubscriptions/listener-pipeline"
+      name:                                                                                         "listener-pipeline"
+      properties.deadLetterWithResourceIdentity.deadLetterDestination.endpointType:                 "StorageBlob"
+      properties.deadLetterWithResourceIdentity.deadLetterDestination.properties.blobContainerName: "eventgrid-deadletter"
+      properties.deadLetterWithResourceIdentity.deadLetterDestination.properties.resourceId:        "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.Storage/storageAccounts/gatehousest"
+      properties.deadLetterWithResourceIdentity.identity.type:                                      "SystemAssigned"
+      properties.deliveryWithResourceIdentity.destination.endpointType:                             "ServiceBusQueue"
+      properties.deliveryWithResourceIdentity.destination.properties.resourceId:                    "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline"
+      properties.deliveryWithResourceIdentity.identity.type:                                        "SystemAssigned"
+      properties.eventDeliverySchema:                                                               "CloudEventSchemaV1_0"
+      properties.filter.includedEventTypes: [
+        0: "GateApproved"
+        1: "DraftRejected"
+        2: "StateChanged"
+      ]
+      properties.retryPolicy.eventTimeToLiveInMinutes:                                              1440
+      properties.retryPolicy.maxDeliveryAttempts:                                                   10
+      type:                                                                                         "Microsoft.EventGrid/topics/eventSubscriptions"
+
+  + Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline [2024-01-01]
+
+      apiVersion:                                  "2024-01-01"
+      id:                                          "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline"
+      name:                                        "gatehouse-listener-pipeline"
+      properties.deadLetteringOnMessageExpiration: true
+      properties.defaultMessageTimeToLive:         "P14D"
+      properties.lockDuration:                     "PT1M"
+      properties.maxDeliveryCount:                 10
+      properties.requiresSession:                  false
+      type:                                        "Microsoft.ServiceBus/namespaces/queues"
+
+  + Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline/providers/Microsoft.Authorization/roleAssignments/(an id) [2022-04-01]
+
+      apiVersion:                  "2022-04-01"
+      id:                          "/subscriptions/(an id)/resourceGroups/gatehousedev/providers/Microsoft.ServiceBus/namespaces/gatehousesb/queues/gatehouse-listener-pipeline/providers/Microsoft.Authorization/roleAssignments/(an id)"
+      name:                        "(an id)"
+      properties.principalId:      "(an id)"
+      properties.roleDefinitionId: "/subscriptions/(an id)/providers/Microsoft.Authorization/roleDefinitions/(an id)"
+      type:                        "Microsoft.Authorization/roleAssignments"
+
+  * Microsoft.App/containerApps/gatehouse-hub
+  * Microsoft.App/managedEnvironments/gatehouseenv
+  * Microsoft.AppConfiguration/configurationStores/gatehouseappcfg
+  * Microsoft.CognitiveServices/accounts/gatehouseai
+  * Microsoft.CognitiveServices/accounts/gatehouseai/projects/gatehouse
+  * Microsoft.CognitiveServices/accounts/gatehousecs
+  * Microsoft.ContainerRegistry/registries/gatehouseacr
+  * Microsoft.DBforPostgreSQL/flexibleServers/gatehousepg
+  * Microsoft.DocumentDB/databaseAccounts/gatehousecosmos
+  * Microsoft.EventGrid/topics/gatehouseeg
+  * Microsoft.Insights/components/gatehouseinsights
+  * Microsoft.KeyVault/vaults/gatehousekv
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouse-deploy
+  * Microsoft.ManagedIdentity/userAssignedIdentities/gatehouseid
+  * Microsoft.OperationalInsights/workspaces/gatehouselogs
+  * Microsoft.ServiceBus/namespaces/gatehousesb
+  * Microsoft.Storage/storageAccounts/gatehousest
+  * Microsoft.Web/serverFarms/gatehousefnplan
+  * Microsoft.Web/sites/gatehousefn
+  * microsoft.insights/actiongroups/Application Insights Smart Detection
+
+Resource changes: 3 to create, 20 to ignore.
+qussai [ ~ ]$ # Cloud Shell (Bash). Step 2, block B: the deploy, then two reads.
+az deployment group create -g gatehousedev -f gatehouse-16-listener-e12aff7.json -p listenerName=pipeline listenerPrincipalId=$(az identity show -g gatehousedev -n gatehouse-deploy --query principalId -o tsv) --query properties.provisioningState -o tsv
+az servicebus queue show -g gatehousedev --namespace-name gatehousesb -n gatehouse-listener-pipeline --query "{timeToLive:defaultMessageTimeToLive, messages:messageCount}"
+az eventgrid event-subscription show --name listener-pipeline --source-resource-id $(az eventgrid topic show -g gatehousedev -n gatehouseeg --query id -o tsv) --query "{types:filter.includedEventTypes, schema:eventDeliverySchema, state:provisioningState}"
+Succeeded
+{
+  "messages": 0,
+  "timeToLive": "P14D"
+}
+{
+  "schema": "CloudEventSchemaV1_0",
+  "state": "Succeeded",
+  "types": [
+    "GateApproved",
+    "DraftRejected",
+    "StateChanged"
+  ]
+}
+qussai [ ~ ]$

@@ -1,0 +1,9 @@
+{
+  "systems": [
+    {
+      "workItemId": 3,
+      "expectState": "Approved"
+    }
+  ],
+  "reason": "The assessment of card 3, Gatehouse itself, after the fresh measure of Gatehouse reached it (docs/decisions.md, the entries of 24 November 2026; workflow runs 45505387439 and 45506242334). The hub attached the file door-2026-11-24-247eed7ec49f.measures.json to the card, the flag sent the card back to New, the owner moved it to Drafting and, after the hub had assessed it, to Approved. This read asks the door for the latest assessment of card 3. Expected, as the entry of this pull request says in docs/decisions.md: the two refusals first, then the run in the state Approved, with the three measures of Gatehouse held against the file of 24 November, two met and one not met, the Finding work items, and a decision of a named person that is written on the card. The job is red when the latest assessment of the card is in another state, when the door answers a call it must refuse, or when the record differs from the published interface. Nothing is written."
+}

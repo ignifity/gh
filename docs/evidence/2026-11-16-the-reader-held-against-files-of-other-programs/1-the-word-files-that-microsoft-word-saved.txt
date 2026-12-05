@@ -1,0 +1,104 @@
+The 99 files of the collection that name Microsoft Word, or Outlook, as the program that saved them, and what the reader of the hub did with each (16 November 2026).
+The collection: the test documents of Apache POI, folder test-data/document, at commit 47dcff769bb395034dddfd59c4609659b6dbc6a4. No file of it is kept in this repository.
+A line: the name of the file | the program and its version, as the file says | what the reader did | the characters it took out | the words of the body by a second reading and by the reader | why it was not read.
+The limit of the hub for one file is 12,000 characters. The reader was given no limit here, so that a long file shows whether it can be read at all.
+
+51921-Word-Crash067.docx | Microsoft Office Outlook 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+52288.docx | Microsoft Office Word 12.0000 | read | 51 | second reading 7, reader 7 | 
+52449.docx | Microsoft Office Word 12.0000 | read | 262 | second reading 34, reader 34 | 
+55966.docx | Microsoft Office Word 14.0000 | read | 156 | second reading 26, reader 26 | 
+57312.docx | Microsoft Office Word 14.0000 | read | 425 | second reading 55, reader 55 | 
+58067.docx | Microsoft Macintosh Word 14.0000 | not read | 0 | second reading 17, reader 0, missing 17, extra 0 | It holds tracked changes that were neither accepted nor rejected, so it does not say one thing. Accept or reject them, then attach the file again.
+58618.docx | Microsoft Office Word 12.0000 | read | 56 | second reading 10, reader 10 | 
+59030.docx | Microsoft Office Word 15.0000 | read | 17 | second reading 3, reader 3 | 
+59378.docx | Microsoft Office Word 15.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+60293.docx | Microsoft Office Word 16.0000 | read | 6 | second reading 2, reader 2 | 
+60316.docx | Microsoft Office Word 16.0000 | read | 879 | second reading 149, reader 149 | 
+60329.docx | Microsoft Office Word 14.0000 | read | 4669 | second reading 677, reader 677 | 
+61470.docx | Microsoft Office Word 16.0000 | read | 7 | second reading 1, reader 1 | 
+61745.docx | Microsoft Office Word 15.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+61991.docx | Microsoft Office Word 16.0000 | read | 624 | second reading 90, reader 90 | 
+65099.docx | Microsoft Office Word 15.0000 | read | 275 | second reading 40, reader 40 | 
+bib-chernigovka.netdo.ru_download_docs_17459.docx | Microsoft Office Word 16.0000 | read | 17279 | second reading 2490, reader 2490 | 
+bookmarks.docx | Microsoft Office Word 12.0000 | read | 80 | second reading 12, reader 12 | 
+bug-paragraph-alignment.docx | Microsoft Office Word 16.0000 | read | 180 | second reading 26, reader 26 | 
+Bug51170.docx | Microsoft Word 12.0.0 12.0000 | read | 9999 | second reading 1562, reader 1562 | 
+Bug54771a.docx | Microsoft Macintosh Word 14.0000 | read | 32 | second reading 6, reader 6 | 
+Bug54771b.docx | Microsoft Macintosh Word 14.0000 | read | 28 | second reading 5, reader 5 | 
+Bug54849.docx | Microsoft Office Word 14.0000 | read | 334 | second reading 22, reader 22 | 
+Bug55142.docx | Microsoft Office Word 14.0000 | read | 189 | second reading 23, reader 23 | 
+bug56075-changeTracking_off.docx | Microsoft Office Word 14.0000 | read | 19 | second reading 3, reader 3 | 
+bug56075-changeTracking_on.docx | Microsoft Office Word 14.0000 | read | 18 | second reading 3, reader 3 | 
+bug56076.docx | Microsoft Office Word 14.0000 | read | 7 | second reading 1, reader 1 | 
+bug57031.docx | Microsoft Office Word 12.0000 | read | 8601 | second reading 1840, reader 1840 | 
+bug59058.docx | Microsoft Office Word 14.0000 | not read | 0 | second reading 18373, reader 0, missing 18373, extra 0 | It holds hidden text, which a person who opens it does not see. Make the text visible or remove it, then attach the file again.
+Bug60337.docx | Microsoft Office Word 14.0000 | read | 63 | second reading 16, reader 16 | 
+Bug62859.docx | Microsoft Office Word 16.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+Bug64561.docx | Microsoft Office Word 16.0000 | read | 7 | second reading 1, reader 1 | 
+bug65649.docx | Microsoft Office Word 15.0000 | read | 286204 | second reading 38997, reader 38997 | 
+bug65738.docx | Microsoft Office Word 12.0000 | read | 584 | second reading 100, reader 100 | 
+capitalized.docx | Microsoft Office Word 16.0000 | read | 35 | second reading 5, reader 5 | 
+chartex.docx | Microsoft Office Word 16.0000 | read | 18 | second reading 4, reader 4 | 
+checkboxes.docx | Microsoft Office Word 12.0000 | read | 127 | second reading 21, reader 21 | 
+clusterfuzz-testcase-minimized-POIXWPFFuzzer-6733884933668864.docx | Microsoft Office Word 14.0000 | read | 156 | second reading 26, reader 26 | 
+ComplexNumberedLists.docx | Microsoft Office Word 14.0000 | read | 242 | second reading 52, reader 52 | 
+delins.docx | Microsoft Office Word 12.0000 | not read | 0 | second reading 223, reader 0, missing 223, extra 0 | It holds tracked changes that were neither accepted nor rejected, so it does not say one thing. Accept or reject them, then attach the file again.
+DiffFirstPageHeadFoot.docx | Microsoft Office Word 12.0000 | read | 256 | second reading 51, reader 51 | 
+documentProperties.docx | Microsoft Macintosh Word 12.0000 | read | 12 | second reading 2, reader 2 | 
+documentProtection_comments_no_password.docx | Microsoft Office Word 12.0000 | read | 24 | second reading 3, reader 3 | 
+documentProtection_forms_no_password.docx | Microsoft Office Word 12.0000 | read | 29 | second reading 4, reader 4 | 
+documentProtection_no_protection.docx | Microsoft Office Word 12.0000 | read | 13 | second reading 2, reader 2 | 
+documentProtection_no_protection_tag_existing.docx | Microsoft Office Word 12.0000 | read | 24 | second reading 4, reader 4 | 
+documentProtection_readonly_no_password.docx | Microsoft Office Word 12.0000 | read | 24 | second reading 3, reader 3 | 
+documentProtection_trackedChanges_no_password.docx | Microsoft Office Word 12.0000 | read | 31 | second reading 4, reader 4 | 
+drawing.docx | Microsoft Office Word 12.0000 | read | 58023 | second reading 7115, reader 7115 | 
+EmbeddedDocument.docx | Microsoft Office Word 12.0000 | read | 48 | second reading 10, reader 10 | 
+EmptyDocumentWithHeaderFooter.docx | Microsoft Office Word 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+emptyPPr.docx | Microsoft Office Word 16.0000 | read | 56 | second reading 10, reader 10 | 
+endnotes.docx | Microsoft Office Word 12.0000 | read | 971 | second reading 174, reader 174 | 
+EnforcedWith.docx | Microsoft Office Word 15.0000 | read | 27 | second reading 4, reader 4 | 
+ExternalEntityInText.docx | Microsoft Office Word 14.0000 | not read | 0 | second reading 0, reader 0 | It cannot be read as a Word file: one of its parts is not as the format says.
+FancyFoot.docx | Microsoft Office Word 12.0000 | read | 206 | second reading 43, reader 43 | 
+FieldCodes.docx | Microsoft Office Word 14.0000 | read | 19 | second reading 4, reader 4 | 
+FldSimple.docx | Microsoft Office Word 14.0000 | read | 14 | second reading 1, reader 1 | 
+footnotes.docx | Microsoft Office Word 12.0000 | read | 42 | second reading 7, reader 7 | 
+form_footnotes.docx | Microsoft Office Word 12.0000 | read | 5933 | second reading 748, reader 755, missing 0, extra 7 | 
+headerFooter.docx | Microsoft Macintosh Word 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+HeaderFooterUnicode.docx | Microsoft Office Word 12.0000 | read | 406 | second reading 74, reader 74 | 
+headerPic.docx | Microsoft Office Word 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+Headers.docx | Microsoft Office Word 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+heading123.docx | Microsoft Macintosh Word 12.0000 | read | 1801 | second reading 259, reader 259 | 
+IllustrativeCases.docx | Microsoft Office Outlook 12.0000 | read | 6006 | second reading 1028, reader 1028 | 
+issue_51265_1.docx | Microsoft Office Word 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+issue_51265_2.docx | Microsoft Office Word 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+issue_51265_3.docx | Microsoft Office Word 12.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+MultipleBodyBug.docx | Microsoft Office Word 14.0000 | read | 206 | second reading 45, reader 45 | 
+NoHeadFoot.docx | Microsoft Office Word 12.0000 | read | 177 | second reading 35, reader 35 | 
+Numbering.docx | Microsoft Office Word 15.0000 | read | 113 | second reading 20, reader 20 | 
+NumberingWithOutOfOrderId.docx | Microsoft Office Word 15.0000 | read | 7 | second reading 2, reader 2 | 
+NumberingWOverrides.docx | Microsoft Office Word 15.0000 | read | 39 | second reading 9, reader 9 | 
+PageSpecificHeadFoot.docx | Microsoft Office Word 12.0000 | read | 223 | second reading 46, reader 46 | 
+protected_sample.docx | Microsoft Office Word 12.0000 | read | 16 | second reading 4, reader 4 | 
+sample.docx | Microsoft Office Word 12.0000 | read | 1544 | second reading 228, reader 228 | 
+SampleDoc.docx | Microsoft Office Word 12.0000 | read | 136 | second reading 31, reader 31 | 
+shapes-with-text.docx | Microsoft Office Word 16.0000 | read | 123 | second reading 22, reader 22 | 
+SimpleHeadThreeColFoot.docx | Microsoft Office Word 12.0000 | read | 223 | second reading 45, reader 45 | 
+smarttag-snippet.docx | Microsoft Office Outlook 12.0000 | read | 228 | second reading 28, reader 28 | 
+Styles.docx | Microsoft Office Word 12.0000 | read | 35 | second reading 4, reader 4 | 
+table-alignment.docx | Microsoft Office Word 16.0000 | read | 400 | second reading 54, reader 54 | 
+table_footnotes.docx | Microsoft Office Word 12.0000 | read | 29 | second reading 6, reader 6 | 
+testComment.docx | Microsoft Office Word 16.0000 | read | 28 | second reading 5, reader 5 | 
+TestDocument.docx | Microsoft Office Word 12.0000 | read | 178 | second reading 35, reader 35 | 
+TestPoiXMLDocumentCorePropertiesGetKeywords.docx | Microsoft Office Word 14.0000 | read | 66 | second reading 11, reader 11 | 
+TestTableCellAlign.docx | Microsoft Office Word 15.0000 | read | 17 | second reading 3, reader 3 | 
+TestTableColumns.docx | Microsoft Office Word 16.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+ThreeColFoot.docx | Microsoft Office Word 12.0000 | read | 213 | second reading 44, reader 44 | 
+ThreeColHead.docx | Microsoft Office Word 12.0000 | read | 212 | second reading 43, reader 43 | 
+ThreeColHeadFoot.docx | Microsoft Office Word 12.0000 | read | 235 | second reading 47, reader 47 | 
+tika-3388.docx | Microsoft Office Word 16.0000 | no text in the body | 0 | second reading 0, reader 0 | 
+tika-3816.docx | Microsoft Office Word 16.0000 | read | 61 | second reading 12, reader 12 | 
+Tika-792.docx | Microsoft Office Word 14.0000 | not read | 0 | second reading 1, reader 0, missing 1, extra 0 | It holds tracked changes that were neither accepted nor rejected, so it does not say one thing. Accept or reject them, then attach the file again.
+VariousPictures.docx | Microsoft Office Word 12.0000 | read | 58 | second reading 10, reader 10 | 
+WithGIF.docx | Microsoft Office Word 14.0000 | read | 591 | second reading 100, reader 100 | 
+WithTabs.docx | Microsoft Office Word 14.0000 | read | 3 | second reading 2, reader 2 | 
+WordWithAttachments.docx | Microsoft Office Word 12.0000 | read | 673 | second reading 114, reader 114 | 

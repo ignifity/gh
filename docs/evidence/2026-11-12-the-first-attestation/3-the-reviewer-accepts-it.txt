@@ -1,0 +1,9 @@
+What the record says after the reviewer decided. From the read of 16:49, workflow run 43313987860, 12 November 2026.
+The reviewer gave the finding on the requirement of the attestation another result, with a reason. The record keeps a fingerprint of the reason, not its words.
+
+  run run-5190155c589a0637 | state Approved | prompt assessment-v11 | snapshot snap-0dc5fea249299ab9 | revision 25 | made 2026-11-12T21:17:39.8428782+00:00
+    file: gatehouse-test-environments.attestation.json | 479 bytes | SHA-256 1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935 | attached by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | copy https://gatehouseevidence.blob.core.windows.net/evidence/artefacts/1928b73127cc890801b4928b4846183a1596e08890830c5d2f56f6e6e6400935
+  attestations: 1 on the card when it was assessed, 1 counted
+    attestation gatehouse-test-environments.attestation.json: counts | ai-ethics/guiding-principles-for-the-use-of-ai-in-government-item-08/v2 | attested by qussai khader at 2026-11-12T21:13:49.47+00:00, revision 22 | holds until 2027-05-12 | finding b160059b0201 | "CloudAgile tests Gatehouse in a controlled environment before a change goes live: a resource group for development, a register of invented AI systems with expected findings, and graded batches of assessments that run before a new prompt version is used. No real system and no personal information is used in these tests."
+  decision: approved by qussai khader at 2026-11-12T21:46:00.937+00:00, revision 29, approval hash 5f4da650c395, written on the card yes, overrides 1
+    override: Guiding principles for the use of AI in government > Item 08: partially met became met, by qussai khader at 2026-11-12T21:45:25.95+00:00 (work item 470 revision 2), reason fingerprint af8fde03e9f8

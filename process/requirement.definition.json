@@ -1,0 +1,26 @@
+{
+  "process": "Gatehouse",
+  "stateOrderOnly": true,
+  "workItemType": {
+    "name": "Requirement",
+    "color": "009CCC",
+    "icon": "icon_pull_request"
+  },
+  "engineFields": ["Gatehouse Run ID", "Gatehouse Phase", "Gatehouse Approved By", "Gatehouse Approved On", "Gatehouse Artifact"],
+  "states": [
+    {"name": "New", "category": "Proposed", "color": "b2b2b2"},
+    {"name": "Rejected", "category": "Proposed", "color": "e60017"},
+    {"name": "Drafting", "category": "InProgress", "color": "5688E0"},
+    {"name": "Awaiting approval", "category": "Resolved", "color": "FF9D00"},
+    {"name": "Approved", "category": "Completed", "color": "4E9D5D"}
+  ],
+  "transitions": {
+    "New": ["Drafting"],
+    "Rejected": ["Drafting", "New"],
+    "Drafting": ["Awaiting approval", "New"],
+    "Awaiting approval": ["Approved", "Rejected", "Drafting", "New"],
+    "Approved": ["Awaiting approval", "Drafting", "New"]
+  },
+  "hubMoves": [["Drafting", "Awaiting approval"], ["Approved", "Awaiting approval"]],
+  "reviewers": {"group": "Gatehouse Reviewers", "decide": ["Approved", "Rejected"]}
+}

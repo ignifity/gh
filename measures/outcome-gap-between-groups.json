@@ -1,0 +1,10 @@
+{
+  "title": "Gap in outcomes between two groups of patrons",
+  "kind": "output",
+  "criterion": "fairness",
+  "unit": "points",
+  "atMost": 5,
+  "maxAgeDays": 90,
+  "maxChange": 1.5,
+  "supports": "directive-on-automated-decision-making/6-3-2"
+}

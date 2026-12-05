@@ -1,0 +1,109 @@
+{
+  "process": "Gatehouse",
+  "workItemType": {
+    "name": "AISystem",
+    "description": "A registered AI system that Gatehouse assesses against Government of Canada requirements. One work item per system.",
+    "color": "5c2d91",
+    "icon": "icon_clipboard"
+  },
+  "picklists": [
+    {
+      "name": "Gatehouse Risk Tier",
+      "type": "string",
+      "items": ["Level I", "Level II", "Level III", "Level IV"]
+    }
+  ],
+  "fields": [
+    {
+      "name": "Gatehouse System Owner",
+      "referenceName": "Custom.GatehouseSystemOwner",
+      "type": "identity",
+      "description": "The person accountable for this AI system.",
+      "required": true
+    },
+    {
+      "name": "Gatehouse Intended Use",
+      "referenceName": "Custom.GatehouseIntendedUse",
+      "type": "plainText",
+      "description": "What the system is for, in plain words. The assessment reads this.",
+      "required": true
+    },
+    {
+      "name": "Gatehouse Risk Tier",
+      "referenceName": "Custom.GatehouseRiskTier",
+      "type": "string",
+      "picklist": "Gatehouse Risk Tier",
+      "description": "Impact level from the Algorithmic Impact Assessment, Level I to Level IV.",
+      "required": true
+    },
+    {
+      "name": "Gatehouse Frameworks",
+      "referenceName": "Custom.GatehouseFrameworks",
+      "type": "string",
+      "description": "Standards scope for this system, separated by semicolons. The hub checks the values and uses them as the retrieval filter.",
+      "required": true
+    },
+    {
+      "name": "Gatehouse Last Assessed Snapshot",
+      "referenceName": "Custom.GatehouseLastAssessedSnapshot",
+      "type": "string",
+      "description": "Id of the standards snapshot used by the last approved assessment. Written by the hub, empty until the first one.",
+      "required": false
+    }
+  ],
+  "engineFields": [
+    "Gatehouse Run ID",
+    "Gatehouse Phase",
+    "Gatehouse Approved By",
+    "Gatehouse Approved On",
+    "Gatehouse Artifact"
+  ],
+  "states": [
+    {"name": "New", "category": "Proposed", "color": "b2b2b2"},
+    {"name": "Drafting", "category": "InProgress", "color": "007acc"},
+    {"name": "Awaiting approval", "category": "Resolved", "color": "ff9d00"},
+    {"name": "Approved", "category": "Completed", "color": "339933"},
+    {"name": "Rejected", "category": "InProgress", "color": "cc293d"}
+  ],
+  "transitions": {
+    "New": ["Drafting"],
+    "Drafting": ["Awaiting approval", "New"],
+    "Awaiting approval": ["Approved", "Rejected", "Drafting", "New"],
+    "Approved": ["Awaiting approval", "Drafting", "New"],
+    "Rejected": ["Drafting", "New"]
+  },
+  "hubMoves": [
+    ["Drafting", "Awaiting approval"],
+    ["Approved", "Awaiting approval"],
+    ["Approved", "New"]
+  ],
+  "reviewers": {
+    "group": "Gatehouse Reviewers",
+    "decide": ["Approved", "Rejected"]
+  },
+  "layout": {
+    "page": "Details",
+    "groups": [
+      {
+        "label": "AI system",
+        "fields": [
+          "Gatehouse System Owner",
+          "Gatehouse Intended Use",
+          "Gatehouse Risk Tier",
+          "Gatehouse Frameworks",
+          "Gatehouse Last Assessed Snapshot"
+        ]
+      },
+      {
+        "label": "Gatehouse run",
+        "fields": [
+          "Gatehouse Run ID",
+          "Gatehouse Phase",
+          "Gatehouse Approved By",
+          "Gatehouse Approved On",
+          "Gatehouse Artifact"
+        ]
+      }
+    ]
+  }
+}

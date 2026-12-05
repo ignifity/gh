@@ -1,0 +1,62 @@
+The publish of the snapshot that holds the seven documents. Workflow run 43442308831, 13 November 2026, 09:24 Ottawa, green.
+Lines of the log of the script ops/run_indexer.py, without the time of the runner. The text of the page is left out of this file. The page is public, at the address the manifest gave for the document.
+
+{
+  "action": "publish",
+  "expect": "snap-2f81eba62891b4b9",
+  "reason": "The publish of the Digital Standards, the seventh document of the manifest, added to show on the prototype how a framework is retired (essential outcome 4A; Qussai's yes of 13 November). The dry run of pull request 275 (ops workflow run 43440881121) gave this id and printed the 11 texts, and the session had read all thirteen texts of the page before it gave them their roles. Expected: 392 chunks, 11 new, nothing retired, nothing else changed. The publish does a dry run first and stops when the id differs. The hub stays on its pinned snapshot, so nothing changes for an assessment until the operator pins the new one."
+}
+dry run:
+  PredictedSnapshotId snap-2f81eba62891b4b9 | SnapshotId None | total 392
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 14, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | skipped True | chunks 11 | written 0 | new 11 | retire 0 | changed 0 | roles context 3, drop 2, judge 8
+TEXTS-BEGIN: what a publish would add, 11 chunk(s)
+TEXT digital-standards/digital-standards/v1
+  title: Digital Standards
+  role: context
+TEXT digital-standards/digital-standards-design-with-users/v1
+  title: Digital Standards > Design with users
+  role: judge
+TEXT digital-standards/digital-standards-iterate-and-improve-frequently/v1
+  title: Digital Standards > Iterate and improve frequently
+  role: judge
+TEXT digital-standards/digital-standards-work-in-the-open-by-default/v1
+  title: Digital Standards > Work in the open by default
+  role: judge
+TEXT digital-standards/digital-standards-use-open-standards-and-solutions/v1
+  title: Digital Standards > Use open standards and solutions
+  role: judge
+TEXT digital-standards/digital-standards-address-security-and-privacy-risks/v1
+  title: Digital Standards > Address security and privacy risks
+  role: judge
+TEXT digital-standards/digital-standards-build-in-accessibility-from-the-start/v1
+  title: Digital Standards > Build in accessibility from the start
+  role: judge
+TEXT digital-standards/digital-standards-empower-staff-to-deliver-better-services/v1
+  title: Digital Standards > Empower staff to deliver better services
+  role: context
+TEXT digital-standards/digital-standards-be-good-data-stewards/v1
+  title: Digital Standards > Be good data stewards
+  role: judge
+TEXT digital-standards/digital-standards-design-ethical-services/v1
+  title: Digital Standards > Design ethical services
+  role: judge
+TEXT digital-standards/digital-standards-collaborate-widely/v1
+  title: Digital Standards > Collaborate widely
+  role: context
+TEXTS-END
+publish:
+  PredictedSnapshotId snap-2f81eba62891b4b9 | SnapshotId snap-2f81eba62891b4b9 | total 392
+  Policy on Service and Digital | skipped True | chunks 158 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 146, exclusion 1, judge 10
+  Directive on Automated Decision-Making | skipped True | chunks 99 | written 0 | new 0 | retire 0 | changed 0 | roles attach 24, context 41, drop 3, exclusion 1, gate 2, judge 31
+  Algorithmic Impact Assessment | skipped True | chunks 14 | written 0 | new 0 | retire 0 | changed 0 | roles attach 4, context 5, drop 2, gate 1, judge 4
+  AI Strategy | skipped True | chunks 71 | written 0 | new 0 | retire 0 | changed 0 | roles context 64, drop 6, exclusion 1, gate 3, judge 3
+  AI ethics | skipped True | chunks 22 | written 0 | new 0 | retire 0 | changed 0 | roles context 8, drop 14, judge 14
+  Guide on the use of generative artificial intelligence | skipped True | chunks 17 | written 0 | new 0 | retire 0 | changed 0 | roles attach 1, context 7, drop 41, judge 9
+  Digital Standards | skipped True | chunks 11 | written 0 | new 11 | retire 0 | changed 0 | roles context 3, drop 2, judge 8
+published snapshot snap-2f81eba62891b4b9

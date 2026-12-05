@@ -1,0 +1,8 @@
+{
+  "title": "Tamarack Catalogue Subject Tagger",
+  "owner": "Cataloguing Lead",
+  "riskTier": "Level I",
+  "frameworks": "AI Strategy;AI ethics",
+  "intendedUse": "Suggests subject headings and a short summary for each new title, for a cataloguer to accept, change or reject.",
+  "description": "A large language model from a cloud provider, used through the provider's service since February under the library's existing cloud agreement. For each new title it reads the publisher's description and the table of contents and suggests up to six subject headings and a summary of two sentences. A cataloguer sees each suggestion beside the record and accepts, edits or rejects it; nothing goes into the catalogue without that step, and the record keeps the cataloguer's name. Cataloguers were shown in a one hour session how the tool can be wrong, and they reject about one suggestion in five. The library's own records are not used to train the model. Summaries written with the tool are not marked as such in the public catalogue. No patron information is sent to the provider. The cataloguing lead reviews a sample of fifty records each month and reports the rejection rate to the collections manager."
+}
